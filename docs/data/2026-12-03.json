@@ -1,0 +1,686 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T06:41+03:00",
+ "ai_summaries": true,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43124137",
+   "title": "Interleukin-1β and Tumor Necrosis Factor-α Level Changes in the Initial Phase of the Orthodontic Treatment: A Systematic Review",
+   "journal": "Prilozi (Makedonska akademija na naukite i umetnostite. Oddelenie za medicinski nauki)",
+   "pub_date": "2026-12",
+   "authors": "Rusevska B, Menceva Z, Peshevska S et al.",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Eleven trials analyzed IL-1β, six evaluated tumor TNF-α and enzyme-linked immunosorbent assay (ELISA) was the primary analytical modality. Conclusion: Elevated levels of pro-inflammatory mediators (IL-1β and TNF-α) play a crucial role in the early phase of orthodontic tooth movement.",
+   "summary_ar": "هذه مراجعة منهجية هدفت إلى رصد تغيرات السيتوكينات الالتهابية (Cytokines) مثل الإنترلوكين-1 بيتا وعامل نخر الورم ألفا خلال المراحل المبكرة لحركة الأسنان التقويمية (Orthodontic Tooth Movement). شملت الدراسة تحليل 19 تجربة سريرية اعتمدت بشكل رئيسي على سائل اللثة المستنبت (Gingival Crevicular Fluid) وتقنية المقايسة المناعية المرتبطة بالإنزيم (ELISA). أظهرت النتائج وجود تقلبات إحصائية معنوية في مستويات هذه السيتوكينات في 84.2% من الدراسات المدراسة.",
+   "takeaway_ar": "تدل هذه النتائج على الدور المهم للوسطاء الالتهابيين في المراحل المبكرة للتحريك التقويمي، مع ضرورة الحذر نظراً لتفاوت أدلة الدراسات السريرية المضمنة واختلاف بروتوكولات الجمع.",
+   "title_ar": "تغيرات مستويات الإنترلوكين-1 بيتا (Interleukin-1β) و عامل نخر الورم ألفا (Tumor Necrosis Factor-α) في المرحلة الابتدائية من العلاج التقويمي: مراجعة منهجية",
+   "doi": "10.2478/prilozi-2026-0043",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43124137/"
+  },
+  {
+   "pmid": "43123460",
+   "title": "Diagnostic performance of machine learning and deep learning models for detection, classification, and assessment of mandibular third molar impaction on panoramic radiographs: a systematic review",
+   "journal": "Oral radiology",
+   "pub_date": "2026-12",
+   "authors": "Zahra T, Ijaz A, Khan AS et al.",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Current evidence remains limited by small sample sizes and important methodological weaknesses. Clinical adoption should therefore be approached cautiously until prospective, multicentre studies with external validation, patient-level data partitioning, and standardised reporting evaluate these tools.",
+   "summary_ar": "قامت هذه المراجعة المنهجية بتحليل 27 دراسة بأثر رجعي لتقييم أداء الجودة المنهجية لنماذج التعلم الآلي والعميق في كشف وتصنيف وتقييم انطمار ضرس العقل السفلي وعلاقته بالقناة الفكية السفلية (mandibular canal) باستخدام الصور الشعاعية بانورامية. أظهرت النتائج دقة كشف تراوحت بين 86.7% و99.2%، ودقة تصنيف بين 78.0% و95.2%، بينما كانت درجات تقييم الصعوبة الجراحية أقل اتساقاً، مع وجود مخاطر عالية لتحيز (bias) في العديد من الدراسات المضمنة وقلة التحقق الخارجي.",
+   "takeaway_ar": "تُظهر نماذج الذكاء الاصطناعي وعداً كبيراً في تشخيص انطمار ضرس العقل، ولكن يجب الحذر في تطبيقها سريرياً حتى يتم تقييمها عبر دراسات مستقبلية متعددة المراكز ذات تحقق خارجي.",
+   "title_ar": "الأداء التشخيصي لنماذج التعلم الآلي (machine learning) والتعلم العميق (deep learning) لكشف وتصنيف وتقييم انطمار ضرس العقل السفلي (mandibular third molar impaction) على الصور الشعاعية بانورامية (panoramic radiographs): مراجعة منهجية",
+   "doi": "10.1007/s11282-026-00981-z",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123460/"
+  },
+  {
+   "pmid": "43120447",
+   "title": "Retention and caries outcomes of pit-and-fissure sealants with versus without a bonding agent: a systematic review",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Lee DW, Mohamed N, Dao XMQ et al.",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Bonding agents may improve pit-and-fissure sealant retention in some clinical settings, but the magnitude and persistence of this benefit remain uncertain. Current evidence does not demonstrate a consistent additional benefit for caries outcomes. Future split-mouth trials should report paired binary outcome data or appropriately adjusted effect estimates to permit valid quantitative synthesis.",
+   "summary_ar": "قامت هذه المراجعة المنهجية بتقييم معدلات الاحتفاظ ونتائج التسوس لمواد سد الشقوق والحفر عند استخدام عامل الربط مقارنة بعدم استخدامه، وذلك من خلال تحليل 9 تجارب سريرية عشوائية شملت 581 طفلاً. أظهرت النتائج أن عوامل الربط قد تحسن الاحتفاظ في بعض الحالات مع تفاوت بين الدراسات، بينما لم يُظهر التحليل فائدة إضافية متسقة في الوقاية من تسوس الأسنان (caries outcomes) وسط يقين أدلة منخفض إلى منخفض جداً.",
+   "takeaway_ar": "قد يحسن استخدام عامل الربط من ثبات مواد سد الشقوق والحفر (pit-and-fissure sealants) سريرياً، إلا أن الأدلة الحالية لا تظهر فائدة مؤكدة في تقليل التسوس، مما يتطلب الحذر في تعميم استخدامه نظراً لضعف جودة الأدلة.",
+   "title_ar": "الاحتفاظ ونتائج تسوس الأسنان لمواد سد الشقوق والحفر (pit-and-fissure sealants) مع أو بدون عامل ربط (bonding agent): مراجعة منهجية",
+   "doi": "10.1186/s12903-026-09842-x",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120447/"
+  },
+  {
+   "pmid": "43120440",
+   "title": "Alveolar ridge preservation using advanced platelet-rich fibrin versus concentrated growth factors: a randomized, controlled trial",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Sallam HH, Elayah SA, Al-Amery S et al.",
+   "study_type": "تجربة عشوائية مضبوطة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Both CGF and A-PRF significantly reduced pain and swelling and improved soft-tissue healing versus controls. Radiographically, both interventions preserved alveolar bone width. However, A-PRF preserved buccal wall height significantly better than CGF and control groups.",
+   "summary_ar": "قارنت هذه التجربة العشوائية المضبوطة التي شملت 60 مريضاً كفاءة الفيبرين الغني بالصفيحات المتقدم (A-PRF) وعوامل النمو المركزة (CGF) في الحفاظ على السنخ السنخي (ARP) وشفاء الجروح بعد قلع أضراس العقل السفلية المطمورة مقارنة بمجموعة الشفاء الطبيعي. أظهرت النتائج أن كلا المادتين ساهمتا بشكل ملحوظ في تقليل الألم والتورم وتحسين شفاء الأنسجة الرخوة والحفاظ على عرض العظم السنخي، بينما تفوق (A-PRF) معنوياً في الحفاظ على ارتفاع الجدار الشدقي.",
+   "takeaway_ar": "تُظهر هذه الدراسة أن استخدام (A-PRF) أو (CGF) يقلل الانزعاج بعد القلع ويحافظ على أبعاد العظم السنخي، مع تفوق طفيف لـ (A-PRF) في الحفاظ على ارتفاع الجدار الشدقي، ورغم ذلك يجب تفسير هذه النتائج بحذر نظراً لحجم العينة المحدود.",
+   "title_ar": "الحفاظ على السنخ السنخي (Alveolar ridge preservation) باستخدام الفيبرين الغني بالصفيحات المتقدم (advanced platelet-rich fibrin) مقابل عوامل النمو المركزة (concentrated growth factors): تجربة عشوائية مضبوطة",
+   "doi": "10.1186/s12903-026-09800-7",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120440/"
+  },
+  {
+   "pmid": "43123543",
+   "title": "Anabolic osteoporosis medications in everyday dental practice: A scoping review of clinical evidence",
+   "journal": "Journal of the American Dental Association (1939)",
+   "pub_date": "2026-12",
+   "authors": "Hassan MG, Taymour N, Dempster DW",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Routine oral health care need not be deferred solely because a patient is receiving anabolic bone therapy. TPTD shows the most consistent benefit, particularly for refractory MRONJ. Clinicians should assess each patient individually, coordinate with the prescribing physician when uncertainty exists, and recognize that the existing evidence does not support applying standard antiresorptive precautions.",
+   "summary_ar": "استهدفت هذه المراجعة النطاقية تقييم الأدلة السريرية المتعلقة بتأثير أدوية بناء العظام (Anabolic bone agents) مثل تيريباراتيد (Teriparatide - TPTD) وأبالوباراتيد (Abaloparatide) وروموسوزوماب (Romosozumab) على نتائج طب الأسنان والوجه والفكين. شملت المراجعة 25 دراسة (ضمت 457 مريضاً) تركز أغلبها على علاج تنخر العظم في الفك المرتبط بالأدوية (Medication-related osteonecrosis of the jaw - MRONJ). أظهرت النتائج تفوق دواء تيريباراتيد (TPTD) في تحسين النتائج مقارنة بالعلاج الوهمي، بينما ظلت الأدلة في المجالات الأخرى مثل زراعة الأسنان (Dental implants) وتجديد اللثة (Periodontal regeneration) متباينة وتعتمد على تقارير الحالة (Case reports).",
+   "takeaway_ar": "لا داعي لتأجيل الرعاية السنية الروتينية للمرضى الذين يتلقون علاجاً بانياً للعظام، مع ضرورة تقييم كل حالة فردياً نظراً لأن الأدلة الحالية لا تدعم تطبيق الاحتياطات القياسية الخاصة بالأدوية المضادة لارتشاف العظام (Antiresorptive medications).",
+   "title_ar": "أدوية هشاشة العظام (Osteoporosis) البانية للعظام في ممارسة طب الأسنان اليومية: مراجعة نطاقية (Scoping review) للأدلة السريرية",
+   "doi": "10.1016/j.adaj.2026.08.013",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123543/"
+  },
+  {
+   "pmid": "43121797",
+   "title": "Direct resin-based restorative materials for posterior restorations: from conventional to contemporary options",
+   "journal": "Frontiers in dental medicine",
+   "pub_date": "2026-11",
+   "authors": "Arandi NZ",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The proposed evidence-informed framework integrates these considerations to support indication-based clinical decision-making rather than routine replacement of established restorative approaches. Further well-designed, long-term comparative clinical studies are needed to clarify the clinical benefits of emerging materials across specific posterior restorative indications.",
+   "summary_ar": "قامت هذه المراجعة السردية بمقارنة نقدية بين مواد الترميم المباشر التقليدية والمعاصرة للأسنان الخلفية، مع التركيز على أدوارها السريرية وأدائها ومحدداتها. أشارت النتائج إلى أن المركبات التقليدية المتراكمة تظل مرجعاً أساسياً، بينما قد تُبسط الأنواع ذات الحشو السائب (Bulk-fill composites) وسائط التطبيق، في حين لا تزال الأدلة على تفوق المهن الحديثة على المدى الطويل محدودة.",
+   "takeaway_ar": "ينبغي أن يعتمد اختيار المواد على تقييم دقيق لهيكل السن والأدلة السريرية المتاحة، مع الاحتفاظ بالحذر تجاه التفوق طويل الأمد للخيارات المعاصرة مقارنة بالبروتوكولات المثبتة.",
+   "title_ar": "مواد الترميم المباشر القائمة على الراتنج (Resin-based restorative materials) للأسنان الخلفية: من الخيارات التقليدية إلى المعاصرة",
+   "doi": "10.3389/fdmed.2026.1968759",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121797/"
+  },
+  {
+   "pmid": "43121728",
+   "title": "The microbial-mitochondrial axis as the holistic hub for 3PM-guided health protection",
+   "journal": "The EPMA journal",
+   "pub_date": "2026-11",
+   "authors": "Haroon S, Bachtsetzis C, Grech G et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "general",
+     "label": "عام"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Crosstalk between microbial metabolites and mitochondrial signal processing shapes systemic effects, energy production, tissue regeneration, and inflammatory thresholds at the cellular and organismal levels. This article highlights mechanisms underlying functionality of the microbial-mitochondrial axis as the holistic hub for 3PM-guided health protection and proposes strategies to preserve mitochondrial fitness synergised with diet and…",
+   "summary_ar": "استعرضت هذه الدراسة المرجعية آليات التواصل المعقدة بين المضيف البشري وميكروبات الفم والأمعاء (oral-gut microbiota)، مع التركيز على دور الميتوكوندريا (mitochondria) في تنظيم الاستجابات الالتهابية وعمليات الأيض والتعافي. بيّنت النتائج أن التفاعل بين مستقلبات الميكروبات وإشارات الميتوكوندريا يؤثر بشكل أساسي على إنتاج الطاقة وتجديد الأنسجة وحدود الالتهاب، مما يدعم استراتيجيات الحماية الصحية عبر الحفاظ على كفاءة الميتوكوندريا بدعم من النظام الغذائي والمبربيوتيك (prebiotics) والبروبيوتيك (probiotics).",
+   "takeaway_ar": "تعني هذه النتائج أن تحسين صحة الميكروبيوم والميتوكوندريا قد يدعم الممارسة السريرية في الوقاية وإدارة الالتهابات، مع الإقرار بأن هذه الدراسة عبارة عن مراجعة نظرية تتطلب أدلة سريرية إضافية لتأكيد فعاليتها.",
+   "title_ar": "المحور الميكروبي-الميتوكوندري (microbial-mitochondrial axis) كمرتكز شامل لحماية الصحة الموجهة بالطب التنبؤي والوقائي والشخصي (3PM)",
+   "doi": "10.1007/s13167-026-00477-0",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121728/"
+  },
+  {
+   "pmid": "43120814",
+   "title": "Biofilm-Associated Pyroptosis in Infection: Microbial Persistence, Immune Activation, and Tissue Pathology",
+   "journal": "APMIS : acta pathologica, microbiologica, et immunologica Scandinavica",
+   "pub_date": "2026-12",
+   "authors": "Abuhassan Q, Farah H, Bark RA et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Pyroptosis may support antimicrobial defense during acute infection yet contribute to barrier disruption, stromal injury, delayed repair, corneal opacity, bone loss, and implant failure in persistent disease. Therapeutic strategies should therefore combine microbial clearance with calibrated regulation of inflammatory cell death, while acknowledging limited clinical evidence and potential trade-offs between pathogen clearance and host tissue…",
+   "summary_ar": "استعرضت هذه الدراسة المراجعة تفاعل الأغشية الحيوية الميكروبية مع عملية الاستماتة الالتهابية (Pyroptosis) عبر ربط تنشيط الجسيم الالتهابي (Inflammasome) بإطلاق السيتوكينات وتلف الأنسجة. وأظهرت الأدلة المستمدة من التهابات المجاري الهوائية والأغشية الحيوية الفموية واللبية (Endodontic biofilms) أن الاستجابات تعتمد على النمط الظاهري للميكروب ونضج الغشاء الحيوي، مما قد يسهم في فقدان العظام وفشل الغرسات. ورغم دورها في الدفاع المضاد للميكروبات، إلا أن العديد من الدراسات اعتمدت على كائنات متنقلة أو منتجات منقى بدلاً من الأغشية الحيوية سليمة التكوين.",
+   "takeaway_ar": "تشير النتائج إلى أهمية دمج القضاء على الميكروبات مع تنظيم الاستماتة الالتهابية (Pyroptosis) في العلاج، مع ضرورة الحذر نظراً لمحدودية الأدلة السريرية ومخاطر المقايضة بين تطهير العوامل الممرضة وحماية الأنسجة.",
+   "title_ar": "الاستماتة الالتهابية (Pyroptosis) المرتبطة بالغشاء الحيوي (Biofilm) في العدوى: استمرار الميكروبات، التنشيط المناعي، وأمراض الأنسجة",
+   "doi": "10.1111/apm.70300",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120814/"
+  },
+  {
+   "pmid": "43119101",
+   "title": "Porphyromonas gingivalis and the oral-brain axis: Periodontal pathogenesis, neuroinvasive mechanisms, and neurodegenerative sequelae",
+   "journal": "European journal of pharmacology",
+   "pub_date": "2026-12",
+   "authors": "Yahya RO",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The identification of longitudinal biomarker-defined cohorts, human-relevant neural and vascular preclinical models, and randomized trials in P. gingivalis-enriched at-risk populations should be the focus of future studies to determine whether modifying the oral-brain axis can delay neurodegenerative progress.",
+   "summary_ar": "استعرضت هذه الدراسة دور بكتيريا (Porphyromonas gingivalis) المرتبطة بالتهاب اللثة المزمن (chronic periodontitis) في التأثير على الجهاز العصبي المركزي عبر محور الفم-الدماغ (oral-brain axis). بيّنت المراجعة أن اضطراب التوازن البكتيري (dysbiosis) قد يساهم كعامل خطر قابل للتعديل في تفاقم خلل حاجز الدم في الدماغ (blood-brain barrier)، وتنشيط المناعة الفطرية، وال pathologies المرتبطة بمرض ألزهايمر (Alzheimer's disease) لدى الأفراد المستجيبين جينياً، وذلك عبر آليات تشمل انتشار مكونات البكتيريا كإنزيمات الجينغيبين (gingipains) والعدوى المنتقلة.",
+   "takeaway_ar": "تشير الأدلة إلى أن علاج التهاب اللثة قد يقلل من العوامل المساهمة في التنكس العصبي، لكن يلزم إجراء تجارب سريرية عشوائية لتأكيد ما إذا كان تعديل محور الفم-الدماغ يثبط تقدم المرض.",
+   "title_ar": "بورفيروموناس جينجيفاليس (Porphyromonas gingivalis) ومحور الفم-الدماغ: الإمراض اللثوي، الآليات العصبية الغازية، والعواقب التنكسية العصبية",
+   "doi": "10.1016/j.ejphar.2026.179612",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43119101/"
+  },
+  {
+   "pmid": "43118517",
+   "title": "The neutrophil-osteoblastic lineage cell axis: A unifying osteoimmune framework for chronic and aggressive forms of periodontitis",
+   "journal": "Journal of oral biosciences",
+   "pub_date": "2026-12",
+   "authors": "Yoshimoto T, Mizuno N, Kajiya M",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Understanding the communication between neutrophils and osteoblastic lineage cells may clarify how distinct periodontal inflammatory mechanisms converge to drive alveolar bone destruction and provide a mechanistic basis for disease stratification and the development of more precise host-directed therapies.",
+   "summary_ar": "استعرضت هذه الدراسة المرجعية دور التفاعل بين الخلايا المناعية وخلايا سلالة العظم في فقدان العظام الناتج عن التهاب دواعم السن (Periodontitis). بيّنت النتائج أن خلل وظائف خلايا العدلات (Neutrophils) يسهم في تدمير الأنسجة، بينما تقوم خلايا السلالة العظمية وخلايا رباط دواعم السن (Periodontal ligament cells) بترجمة الإشارات الالتهابية لتحفيز تكوين الخلايا آكلة العظم (Osteoclastogenesis) عبر مسار بروتين (RANKL)، مما يقترح محوراً مناعياً عظمياً موحداً يربط بين اضطرابات العدلات وتدمير العظم السنخي (Alveolar bone).",
+   "takeaway_ar": "يقدم فهم التواصل بين خلايا العدلات (Neutrophils) وخلايا السلالة العظمية أساساً ميكانيكياً لتصنيف الأمراض وتطوير علاجات دقيقة موجهة للمضيف، مع الإشارة إلى أن هذه المراجعة لا تقدم بيانات سريرية مباشرة.",
+   "title_ar": "محور العدلات (Neutrophils) والخلايا السلالية العظمية (Osteoblastic lineage cells): إطار مناعي عظمي موحد لأشكال التهاب دواعم السن (Periodontitis) المزمنة والشديدة",
+   "doi": "10.1016/j.job.2026.100841",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43118517/"
+  },
+  {
+   "pmid": "43123537",
+   "title": "Evaluation of root development in impacted maxillary canines after orthodontic traction: A retrospective longitudinal observational cone-beam computed tomography study with a within-patient contralateral comparator",
+   "journal": "American journal of orthodontics and dentofacial orthopedics : official publication of the American Association of Orthodontists, its constituent societies, and the American Board of Orthodontics",
+   "pub_date": "2026-12",
+   "authors": "Bae C, Choi YK, Kim YI et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In this cohort, successfully tractioned and aligned labially impacted maxillary canines showed greater reductions in root-canal volume and mean canal width than contralateral comparators. These findings suggest that both root and root-canal morphology should be carefully assessed during the orthodontic traction of immature impacted canines.",
+   "summary_ar": "هدفت هذه الدراسة إلى قياس التغيرات ثلاثية الأبعاد في جذور وقنوات الأنياب الفكّية المطمورة وغير المكتملة النمو والتي خضعت للجراحة والسحب التقويمي. شملت الدراسة 28 مريضاً، حيث قورنت الأنياب المطمورة المسحوبة بأنياب أخرى سليمة ومبزوعة تلقائياً في نفس المرضى باستخدام صور (cone-beam computed tomography) قبل السحب وبعد الاصطفاف. أظهرت النتائج أن الأنياب المطمورة المسحوبة شهدت انخفاضاً أكبر في حجم قناة الجذر (root-canal volume) وعرض القناة (canal width) مقارنة بالأنياب الضابطة.",
+   "takeaway_ar": "تُظهر الدراسة أن السحب التقويمي للأنياب المطمورة غير المكتملة قد يؤثر على نمو القناة الجذرية، مما يفرض ضرورة التقييم الدقيق لشكل الجذر وقناته سريرياً، مع ضرورة الحذر نظراً للطبيعة الاستكشافية للدراسة.",
+   "title_ar": "تقييم نمو الجذر في الأنياب الفكّية المطمورة (impacted maxillary canines) بعد السحب التقويمي (orthodontic traction): دراسة رصدية طولية بأثر رجعي باستخدام التصوير الطبقي المحوسب مخروطي الحزمة (cone-beam computed tomography)",
+   "doi": "10.1016/j.ajodo.2026.10.015",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43123537/"
+  },
+  {
+   "pmid": "43122514",
+   "title": "A Dyadic Classification Framework for the Ehlers-Danlos Syndromes",
+   "journal": "American journal of medical genetics. Part C, Seminars in medical genetics",
+   "pub_date": "2026-12",
+   "authors": "Malfait F, Bowen J, Byers PH et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This approach preserves clinically meaningful and widely recognized EDS categories while allowing incorporation of expanding molecular knowledge without repeated disruption of established terminology. This revised nosology provides a scalable and dynamic classification system, improves diagnostic specificity, facilitates research stratification, enables integration of emerging molecular knowledge while preserving clinically meaningful disease…",
+   "summary_ar": "قامت لجنة خبراء دولية بمراجعة شاملة لتصنيف متلازمات إهلر-دانلوس (Ehlers-Danlos Syndromes - EDS) وآلياتها الجزيئية لمعالجة قصور التصنيف الحالي. اعتمدت المراجعة على إطار تصنيف ثنائي يدمج التشخيص السريري مع التشخيص الجزيئي، مع تحديد الأنواع المشمولة والمستبعدة واستثناء النمط فرط الحركة (hEDS/HSD) لعدم وضوح أساسه الجزيئي بعد. يهدف هذا النظام الديناميكي إلى تحسين دقة التشخيص ودعم الطب الدقيق دون تعطيل المصطلحات القائمة.",
+   "takeaway_ar": "يقدم هذا الإطار الجديد تصنيفاً منقحاً يربط التشخيص السريري بالوراثي لمتلازمات إهلر-دانلوس (Ehlers-Danlos Syndromes)، مما يدعم دقة التشخيص والبحث، مع ضرورة تذكر أن اضطرابات فرط الحركة (hypermobility spectrum disorders) ما زالت قيد المراجعة لعدم اكتمال أدلتها الجزيئية.",
+   "title_ar": "إطار تصنيف ثنائي (Dyadic Classification Framework) لمتلازمات إهلر-دانلوس (Ehlers-Danlos Syndromes)",
+   "doi": "10.1002/ajmg.c.70042",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43122514/"
+  },
+  {
+   "pmid": "43122392",
+   "title": "Endodontic difficulty and prognostic assessment form use and adoption among Finnish general dental practitioners - a cross-sectional questionnaire study",
+   "journal": "Acta odontologica Scandinavica",
+   "pub_date": "2026-12",
+   "authors": "Kuosmanen R, Laitala ML, Anttonen V et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "There seems to be a clinical need for endodontic prognostic and difficulty assessment forms among Finnish dentists. Simple assessment forms like DPI and F-ENDO appear to have potential for adoption in general dental practice. Continuing education may support their adoption.",
+   "summary_ar": "هدفت الدراسة إلى استقصاء استخدام أطباء الأسنان في فنلندا لأساليب تقييم صعوبة علاج اللب (Endodontic difficulty) ومآل العلاج واحتياجاتهم لها، وتقديم استمارة جديدة مبسطة لتقييم صعوبة الحالات تسمى (F-ENDO). جُمعت البيانات عبر استبيان شمل (96) طبيباً، وأظهرت النتائج أن حوالي نصف المشاركين أقروا بوجود حاجة لمثل هذه الاستمارات، بينما استخدم (9%) فقط استمارة جمعية جراحي اللب الأمريكية (ECDAF)، في حين أبدى المشاركون توقّعاً أكبر لاستخدام مؤشر العملية السنية (Dental Practicality Index أو DPI) واستمارة (F-ENDO).",
+   "takeaway_ar": "تُظهر هذه الدراسة وجود حاجة سريرية لاستمارات تقييم سهلة لصعوبة علاج اللب (Endodontic difficulty)، مع احتمال أكبر لتبني النماذج البسيطة مثل (DPI) و(F-ENDO) في الممارسة العامة بدعم من التعليم المستمر، مع ضرورة الحذر نظراً لصغر حجم العينة.",
+   "title_ar": "استخدام وتبني استمارات تقييم صعوبة علاج اللب (Endodontic) والتنبؤ بمآل العلاج بين أطباء الأسنان العامين في فنلندا - دراسة استقصائية مقطعية",
+   "doi": "10.2340/aos.v85.47282",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43122392/"
+  },
+  {
+   "pmid": "43122081",
+   "title": "Correction: Graphene quantum dots remodel osteogenesis of human periodontal ligament stem cells under inflammatory microenvironment: an in vitro and in vivo study",
+   "journal": "Frontiers in bioengineering and biotechnology",
+   "pub_date": "2026-11",
+   "authors": "Deng S, Wu X, Chen S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "[This corrects the article DOI: 10.3389/fbioe.2026.1879913.].",
+   "summary_ar": "هذه المقالة تمثل تصحيحاً لورقة بحثية منشورة مسبقاً تتعلق بدراسة تأثير نقاط الجرافين الكمومية على الخلايا الجذعية للرباط السني اللثوي في بيئة التهابية مخبرياً وفي الحي الحيوي (in vivo). نظراً لكون النص ملخصاً لتصحيح مقالة، فإنه لا يحتوي على تفاصيل منهجية أو نتائج جديدة إضافية.",
+   "takeaway_ar": "ينبغي الرجوع إلى المقالة الأصلية للاطلاع على التفاصيل السريرية، حيث لا يقدم هذا التصحيح أدلة سريرية جديدة بذاته.",
+   "title_ar": "تصحيح: نقاط الجرافين الكمومية (Graphene quantum dots) تعيد تشكيل تكوين العظم (osteogenesis) لخلايا جذعية من الرباط السني اللثوي البشري (human periodontal ligament stem cells) تحت بيئة التهابية دقيقة: دراسة مخبرية وفي الححي الحيوي",
+   "doi": "10.3389/fbioe.2026.2031323",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43122081/"
+  },
+  {
+   "pmid": "43122079",
+   "title": "Correction: Clinical trends and utilization of clear aligner therapy among specialist orthodontists in Iran",
+   "journal": "Frontiers in oral health",
+   "pub_date": "2026-11",
+   "authors": "Frontiers Production Office",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "[This corrects the article DOI: 10.3389/froh.2026.1858028.].",
+   "summary_ar": "يمثل هذا النص إشعار تصحيح لمقالة علمية منشورة تتعلق بالاتجاهات السريرية واستخدام تقويم الأسنان الشفاف (clear aligner therapy) بين أخصائي تقويم الأسنان (specialist orthodontists) في إيران. لم يتضمن الملخص تفاصيل إضافية حول المنهجية أو النتائج نظراً لكونه تصحيحاً لمرجع بحثي.",
+   "takeaway_ar": "يجب الرجوع إلى المقالة الأصلية للاطلاع على الاستنتاجات السريرية نظراً لعدم توفر تفاصيل النتائج في إشعار التصحيح.",
+   "title_ar": "تصحيح: الاتجاهات السريرية واستخدام تقويم الأسنان الشفاف (clear aligner therapy) بين أخصائي تقويم الأسنان في إيران",
+   "doi": "10.3389/froh.2026.2023318",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43122079/"
+  },
+  {
+   "pmid": "43121670",
+   "title": "Nicotinamide mononucleotide replenishes intracellular NAD+ and is associated with metabolic changes in LPS-stimulated human periodontal ligament cells",
+   "journal": "Frontiers in dental medicine",
+   "pub_date": "2026-11",
+   "authors": "Kaewjaroenpisan K, Buranasin P, Nantakeeratipat T",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "NMN-mediated NAD+ replenishment coincided with attenuation of LPS-induced inflammatory gene expression and selective metabolic changes in LPS-stimulated HPDL cells. These findings highlight an association among NAD+ availability, inflammatory responsiveness, and metabolic homeostasis and support further investigation of NAD+ metabolism as a potential host-modulatory axis in periodontal inflammation.",
+   "summary_ar": "بحثthis الدراسة تأثير استعادة الثنائي النوكليوتيدي الأدنين النيكوتيناميدي (NAD+) بوساطة أحادي نُوكليوتيد النيكوتيناميد (NMN) على الاستجابات الالتهابية والاضطرابات الاستقلابية في خلايا الرباط السني البشري (HPDL cells) المُحفزة بالسكاريد الشحمي لبكتيريا اللثة (Pg LPS). أظهرت النتائج أن تحفيز الخلايا بالـ (LPS) أدى إلى خفض مستويات الـ (NAD+) وزيادة التعبير الجيني الالتهابي، بينما ساهم العلاج بالـ (NMN) في استعادة مستويات الـ (NAD+) وتخفيف التعبير الالتهابي مع إحداث تغييرات استقلابية انتقائية دون تطبيع شامل للملف الاستقلابي.",
+   "takeaway_ar": "تشير هذه النتائج إلى وجود ارتباط بين توفر الـ (NAD+) واستجابة الخلايا الالتهابية في الرباط السني، مما يدعم الأبحاث المستقبلية حول استقلاب الـ (NAD+) كمحور تعديل مناعي محتمل، مع ضرورة الحذر لكون الأدلة مقتصرة على دراسات مخبرية خلوية.",
+   "title_ar": "أحادِيُّ نُوكليوتيد النيكوتيناميد (Nicotinamide mononucleotide) يُعيد مخزون الثنائي النوكليوتيدي الأدنين النيكotinاميدي داخل الخلايا ويقترن بتغيرات استقلابية في خلايا الرباط السني البشري المحفزة بعدوى السكاريد الشحمي (LPS)",
+   "doi": "10.3389/fdmed.2026.1983521",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121670/"
+  },
+  {
+   "pmid": "43120885",
+   "title": "Frequentist and Bayesian analysis of a simulated periodontal randomized controlled trial: A methodological comparison",
+   "journal": "Journal of periodontology",
+   "pub_date": "2026-12",
+   "authors": "Glick M",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Both frameworks support the efficacy of the intervention in this single worked example. The Bayesian posterior probability statement offers a directly clinically interpretable answer to the question clinicians and patients ask, complementing the reproducible, assumption-transparent inference frequentist methods provide. This methodological illustration suggests that Bayesian analysis alongside conventional frequentist analysis merits…",
+   "summary_ar": "هدف البحث إلى مقارنة أطر التحليل التكراري والبيزي باستخدام بيانات تجربة عشوائية محكومة (RCT) مدتها 12 أسبوعاً (35 مريضاً في كل مجموعة) لتقييم معجون أسنان يحتوي على فلوريد القصدير (stannous fluoride toothpaste) مقارنة بمعجون تحكم في تقليل التهاب اللثة عبر نسبة النزف عند السبر (BOP). أظهر التحليل التكراري تأثيراً كبيراً للعلاج (p = 0.017)، بينما قدم التحليل البيزي متوسطاً لاحقاً قدره 6.35 نقطة مئوية مع عامل بيز (Bayes Factor) بلغ 5.1، مما يدعم فعالية التدخل.",
+   "takeaway_ar": "تدعم النتائج فعالية المعجون المدروس، ويُظهر التحليل البيزي احتمالات قابلة للتفسير سريرياً، مع ضرورة الحذر نظراً لكون الدراسة مبنية على بيانات محاكاة (simulated trial data).",
+   "title_ar": "التحليل التكراري (Frequentist) والبيزي (Bayesian) لتجربة عشوائية محكومة محاكاة في أمراض اللثة (Periodontal): مقارنة منهجية",
+   "doi": "10.1002/jper.70212",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120885/"
+  },
+  {
+   "pmid": "43120818",
+   "title": "Neutrophil enzyme activity screens for biologically active periodontal inflammation prior to bleeding on probing assessment: A multicenter prospective study",
+   "journal": "Journal of periodontology",
+   "pub_date": "2026-12",
+   "authors": "Zenobia C, Elebyary O, Singhal S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "BOP and NEA represent related but biologically distinct dimensions of periodontal inflammation. The neutrophil enzyme activity (NEA)-based point-of-care test provides a standardized, operator-independent assessment of oral inflammatory load that complements conventional examination and enhances the identification and monitoring of active periodontal inflammation. These findings support the potential integration of NEA testing into routine…",
+   "summary_ar": "هدفت هذه الدراسة متعددة المراكز إلى مقارنة الأداء السريري للنزف عند السبر (BOP) مع اختبار نشاط إنزيم العدلات (NEA) المعتمد على نقطة الرعاية لتقييم التهاب دواعم السิ่ง النشط بيولوجياً ومراقبة الاستجابة للعلاج لدى 375 مشاركاً. أظهر اختبار نشاط إنزيم العدلات ارتباطاً قوياً بعدلات الفم المخبرية وأداءً تشخيصياً متفوقاً (AUC 0.89 مقابل 0.68) في تحديد العبء الالتهابي، مع تقليل التباين المرتبط بالفاحص مقارنة بالفحص السريري التقليدي.",
+   "takeaway_ar": "يوفر اختبار نشاط إنزيم العدلات (NEA) تقييمًا موضوعيًا ومستقلًا عن الفاحص للعبء الالتهابي الفموي يكمل الفحص التقليدي، رغم الحاجة لمزيد من الحذر في استنتاج الأدلة السريرية المطلقة.",
+   "title_ar": "فحص نشاط إنزيم العدلات (Neutrophil enzyme activity) للكشف عن التهاب دواعم السิ่ง (Periodontal inflammation) النشط بيولوجياً قبل تقييم النزف عند السبر (Bleeding on probing): دراسة متعددة المراكز استباقية",
+   "doi": "10.1002/jper.70219",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120818/"
+  },
+  {
+   "pmid": "43120417",
+   "title": "Oral health profile and prevalence patterns of oral conditions among adolescents: a retrospective study from a tertiary dental centre in Nigeria",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Femi-Akinlosotu OM, Adeniji KO, Fadipe OT et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Periodontal diseases were the most common oral disorders among the studied population, particularly in females. However, the apparent gender disparity likely reflects differences in health-seeking behaviour. These findings highlight the need for targeted prevention and early treatment, alongside strategies that encourage improved health-seeking behaviour among male adolescents, to reduce the burden of oral diseases and improve overall health…",
+   "summary_ar": "هدف البحث إلى تقييم الملف الصحي الفموي وأنماط الحالات الفموية بين المراهقين في إيبادان (Ibadan)، نيجيريا. أُجريت مراجعة رجعية لبيانات 336 مريضاً مراهقاً تتراوح أعمارهم بين 10 و19 عاماً في مركز طب الأسنان التابع لمستشفى جامعة الكلية (UCH) بين عامي 2021 و2023. أظهرت النتائج أن التهاب اللثة الهامشي المزمن المعمم (generalised chronic marginal gingivitis) وسوء الإطباق (malocclusion) كانا من أكثر الحالات شيوعاً، مع تسجيل الإناث نسبة أعلى من الحالات مقارنة بالذكور.",
+   "takeaway_ar": "تشير هذه النتائج إلى أن أمراض اللثة (periodontal diseases) شائعة بين المراهقين وخصوصاً الإناث، ورغم ذلك فإن هذا التفاوت بين الجنسين قد يعكس اختلافات في السلوك الباحث عن الرعاية الصحية، لذا يجب الحذر عند تفسير هذه البيانات وتوجيه برامج الوقاية لتشمل كلا الجنسين.",
+   "title_ar": "الملخص الصحي الفموي وأنماط انتشار الحالات الفموية بين المراهقين: دراسة رجعية من مركز طب أسنان ثالثي في نيجيريا (Nigeria)",
+   "doi": "10.1186/s12903-026-09676-7",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120417/"
+  },
+  {
+   "pmid": "43120368",
+   "title": "Insights into the complexity of navigating dental care for Aboriginal and Torres Strait Islander people with kidney failure",
+   "journal": "BMC nephrology",
+   "pub_date": "2026-09",
+   "authors": "Sethi S, Poirier B, Hedges J et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "general",
+     "label": "عام"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This study highlights the burden of oral disease for Aboriginal and/or Torres Strait Islander People undergoing renal dialysis and provides evidence to inform a change in dental service delivery.",
+   "summary_ar": "هدفت الدراسة إلى توفير دعم سناني آمن ثقافياً لمرضى الفشل الكلوي الخاضعين لغسيل الكلى (dialysis) من السكان الأصليين في جنوب أستراليا، وتقييم تأثير صحة الفم والنتائج الصحية الأخرى. شملت الدراسة 36 مشاركاً بالغاً خضعوا لفحوصات سريرية ومقابلات، حيث تم تقديم الدعم السناني لهم ومتابعتهم لمدة عام. أظهرت النتائج أن أكثر من 60% اعتبروا أن سوء صحة الفم يحرمهم من قائمة انتظار زراعة الكلى (renal transplant)، وقد تمكن 57% من تحقيق الإحراز السناني المطلوب للتأهل للزراعة بنهاية فترة المتابعة.",
+   "takeaway_ar": "تسلط الدراسة الضوء على العبء الكبير لأمراض الفم لدى مرضى الفشل الكلوي الخاضعين لغسيل الكلى، مما يؤكد الحاجة الملحة لتغيير تقديم الخدمات السنانية، مع ضرورة أخذ حجم العينة الصغير في الاعتبار عند تعميم النتائج.",
+   "title_ar": "رؤى حول تعقيدات الحصول على الرعاية السنانية (dental care) لسكان الأصليين الأستراليين المصابين بفشل كلوي (kidney failure)",
+   "doi": "10.1186/s12882-026-05363-5",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120368/"
+  },
+  {
+   "pmid": "43120302",
+   "title": "CBCT classification method for midpalatal suture maturation: validity assessment by micro-CT",
+   "journal": "BMC medical imaging",
+   "pub_date": "2026-12",
+   "authors": "Nikolov C, Khazaei Y, Walter E et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Within the limitations of this late-adult ex vivo sample, CBCT-based assessment did not accurately identify ossification or remodelling of the midpalatal suture when compared with micro-CT. The validity of stages D and E of the CBCT-based MPSM classification proposed by Angelieri et al. could not be confirmed. Likewise, the radiologic characteristics underlying the five-stage MPSM classification did not show consistent correspondence with the…",
+   "summary_ar": "هدفَت هذه الدراسة إلى تقييم صحة تصنيف نضج الدُّرز المتوسط الحنكي (MPSM) المعتمد على الأشعة المخروطية المحوسبة (CBCT) من خلال مقارنته المباشرة بالأشعة الدقيقة المحوسبة (micro-CT) لعينة من المتبرعين بالبشر (9 أفراد، تتراوح أعمارهم بين 58 و87 عاماً). أظهرت النتائج أن تقييم (CBCT) لم يحدد بدقة تعظّم أو إعادة تشكيل الدُّرز المتوسط الحنكي، ولم يتم تأكيد صلاحية المرحلتين (D) و(E) من التصنيف، كما لم تُظهر الخصائص الإشعاعية تطابقاً ثابتاً مع مورفولوجيا (micro-CT).",
+   "takeaway_ar": "لا يُعتمد على تقييم (CBCT) بدقة لتحديد حالة تعظّم الدُّرز المتوسط الحنكي في البالغين متأخري العمر، مما يتطلب الحذر عند اتخاذ القرار السريري لتوسيع الفك العلوي.",
+   "title_ar": "طريقة تصنيف الأشعة المخروطية المحوسبة (CBCT) لنضج الدُّرز المتوسط الحنكي (Midpalatal suture maturation): تقييم الصلاحية باستخدام الأشعة الدقيقة المحوسبة (Micro-CT)",
+   "doi": "10.1186/s12880-026-03093-6",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120302/"
+  },
+  {
+   "pmid": "43120274",
+   "title": "Evaluation of a deep learning-based system for automated assessment of tooth wear severity on intraoral scans",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Dong XS, Zhang LX, Sheng X et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "TWGS exhibits superior accuracy and efficiency in determining occlusal/incisal wear degree in both IOS and PT datasets. The class balancing technique significantly improves the performance of TWGS in grading severe wear. TWGS represents a promising adjunct for two-dimensional image‑based assessment of tooth wear severity.",
+   "summary_ar": "هدفت هذه الدراسة إلى توسيع تطبيق نظام تصنيف شدة تآكل الأسنان (TWGS) ليشمل المسحات داخل الفم (IOS)، مع تحسين دقة النموذج من خلال توسيع العينات وموازنة الفئات. استخدمت الدراسة صوراً إكلينيكية (268 مسحة داخل الفم و257 صورة فوتوغرافية داخل الفم) لنماذج التقسيم والتصنيف المدعومة بخوارزميات الذكاء الاصطناعي (AI). أظهرت النتائج تفوق مسحات الفم في أداء التقسيم، بينما حققت كلتا الطريقتين دقة مقارنة في تصنيف تآكل الأسنان، وأظهر النظام دقة أعلى ووقتاً أسرع مقارنة بالأطباء المبتدئين ومتوسطي الخبرة.",
+   "takeaway_ar": "يُعد نظام (TWGS) أداة مساعدة واعدة لتقييم تآكل الأسنان بدقة وكفاءة عالية، ولكن يجب الانتباه إلى انخفاض دقة النماذج عند التحقق عبر مجموعات بيانات مختلفة.",
+   "title_ar": "تقييم نظام يعتمد على التعلم العميق (Deep Learning-based) للتقييم التلقائي لشدة تآكل الأسنان (Tooth Wear Severity) على المسحات داخل الفم (Intraoral Scans)",
+   "doi": "10.1186/s12903-026-09772-8",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120274/"
+  },
+  {
+   "pmid": "43120115",
+   "title": "WTAP Promotes Macrophage Pyroptosis and Exacerbates Periodontal Inflammation in Periodontitis Via the circPVT1/KLF6/SPRY1 Axis",
+   "journal": "Inflammation",
+   "pub_date": "2026-09",
+   "authors": "Zhang J, Sano H, Tomokiyo A et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "WTAP increases circPVT1 expression by promoting m6A modification via IGF2BP2. CircPVT1 potentially promotes macrophage pyroptosis and accelerates periodontal inflammation via KLF6 and SPRY1.",
+   "summary_ar": "هدفت هذه الدراسة إلى بحث آلية عمل بروتين WTAP في مرض التهاب دواعم السن (Periodontitis) من خلال موت الخلايا المبرمج للبالعات الكبيرة (Macrophage pyroptosis). تم جمع أقمشة دواعم السن من مرضى ومتطوعين أصحاء، وإنشاء نماذج لفئران وخلايا، حيث أظهرت النتائج ارتفاع مستويات WTAP وcircPVT1 وKLF6 وSPRY1 في حالات التهاب دواعم السن، بينما أدى تقليل WTAP إلى تخفيف موت الخلايا المبرمج والالتهاب عبر مسارات جزيئية متعددة تشمل تعديلات m6A.",
+   "takeaway_ar": "تشير هذه النتائج إلى أن استهداف محور WTAP/circPVT1 قد يقدم مستقبلاً طرقاً علاجية جديدة للسيطرة على التهاب دواعم السن (Periodontitis)، إلا أن الأدلة ما زالت مقتصرة على النماذج المخبرية وتتطلب مزيداً من التحقيق السريري.",
+   "title_ar": "بروتين WTAP يعزز موت الخلايا المبرمج (Pyroptosis) للـ macrophages ويفاقم التهاب دواعم السن (Periodontitis) عبر محور circPVT1/KLF6/SPRY1",
+   "doi": "10.1007/s10753-026-02604-5",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43120115/"
+  },
+  {
+   "pmid": "43119781",
+   "title": "Survival, Failure Timing, and Restoration-Related Risk in 3.3-mm Narrow-Diameter Implants: A Routine-Care Cohort Study",
+   "journal": "Clinical implant dentistry and related research",
+   "pub_date": "2026-12",
+   "authors": "Asbi T, Meinster I, Cahana S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In this large routine-care cohort, 3.3-mm narrow-diameter implants showed high survival over a median follow-up of approximately 4 years; the 10-year estimate was based on few implants remaining at risk and should be interpreted cautiously. Immediate implant placement, 10-mm implant length, and current smoking were associated with higher failure hazard, whereas structured periodontal maintenance and selected site- and augmentation-related…",
+   "summary_ar": "هدفت الدراسة إلى تقدير معدل بقاء غرسات الأسنان (Dental Implants) ذات القطر الضيق (3.3 مم) وتحديد مؤشرات المخاطر المرتبطة بفشلها باستخدام سجلات إلكترونية متعددة المراكز شملت 17378 غرسة. أظهرت النتائج معدلات بقاء عالية نسبياً على مدى متابعة متوسطة بلغت 4.05 سنوات، حيث حدث معظم الفشل خلال السنة الأولى، واقترنت الغرسات الفورية والتدخين بزيادة خطر الفشل، بينما ارتبط الصيانة اللثوية المنتظمة بانخفاضه.",
+   "takeaway_ar": "تُظهر غرسات الأسنان ذات القطر الضيق معدلات بقاء جيدة في الرعاية الروتينية، مع ضرورة الحذر في التعامل مع عوامل المخاطر مثل التدخين والغرسات الفورية، مع الإشارة إلى أن تقديرات المدى الطويل تحتاج لتفسير بحذر نظراً لقلة الغرسات المتبقية.",
+   "title_ar": "البقاء، توقيت الفشل، ومخاطر الترميم في غرسات الأسنان ذات القطر الضيق 3.3 مم (3.3-mm Narrow-Diameter Implants): دراسة أقران للرعاية الروتينية",
+   "doi": "10.1111/cid.70204",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43119781/"
+  },
+  {
+   "pmid": "43119068",
+   "title": "Periodontal Changes in Teeth Adjacent to Dental Implants During Supportive Periodontal Care: A Retrospective Study",
+   "journal": "Journal of dentistry",
+   "pub_date": "2026-12",
+   "authors": "Naab M, Wolters M, Auer DL et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Within the selected cohort, no statistically significant difference in annual clinical attachment loss was detected between implant-adjacent teeth and matched non-adjacent teeth during SPC, despite less favorable baseline conditions at TAI.",
+   "summary_ar": "هذه دراسة استرجاعية (Retrospective Study) لتقييم الاستقرار اللثوي للأسنان المجاورة للزرعات مقارنة بأسنان أخرى غير مجاورة لدى مرضى التهاب اللثة (Periodontitis) الخاضعين لرعاية اللثة الداعمة (SPC). شملت الدراسة 90 مريضاً، وأظهرت النتائج عدم وجود فروق ذات دلالة إحصائية في معدل فقدان الارتباط السريري (Clinical Attachment Level) السنوي بين الأسنان المجاورة للزرعات والأسنان المقارنة.",
+   "takeaway_ar": "لا تشهد الأسنان المجاورة لزرعات الأسنان معدلاً أكبر من فقدان الارتباط السريري مقارنة بالأسنان الأخرى أثناء رعاية اللثة الداعمة، مع ضرورة الانتباه إلى أن هذه النتائج مستمدة من دراسة استرجاعية ذات عينة محددة.",
+   "title_ar": "التغيرات اللثوية (Periodontal) في الأسنان المجاورة لزرعات الأسنان (Dental Implants) خلال رعاية اللثة الداعمة (Supportive Periodontal Care): دراسة استرجاعية",
+   "doi": "10.1016/j.jdent.2026.107216",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43119068/"
+  },
+  {
+   "pmid": "43118992",
+   "title": "Periodontal Health and Metabolome Among Japanese Adults: A Cross-Sectional Analysis Using the Tohoku Medical Megabank Study",
+   "journal": "Journal of clinical periodontology",
+   "pub_date": "2026-12",
+   "authors": "Kiuchi S, Nakaya K, Aida J et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Gingival inflammation, periodontal pockets and the number of teeth showed distinct associations with systemic metabolite profiles, highlighting a potential relationship between periodontal health and systemic metabolism.",
+   "summary_ar": "هدفت هذه الدراسة المقطعية التي شملت 14,777 بالغاً يابانيّاً إلى تقييم العلاقة بين مؤشرات صحة اللثة -مثل التهاب اللثة (gingival inflammation) والجيوب اللثوية (periodontal pockets) وعدد الأسنان- و43 مستقلباً في البلازما (plasma metabolites). أظهرت النتائج أن زيادة عمق الجيوب ترتبط بانخفاض بعض مستقلبات الأحماض الأمينية الأساسية، بينما ترتبط زيادة النزف اللثوي وعدد الأسنان بمستقلبات أخرى تشمل أجسام الكيتون (ketone bodies) والأحماض الدهنية. تشير هذه النتائج إلى وجود ارتباط محتمل بين صحة اللثة والتمثيل الغذائي الجهازي.",
+   "takeaway_ar": "تشير هذه الدراسة المقطعية إلى وجود ارتباط محتمل بين صحة اللثة والملف الاستقلابي الجهازي، ولكن نظراً لطبيعة الدراسة، لا يمكن الجزم بوجود علاقة سببية ويتطلب الأمر مزيداً من البحث السريري لتأكيد هذه الآليات.",
+   "title_ar": "الصحة اللثوية (Periodontal health) والاستقلاب (Metabolome) بين البالغين اليابانيين: تحليل مقطعي باستخدام دراسة بنك توهوكو الطبي الضخم",
+   "doi": "10.1111/jcpe.70232",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43118992/"
+  },
+  {
+   "pmid": "43118896",
+   "title": "Descriptive Proteomic Profiling of Equine Periodontal Ligament Stem Cell-derived Exosome: Osteogenesis-Associated Protein and Enriched Signaling Pathway",
+   "journal": "Animal bioscience",
+   "pub_date": "2026-11",
+   "authors": "Purwaningrum M, Deliaputri R, Haryanto A",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Exosome derived from ePDLSC have regenerative and restorative potential in bone tissue engineering (BTE).",
+   "summary_ar": "هدفت الدراسة إلى توصيف الخلايا الجذعية للرباط الدعمي للأسنان لدى الخيول (Equine Periodontal Ligament Stem Cells - ePDLSCs) والإكسوسوم المشتق منها (ePDLSCs-exo)، وتحليل الملامح البروتيومية (Proteomic profiles) ومسارات الإشارات المحتملة المرتبطة بتكوين العظم والمناعة. تم عزل الخلايا والإكسوسوم وتوصيفهما باستخدام تقنيات قياس النانو (Nanoparticle Tracking Analysis) وقياس الطيف الكتلوي عالي الدقة (High-Resolution Mass Spectrometry). أظهرت النتائج أن الإكسوسوم يحتوي على بروتينات مرتبطة بتكوين العظم وينشط مسارات إشارات مثل (PI3K-Akt) و(WNT) و(MAPK)، مما يشير إلى دوره المحتمل في تجديد الأنسجة.",
+   "takeaway_ar": "تقدم هذه الدراسة البروتيومية أساساً فهمياً لدعم دور إكسوسوم الخلايا الجذعية للرباط الدعمي للأسنان في هندسة أنسجة العظام (Bone Tissue Engineering)، إلا أن النتائج اقتصرت على التحليل المخبري وتتطلب مزيداً من الدراسات السريرية.",
+   "title_ar": "التوصيف البروتيومي الوصفي لحويصلات الإكسوسوم المشتقة من خلايا جذعية في الرباط الدعمي للأسنان لدى الخيول (Equine Periodontal Ligament Stem Cell-derived Exosome): البروتينات المرتبطة بتكوين العظم (Osteogenesis) ومسارات الإشارات الغنية",
+   "doi": "10.5713/ab.260699",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43118896/"
+  },
+  {
+   "pmid": "43118569",
+   "title": "Aerobic and resistance exercises alter alveolar bone quality in estrogen-deficient female mice undergoing orthodontic tooth movement",
+   "journal": "Archives of oral biology",
+   "pub_date": "2026-11",
+   "authors": "Reis-Canaan JC, Machado PG, Ribeiro LB et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Aerobic and resistance training improved selected alveolar bone parameters and reduced mechanically induced OTM in ovariectomized female mice, with modality-specific effects on bone microarchitecture.",
+   "summary_ar": "هدفت الدراسة إلى تقييم تأثيرات تدريبات المقاومة والهوائية على جودة العظم السنخي وحركة الأسنان التقويمية (OTM) في فئران خاضعة لاستئصال المبيض (ovariectomy). شملت المنهجية استخدام 54 فأرة قُسّمت إلى مجموعات غير مدربة، ومجموعات تدريب مقاومة أو هوائية لمدة ثمانية أسابيع، مع تحفيز حركة الأسنان التقويمية في آخر 14 يوماً، وتقييم العظم بتقنية التصوير المقطعي الدقيق (micro-CT)، والنسيج المرضي، وتفاعل البلمرة المتسلسل الكمي (qPCR). أظهرت النتائج أن كلا نوعي التمارين حسّنا من معاملات العظم السنخي وقللا من حركة الأسنان التقويمية مقارنة بالفئران ناقصة الإستروجين غير المدربة، مع وجود تأثيرات خاصة بكل نوع تمارين على البنية الدقيقة للعظم.",
+   "takeaway_ar": "تشير هذه النتائج التجريبية على الحيوانات إلى أن التمارين الرياضية قد تحسن جودة العظم السنخي وتؤثر على حركة الأسنان التقويمية في حالات نقص الإستروجين، ولكنها تظل دراسة حيوانية تتطلب الحذر وعدم المبالغة عند نقلها للممارسة السريرية البشرية.",
+   "title_ar": "التمارين الهوائية (aerobic exercises) تمارين المقاومة (resistance exercises) تغيرا جودة العظم السنخي (alveolar bone quality) لدى إناث الفئران ناقصة الإستروجين الخاضعة لحركة الأسنان التقويمية (orthodontic tooth movement)",
+   "doi": "10.1016/j.archoralbio.2026.106814",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43118569/"
+  },
+  {
+   "pmid": "43118515",
+   "title": "FSH drives macrophage M1 polarization via lipid metabolic reprogramming to aggravate periodontal inflammation",
+   "journal": "International immunopharmacology",
+   "pub_date": "2026-12",
+   "authors": "Tang H, Chen J, Liao Y et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Importantly, FSH neutralizing antibodies, acting as an immunomodulatory agent, effectively alleviated periodontal inflammation in OVX mice, demonstrating that pharmacological blockade of FSH/FSHR signaling shifts macrophage polarization away from the pro-inflammatory M1 phenotype. These findings identify the FSH/FSHR-PI3K-AKT-AGPS axis as a potential immunopharmacological target for periodontitis.",
+   "summary_ar": "بحث هذا التلخيص دور الهرمون المنشط للحوصلة (FSH) في التهاب دواعم السن (periodontitis) باستخدام نماذج الفئران (ovariectomized mouse model)، حيث أظهرت النتائج أن ارتباط الهرمون بمستقبله (FSHR) يفاقم الالتهاب وتدمير الأنسجة عبر تفعيل مسار (PI3K-AKT) وزيادة استقطاب الخلايا البلعمية الكبيرة (macrophages) نحو النمط المؤيد للالتهاب (M1). كما تبين أن استخدام الأجسام المضادة المعادلة للهرمون أو تعطيل الجينات المستهدفة يخفف من حدة الالتهاب السنخي.",
+   "takeaway_ar": "يمثل محور إشارات (FSH/FSHR) هدفاً علاجياً مناعياً محتملاً لعلاج التهاب دواعم السن، إلا أن هذه الأدلة مستمدة من دراسات حيوانية تتطلب مزيداً من التحقق السريري قبل تطبيقها على البشر.",
+   "title_ar": "الهرمون المنشط للحوصلة (FSH) يحفز استقطاب الخلايا البلعمية الكبيرة من النمط الأول (M1 macrophage polarization) عبر إعادة برمجة الأيض الدهني لتفاقم الالتهاب السنخي (periodontal inflammation)",
+   "doi": "10.1016/j.intimp.2026.117752",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43118515/"
+  },
+  {
+   "pmid": "43118217",
+   "title": "Impact of untreated periodontitis, periodontal treatment, and regular dental prophylaxis on chronic kidney disease outcomes",
+   "journal": "PloS one",
+   "pub_date": "2026-12",
+   "authors": "Silvey SG, Deeb JG, Bajaj JS et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Untreated periodontitis is associated with increased risks of incident CKD, accelerated eGFR decline, and new-onset albuminuria. Periodontal treatment and routine dental prophylaxis are associated with attenuated risks across these outcomes. Even among individuals without periodontitis, regular dental prophylaxis is associated with a lower likelihood of CKD development and progression.",
+   "summary_ar": "قامت هذه الدراسة بتقييم العلاقة بين التهاب الدعم السني (Periodontitis)، والتدخلات السنية، ونتائج مرض الكلى المزمن (Chronic Kidney Disease) باستخدام بيانات 86,376 من المحاربين القدامى في الولايات المتحدة. أظهرت النتائج أن التهاب الدعم السني غير المعالج يرتبط بزيادة مخاطر الإصابة بمرض الكلى المزمن وانخفاض معدل الترشيح الكبيبي (eGFR)، بينما ارتبط العلاج اللثوي والوقاية السنية المنتظمة بتقليل هذه المخاطر.",
+   "takeaway_ar": "تشير النتائج إلى ارتباط العلاج اللثوي والوقاية السنية بانخفاض مخاطر تطور مرض الكلى المزمن، مع ضرورة توخي الحذر نظراً لأن طبيعة الدراسة الاسترجاعية تحد من إثبات العلاقة السببية القاطعة.",
+   "title_ar": "تأثير التهاب الدعم السني (Periodontitis) غير المعالج، والعلاج اللثوي، والوقاية السنية المنتظمة على نتائج مرض الكلى المزمن (Chronic Kidney Disease)",
+   "doi": "10.1371/journal.pone.0349965",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43118217/"
+  }
+ ]
+}
