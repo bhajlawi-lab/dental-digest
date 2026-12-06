@@ -1,0 +1,702 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T16:13+03:00",
+ "ai_summaries": true,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43144398",
+   "title": "Pain Outcomes Following Calcium Citrate, Ibuprofen, or Placebo Administration After Orthodontic Elastic Separator Placement: A Three-Arm Randomized Controlled Trial",
+   "journal": "Clinical, cosmetic and investigational dentistry",
+   "pub_date": "2026-12",
+   "authors": "Atif SA, Al-Ashtal A, Al-Labani MA et al.",
+   "study_type": "تجربة سريرية",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Under the conditions of this trial, no statistically significant differences in pain intensity trajectories were detected among the ibuprofen, calcium citrate, and placebo groups. These findings do not establish equivalence among the interventions. The secondary findings concerning the onset and duration of pain relief should be interpreted cautiously. Further adequately powered studies with optimized dosing regimens and standardized assessment…",
+   "summary_ar": "هدف البحث إلى مقارنة تأثير الإيبوبروفين، وسيترات الكالسيوم، والدواء الوهمي (Placebo) على شدة الألم بعد وضع الفواصل التقويمية المرنة (Elastic Separators). شملت الدراسة تجربة سريرية عشوائية (Randomized Controlled Trial) لـ 78 مشاركاً تم توزيعهم على مجموعات العلاج. أظهرت النتائج انخفاضاً ملحوظاً في شدة الألم بمرور الوقت في جميع المجموعات، مع عدم وجود فروق ذات دلالة إحصائية بين المجموعات في مسار شدة الألم.",
+   "takeaway_ar": "لا توجد فروق ذات دلالة إحصائية بين الإيبوبروفين أو سيترات الكالسيوم أو الدواء الوهمي في تخفيف الألم التقويمي، لذا يجب تفسير النتائج بحذر والانتظار لمزيد من الدراسات المؤكدة قبل تغيير الممارسة السريرية.",
+   "title_ar": "نتائج الألم بعد إعطاء سيترات الكالسيوم (Calcium Citrate)، أو الإيبوبروفين (Ibuprofen)، أو الدواء الوهمي (Placebo) بعد وضع الفواصل التقويمية المرنة (Elastic Separators): تجربة سريرية عشوائية ثلاثية الأذرع",
+   "doi": "10.2147/CCIDE.S656311",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43144398/"
+  },
+  {
+   "pmid": "43144372",
+   "title": "Periodontal Medicine: A Narrative Review on Linking Periodontal and Systemic Health Through Interprofessional Care",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Bhalodi A, Ghetiya SM, Javia T et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Communication, patient education, and appropriate referrals between dental and medical professionals can support coordinated care. Further well-designed studies are needed to clarify causal pathways and evaluate clinically important systemic outcomes.",
+   "summary_ar": "تناولت هذه المراجعة السردية الروابط المقترحة بين التهاب اللثة (Periododontitis) والعديد من الحالات الجهازية (Systemic conditions) مثل السكري (Diabetes) وأمراض القلب والأوعية الدموية. أظهرت النتائج وجود علاقة ثنائية الاتجاه بين السكري والتهاب اللثة، مع أدلة تشير إلى أن علاج اللثة قد يحسن بشكل طفيف ضبط السكر في الدم، بينما تظل الأدلة المتعلقة بالحالات الأخرى قائمة على ملاحظات ولا تثبت السببية.",
+   "takeaway_ar": "يُعد تقييم وعلاج اللثة مهمًا للسيطرة على التهابات الفم، ولكن الأدلة الحالية لا تؤكد بعد أن علاج اللثة يمنع الأحداث الجهازية، مما يتطلب تعاوناً وثيقاً بين أطباء الأسنان والأطباء البشريين ومزيداً من الأبحاث.",
+   "title_ar": "طب اللثة (Periodontal Medicine): مراجعة سردية حول ربط صحة اللثة والصحة العامة من خلال الرعاية المهنية المشتركة",
+   "doi": "10.7759/cureus.119165",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43144372/"
+  },
+  {
+   "pmid": "43143938",
+   "title": "The Influence of Second-Generation Platelet Concentrates on Acceleration of Graft Maturation and Bone Formation in the Maxillary Sinus: A Systematic Review and Meta-analysis",
+   "journal": "Journal of maxillofacial and oral surgery",
+   "pub_date": "2026-10",
+   "authors": "Shahvali N, Bagherianlemraski M, Hooshiar MH et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Current evidence does not conclusively demonstrate that PRF derivatives increase final bone volume in sinus augmentation, but they may accelerate graft maturation and could shorten treatment timelines in selected cases, although this finding is based on limited evidence with methodological limitations. Heterogeneity in PRF protocols and high risk of performance bias limit firm recommendations. Larger, standardized RCTs are needed.",
+   "summary_ar": "قامت هذه المراجعة المنهجية والتحليل التلوي بتقييم فعالية مشتقات الفيبرين الغني بالصفيحات (PRF derivatives) في رفع الجيوب الفكية (Maxillary Sinus Augmentation) وتكوين العظم. شملت الدراسة 7 تجارب معلّقة (تضمنت 142 مريضاً و185 عملية رفع) قارنت بين استخدام مشتقات الصفيحات والطرق التقليدية للتطعيم العظمي. أظهرت النتائج أن مشتقات الصفيحات لم تزيد بشكل مؤكد إحصائياً حجم العظم الجديد النهائي، لكنها قد تساهم في تسارع نضج الطعم (Graft maturation) مما قد يقلص فترات العلاج.",
+   "takeaway_ar": "لا توجد أدلة حاسمة على أن مشتقات الصفيحات تزيد من حجم العظم النهائي في رفع الجيوب الفكية، ورغم احتمال تسريعها لنضج الطعم وتقليص وقت العلاج، إلا أن هذه النتائج محدودة بوجود قصور منهجي وتفاوت في البروتوكولات وتتطلب بحوثاً إضافية.",
+   "title_ar": "تأثير مركزات الصفيحات الدموية من الجيل الثاني (Second-Generation Platelet Concentrates) على تسارع نضج الطعم وتكوين العظم في الجيوب الفكية (Maxillary Sinus): مراجعة منهجية وتحليل تلوي (Meta-analysis)",
+   "doi": "10.1007/s12663-026-03291-3",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143938/"
+  },
+  {
+   "pmid": "43143953",
+   "title": "Management of Periodontal Abscess Through the Use of a Collagen Hydrogel: A Case Report",
+   "journal": "Case reports in dentistry",
+   "pub_date": "2026-12",
+   "authors": "Curcio J, Lanzetti J, Crupi A et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Most dentists prescribe antibiotics for the treatment of PAs in the absence of clinical evidence, thereby contributing to increased antibiotic resistance. Although further evidence is required, this clinical case suggests that professional mechanical periodontal therapy (PMPR), combined with a collagen-based hydrogel, could lead to the resolution of certain PA cases, limiting the need for systemic antibiotics.",
+   "summary_ar": "هدفت هذه الدراسة لتقييم بروتوكول لعلاج خراج دواعم السن (Periodontal Abscess) يتجنب استخدام المضادات الحيوية للحد من مقاومة الأدوية. تم عرض حالة مريضة تبلغ من العمر 70 عاماً تعاني من خراج في السن 1.6، حيث تم علاجها باستخدام التنظيف والـتطيير المهني الميكانيكي للبلاك (Professional Mechanical Plaque Removal - PMPR) مع تطبيق هيدروجيل الكولاجين (Collagen Hydrogel). أظهرت المتابعة بعد 3 أشهر التئاماً سريرياً جيداً وحلّ للحالة الحادة.",
+   "takeaway_ar": "يشير هذا التقرير إلى أن استخدام (PMPR) مع هيدروجيل الكولاجين قد يساعد في علاج بعض حالات خراج دواعم السن بدون مضادات حيوية، ورغم ذلك تبقى هناك حاجة لأدلة إضافية لتأكيد فعالية هذا النهج.",
+   "title_ar": "تدبير خراج دواعم السن (Periodontal Abscess) باستخدام هيدروجيل الكولاجين (Collagen Hydrogel): تقرير حالة",
+   "doi": "10.1155/crid/6526442",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143953/"
+  },
+  {
+   "pmid": "43143936",
+   "title": "Does Ridge Morphology Affect the Location of the Inferior Alveolar Canal?",
+   "journal": "Journal of maxillofacial and oral surgery",
+   "pub_date": "2024-12",
+   "authors": "Anbiaee N, Goudarzi F, Stanbouly D",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Alveolar ridge morphology can affect the buccolingual and vertical location of the inferior alveolar canal.",
+   "summary_ar": "بحثthis الدراسة العلاقة بين موضع قناة الفك السفلي (Inferior Alveolar Canal) والخصائص التشريحية لمورفولوجيا العظم السنخي (Alveolar Ridge Morphology). تم فحص الموقع العمودي والدهليزي اللساني (Buccolingual) للقناة وفقاً لحالة الأسنان، والمنطقة السنخية، والجنس. أظهرت النتائج وجود ارتباط دائم ذو دلالة إحصائية بين موقع القناة وكل من مورفولوجيا العظم، وحالة الأسنان (أسنان موجودة أو فاقدة)، ومنطقة العظم السنخي.",
+   "takeaway_ar": "تشير النتائج إلى أن مورفولوجيا العظم السنخي تؤثر على موقع قناة الفك السفلي، مما يستوجب الحذر السريري ودراسة التشريح الفردي بدقة دون المبالغة في تعميم الأدلة نظراً لطبيعة الدراسة.",
+   "title_ar": "هل تؤثر مورفولوجيا العظم السنخي (Alveolar Ridge Morphology) على موقع قناة السفلية للفك (Inferior Alveolar Canal)?",
+   "doi": "10.1007/s12663-024-02385-0",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143936/"
+  },
+  {
+   "pmid": "43143904",
+   "title": "Exploring the Impact of Only 20-Second Ultraviolet Irradiation on Stability of Titanium Dental Implants: A Prospective Randomized Controlled Trial",
+   "journal": "Journal of maxillofacial and oral surgery",
+   "pub_date": "2025-11",
+   "authors": "Pathak S, Manodh P, Deepanjali M et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "prosth",
+     "label": "تعويضات"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Photofunctionalization using a 20-second UV exposure significantly enhanced implant stability over time, potentially allowing for earlier loading. While the study's small sample size limits broad generalizability, findings support the feasibility of 20-seconds photofunctionalization. The study was not registered in a clinical trials registry, which may impact transparency.",
+   "summary_ar": "بحث هذا الاستنتاج تأثير تقنية التنشيط الضوئي (Photofunctionalization) عبر التعرض للأشعة فوق البنفسجية (Ultraviolet - UV) لمدة 20 ثانية على ثبات الغرسات. أُجريت تجربة سريرية معشاة ذات شواهد (Prospective Randomized Controlled Trial) على 22 موقع غرسة لدى مرضى يعانون من فقدان جزئي للأسنان قُسّموا إلى مجموعة غرسات مُعَالَجة ومجموعة ضابطة غير مُعَالَجة، وتم قياس الثبات الأولي والثانوي باستخدام تحليل تردد الرنين (Resonance Frequency Analysis). أظهرت النتائج عدم وجود فرق في الثبات الأولي، بينما كان الثبات الثانوي ومؤشر سرعة الالتحام العظمي (Osseointegration Speed Index - OSI) أعلى بكثير في مجموعة التنشيط الضوئي.",
+   "takeaway_ar": "قد يُحسّن التنشيط الضوئي للأشعة فوق البنفسجية (UV) لمدة 20 ثانية ثبات غرسات الأسنان (Dental Implants) بمرور الوقت مما قد يسمح بالتحميل المبكر، إلا أن صغر حجم عينة الدراسة وعدم تسجيلها يحدان من إمكانية تعميم النتائج.",
+   "title_ar": "استكشاف تأثير التعرض للأشعة فوق البنفسجية (Ultraviolet Irradiation) لمدة 20 ثانية فقط على ثبات غرسات الأسنان التيتانيوم (Titanium Dental Implants): تجربة سريرية معشاة ذات شواهد",
+   "doi": "10.1007/s12663-025-02797-6",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143904/"
+  },
+  {
+   "pmid": "43143890",
+   "title": "Piezoelectric Surgery (PS) Versus Conventional Rotary Burs for Sinus Floor Elevation in Borderline Posterior Maxilla: A Randomized Clinical Trial",
+   "journal": "Journal of maxillofacial and oral surgery",
+   "pub_date": "2026-04",
+   "authors": "Grover M, Gupta A, Dubey T et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "PS provides enhanced precision and a lower incidence of membrane perforation, though cost-intensive. Both techniques yield comparable early clinical outcomes, and technique selection should depend on anatomical factors, clinician expertise, and resource availability.",
+   "summary_ar": "قارنت هذه التجربة السريرية العشوائية بين جراحة بيزو (PS) والمقاحل الدوارة التقليدية في عمليات رفع قاع الجيب الفكي (Sinus Floor Elevation) الجانبي مع زرع الأسنان الفوري لـ 20 مريضاً يعانون من محدودية العظم المتبقي. أظهرت النتائج أن جراحة بيزو وفرت رؤية أفضل ووقتاً جراحياً أقصر مع انعدام انثقاب الغشاء (Membrane Perforation) مقارنة بالمقاحل الدوارة، بينما حققت التقنيتان نجاحاً متارطاً في زيادة العظم العمودي واستقرار الغرسات (Implant Stability) بعد 4 أشهر دون فروق ذات توجيه إحصائي.",
+   "takeaway_ar": "توفر جراحة بيزو دقة أعلى وأماناً ضد انثقاب الغشاء، لكن اختيار التقنية يعتمد على التشريح وخبرة الطبيب والموارد المتاحة نظراً لكون الأدلة مستمدة من عينة صغيرة.",
+   "title_ar": "جراحة بيزو (Piezoelectric Surgery) مقارنة بالمقاحل الدوارة التقليدية (Conventional Rotary Burs) لرفع قاع الجيب الفكي في الفك العلوي الخلفي الحدي: تجربة سريرية عشوائية",
+   "doi": "10.1007/s12663-026-03047-z",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143890/"
+  },
+  {
+   "pmid": "43143813",
+   "title": "Zygomatic and Endosteal Implant Rehabilitation Using Custom Fabricated Resin Guide: A Case Report",
+   "journal": "Journal of maxillofacial and oral surgery",
+   "pub_date": "2026-01",
+   "authors": "Azariah EDS, Pandya K, Dhamu H et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Various complications associated with zygomatic implants have been previously documented in literature. Recent studies have demonstrated that fully guided surgical techniques, utilizing customized bone-supported templates, enhance the accuracy of zygomatic implant placement, thereby improving clinical outcomes.",
+   "summary_ar": "تناولت هذه الدراسة حالة إعادة تأهيل الفم بالكامل لمريض فاقد للاسنان (Edentulous) يعاني من ضمور الفك العلوي (Atrophic Maxilla)، وذلك باستخدام تقنية التوجيه الرقمي لغرسات الوجنة والغرسات داخل العظم. أظهرت المناقشة أن استخدام القوالب الجراحية الموجهة كلياً والمدعومة بالعظم يحسن من دقة وضع الغرسات ويساهم في تعزيز النتائج السريرية مقارنة بالطرق التقليدية.",
+   "takeaway_ar": "قد تحسن التقنيات الجراحية الموجهة رقمياً من دقة وضع غرسات الوجنة، ولكن نظراً لكونها دراسة حالة فردية (Case Report)، يجب توخي الحذر عند تعميم النتائج وتقييم المضاعفات المحتملة بحذر في الممارسة السريرية.",
+   "title_ar": "إعادة التأهيل باستخدام غرسات الوجنة (Zygomatic Implants) والغرسات داخل العظم (Endosteal Implants) باستخدام دليل الراتنج المصنوع خصيصاً: تقرير حالة",
+   "doi": "10.1007/s12663-025-02861-1",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143813/"
+  },
+  {
+   "pmid": "43143781",
+   "title": "Active Phase Callous Moulding: a Boon for Distraction Osteogenesis of the Mandible",
+   "journal": "Journal of maxillofacial and oral surgery",
+   "pub_date": "2026-03",
+   "authors": "Anchlia S, Dhuvad J, Gosai H et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "CM can create wonders in terms of giving movements to the extent anddirections impossible by routine orthodontics, further surgical correction may not berequired, giving the best possible aesthetic and functional outcomes.",
+   "summary_ar": "قيّمت هذه الدراسة فعالية تشكيل السمحاق النشط (Callous Moulding) في علاج مشكلات الإطباق والتشوهات المرتبطة بعمليات توليد العظام بالتشقق (Distraction Osteogenesis) للفك السفلي لدى 30 مريضاً يعانون من تيبس المفصل الصدغي الفكي (Temporomandibular Joint Ankylosis). أظهرت النتائج نجاحاً في تصحيح العضة المفتوحة الأمامية (Anterior Open Bite) وعضات المقص (Scissor Bite) والعضات المعكوسة (Crossbite) لدى غالبية المرضى، مع تحقيق إطباق وظيفي، رغم تسجيل بعض حالات فقدان طول التشقق والانتكاس.",
+   "takeaway_ar": "قد يساعد تشكيل السمحاق النشط (Callous Moulding) في تحقيق تعديلات هيكلية وإطباقية يصعب الوصول إليها تقويمياً، لكن يجب تفسير هذه النتائج بحذر نظراً لعدم تحديد تصميم الدراسة بدقة واحتياج الأمر لمزيد من الأدلة.",
+   "title_ar": "تشكيل السمحاق النشط في المرحلة (Active Phase Callous Moulding): نعمة لتوليد العظام بالتشقق (Distraction Osteogenesis) للفك السفلي (Mandible)",
+   "doi": "10.1007/s12663-025-02894-6",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143781/"
+  },
+  {
+   "pmid": "43143771",
+   "title": "ZyRAX Protocol: A Novel Concept of Maxillary Full Arch Implant Rehabilitation Using the Buttress Zygoma Implant",
+   "journal": "Journal of maxillofacial and oral surgery",
+   "pub_date": "2026-03",
+   "authors": "Rajan G, Haers PEJ, Kumar LKS et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The ZyRAX protocol effectively rehabilitates the severely atrophic maxillae by giving zygoma implant support in the first or second molar region, thereby eliminating distal cantilevers. The anterior implants are placed following the All-on-X concept. This approach theoretically could offer a biomechanically favourable alternative that may reduce the necessity for pterygoid or ipsilateral double zygoma implants.",
+   "summary_ar": "تناولت هذه الدراسة تقديم وتقييم بروتوكول ZyRAX الجديد لإعادة تأهيل حالات ضمور الفك العلوي الشديد (Severely Atrophic Maxillae). شملت الدراسة سلسلة حالات بأثر رجعي لـ 15 مريضاً، حيث دمج البروتوكول بين تقنية غرسات الوجنة (Zygoma Implants) في منطقة المدى الخلفي والزرعات الأمامية (Anterior Implants) مع التحميل الفوري (Immediate Loading). أظهرت النتائج نجاحاً في تحقيق الاستقرار الأولي لمعظم الغرسات مع اقتصار المضاعفات على حالات طفيفة كأنزياح الغشاء الجيبي المؤقت ودون عجز عصبي حسّي دائم.",
+   "takeaway_ar": "يقدم بروتوكول ZyRAX خياراً biomechanical مائلاً لتجنب الذراع الرافعة (Distal Cantilevers) وتقليل الحاجة لزرعات الجناح (Pterygoid Implants)، لكنه يظل مبنياً على دراسة رجعية محدودة العينة تتطلب أدلة أطول أمداً.",
+   "title_ar": "بروتوكول ZyRAX: مفهوم حديث لإعادة تأهيل الفك العلوي (Maxilla) الكامل بالزرعات باستخدام غرسات الوجنة الداعمة (Buttress Zygoma Implant)",
+   "doi": "10.1007/s12663-026-03011-x",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143771/"
+  },
+  {
+   "pmid": "43143572",
+   "title": "Comparative Evaluation of Fracture Resistance of Different Designs of Access Cavity Preparation: An In Vitro Study",
+   "journal": "Annals of African medicine",
+   "pub_date": "2026-12",
+   "authors": "Singla S, Singla M, Kaur H et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conservative access cavity preparation significantly enhances the fracture resistance of endodontically treated mandibular molars by preserving critical tooth structure. These findings support the principles of minimally invasive endodontics and suggest that conservative access designs may improve the long-term biomechanical prognosis of endodontically treated teeth.",
+   "summary_ar": "هدف البحث إلى تقييم ومقارنة مقاومة الكسر في الأضراس السفلية المحضرة بتصميمات تقليدية ومحافظة لحجرة الدخول مع درجات متفاوتة من تأثر الحافة الهامشية (Marginal Ridge). أُجريت الدراسة على ستين سناً بشרית مستخرجة قُسمت إلى مجموعات خضعت لعلاج الجذور (Root Canal Treatment) والترميم، ثم خضعت لاختبارات الضغط حتى الكسر. أظهرت النتائج أن العينات التي خضعت لتحضير حجرة دخول محافظة أظهرت مقاومة للكسر أعلى بشكل ملحوظ مقارنة بالتصميمات التقليدية.",
+   "takeaway_ar": "تدعم النتائج مبادئ طب الأسنان اللبي طفيف التوغل (Minimally Invasive Endodontics) حيث يُظهر التحضير المحافظ مقاومة أعلى للكسر، إلا أن هذه الدراسة مخبرية (In Vitro Study) وتتطلب تووّخ الحذر عند إسقاطها على الممارسة السريرية المباشرة.",
+   "title_ar": "التقييم المقارن لمقاومة الكسر لتصميمات مختلفة من تحضير حجرة الدخول (Access Cavity Preparation): دراسة مخبرية (In Vitro Study)",
+   "doi": "10.4103/aam.aam_1090_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143572/"
+  },
+  {
+   "pmid": "43143310",
+   "title": "A Delayed Adverse Reaction to Hyaluronic Acid Filler Mimicking a Periapical Abscess",
+   "journal": "Journal of endodontics",
+   "pub_date": "2026-12",
+   "authors": "Silva BSF, Lins da Silva B, Souza Oliveira AB et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This case highlighted the potential for delayed HA filler reactions to mimic endodontic infections, particularly when accompanied by localized bone resorption. Comprehensive assessment of previous aesthetic procedures, careful clinicoradiographic correlation, and histopathological examination were essential for establishing the correct diagnosis and avoiding unnecessary endodontic interventions.",
+   "summary_ar": "تناولت هذه الحالة حالة مريض يبلغ من العمر 36 عاماً وُجّه لإعادة معالجة قناة الجذر (Root Canal Treatment) لاشتباه وجود خراج ذروي، حيث أظهر الفحص السريري والتصوير المقطعي المحوسب المخروطي (Cone-beam Computed Tomography) عيباً في العظم القشري. أظهر الفحص الهيستوباثولوجي (Histopathological) وجود تفاعل التهابي لجسم غريب مرتبط بحقن حشو سابق، وأظهرت المتابعة بعد 12 شهراً إعادة تشكيل العظم دون نكس. تُظهر هذه الدراسة حالة فردية واحدة، مما يحد من تعميم النتائج.",
+   "takeaway_ar": "يجب على أطباء الأسنان الانتباه لاحتمال أن تُحاكي تفاعلات حشو حمض الهيالورونيك (Hyaluronic Acid Filler) المتأخرة التهابات الأسنان لتجنب التدخلات غير الضرورية، مع ضرورة الحذر نظراً لأن الأدلة مستمدة من تقرير حالة فردية.",
+   "title_ar": "رد فعل عكسي متأخر لحقن حشو حمض الهيالورونيك (Hyaluronic Acid Filler) محاكياً لخراج ذروي (Periapical Abscess)",
+   "doi": "10.1016/j.joen.2026.12.001",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143310/"
+  },
+  {
+   "pmid": "43142902",
+   "title": "Effects of eliminating cost sharing under Japan's public assistance program on service-specific dental utilization: a quasi-experimental study",
+   "journal": "Health policy (Amsterdam, Netherlands)",
+   "pub_date": "2026-12",
+   "authors": "Shiota C, Kusama T, Tamada Y et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "prosth",
+     "label": "تعويضات"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Eliminating cost sharing was associated with increased utilization across dental service types. These findings provide policy-relevant evidence that reducing financial barriers may improve access to dental care while highlighting the importance of considering service-specific responses when designing publicly financed dental coverage.",
+   "summary_ar": "هدفت الدراسة إلى تقييم تأثير إلغاء المشاركة في التكاليف ضمن برنامج المساعدة العامة (PA) في اليابان على استخدام خدمات طب الأسنان المختلفة باستخدام بيانات إدارية ثانوية وتحليل الفروق في الفروق (Difference-in-Differences - DID). شملت الدراسة 5758 مشاركاً، وأظهرت النتائج زيادة في متوسط احتمالية زيارة طبيب الأسنان وفي جميع نتائج الخدمات التسع المحددة، بما في ذلك علاج اللثة (Periodontal treatment) والتلبيسات أو الجسور الجديدة (Crowns or bridges).",
+   "takeaway_ar": "يشير هذا إلى أن تقليل الحواجز المالية قد يحسن الوصول إلى رعاية الأسنان عبر مختلف الخدمات، مع ضرورة الحذر نظراً لأن الأدلة مستمدة من بيانات بلد واحد وتحتاج لمزيد من التعميم.",
+   "title_ar": "تأثير إلغاء المشاركة في التكاليف تحت برنامج المساعدة العامة (Public Assistance - PA) في اليابان على استخدام خدمات طب الأسنان المخصصة: دراسة شبه تجريبية (Quasi-experimental study)",
+   "doi": "10.1016/j.healthpol.2026.105851",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43142902/"
+  },
+  {
+   "pmid": "43142052",
+   "title": "Oral health awareness and dental care practices among pregnant women: A cross-sectional study in a tertiary care center in Germany",
+   "journal": "Journal of family medicine and primary care",
+   "pub_date": "2026-10",
+   "authors": "Jung L, Lappel L, Kruse AB et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Awareness of oral health during pregnancy remains limited, and there are gaps in patient education, even in settings with good access to healthcare. These results highlight the need to strengthen the integration of oral health education into routine antenatal and primary care in order to improve maternal health literacy and utilization of care.",
+   "summary_ar": "هذه دراسة مقطعية (Cross-sectional study) هدفت إلى تقييم وعي النساء الحوامل بصحة الفم ورضاهن عن المعلومات المقدمة، شملت 100 امرأة حامل في الثلث الأخير من الحمل في مستشفى جامعي. أظهرت النتائج أن 54% فقط تلقين معلومات حول صحة الفم خلال الحمل، مع مستويات منخفضة من الرضا وتذكر المحتوى، فضلاً عن تجنب 11% منهن لعلاج الأسنان (Dental treatment).",
+   "takeaway_ar": "تشير النتائج إلى وجود قصور في التثقيف الصحي الفموي للحوامل رغم توفر الرعاية، مما يبرز الحاجة لدمج العناية بصحة الفم في الرعاية الروتينية قبل الولادة (Antenatal care)، مع ضرورة توخي الحذر في التعميم نظراً لصغر حجم العينة.",
+   "title_ar": "وعي صحة الفم (Oral health) وممارسات العناية الأسنان (Dental care) بين النساء الحوامل: دراسة مقطعية في مركز رعاية ثالثية في ألمانيا",
+   "doi": "10.4103/jfmpc.jfmpc_947_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43142052/"
+  },
+  {
+   "pmid": "43142008",
+   "title": "Comprehensive Prosthetic Rehabilitation With Monolithic Zirconia Restorations Guided by Digital Smile Design and Visagism Concept: A Case Report",
+   "journal": "Case reports in dentistry",
+   "pub_date": "2026-12",
+   "authors": "Turken R, Okumus Z, Turken D",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The patient reported satisfaction with both esthetics and function. This case illustrates how a face-based design rationale informed by visagism can be documented explicitly and incorporated into a digital workflow, allowing esthetic decisions to be verified clinically before fabrication of the definitive restorations.",
+   "summary_ar": "تمت دراسة حالة مريضة تبلغ من العمر 55 عاماً تعاني من عدم رضى جمالي وصعوبة في المضغ بسبب فشل تعويضات الخزف المعدني (metal-ceramic crowns) السابقة، حيث خضعت لعلاج شامل شمل قلع بعض الأسنان، وإعادة معالجة القنوات الجذرية (root canal fillings)، واستخدام تصميم الابتسامة الرقمي ومفهوم الفيزاجيزم لتصميم 28 وحدة من الزركونيا أحادية القالب (monolithic zirconia). أظهرت المتابعة بعد 6 أشهر الحفاظ على السلامة الهامشية واستقرار الإططباق (occlusion) دون مضاعفات بيولوجية أو ميكانيكية، مع رضا المريضة عن النتيجة.",
+   "takeaway_ar": "يُظهر دمج تصميم الابتسامة الرقمي ومفهوم الفيزاجيزم (Visagism) في سير العمل الرقمي نجاحاً في تحقيق نتائج تجميلية ووظيفية مرضية، مع ضرورة الحذر في تعميم هذه النتائج نظراً لكونها تقرير حالة فردية (Case Report).",
+   "title_ar": "إعادة التأهيل التعويرضي الشامل باستخدام تعويضات الزركونيا أحادية القالب (Monolithic Zirconia Restorations) الموجهة بتصميم الابتسامة الرقمي (Digital Smile Design) ومفهوم الفيزاجيزم (Visagism): تقرير حالة",
+   "doi": "10.1155/crid/3277863",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43142008/"
+  },
+  {
+   "pmid": "43141939",
+   "title": "Host-driven ecological organization of the salivary microbiome across pregnancy, metabolic and periodontal phenotypes",
+   "journal": "Journal of oral microbiology",
+   "pub_date": "2026-11",
+   "authors": "Balan P, Zaugg J, Bialasiewicz S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The salivary microbiome shows structured assembly with sensitivity to host metabolic and inflammatory variation, supporting an ecological framework for interpreting microbial shifts in relation to host physiology.",
+   "summary_ar": "بحثت هذه الدراسة في المبادئ البيئية التي تحكم تكوين المجتمع الميكروبي اللعابي وعلاقته بوظائف المضيف الحيوية. تم استخدام التسلسل الجيني الميتاغينومي (shotgun metagenomics) لعزل وتحليل عينات اللعاب من 160 امرأة ذات أنماط ظاهرية مشخصة. أظهرت النتائج أن الأنماط الظاهرية للمضيف تفسر 16.47% من التباين التصنيفي، وأن العوامل الحتمية (deterministic influences) هي التي تحكم تجميع الميكروبات وليس العمليات العشوائية، مع ارتباط تغيرات الحمل والتهاب اللثة (periodontitis) بتحولات منسقة في الأنواع البكتيرية.",
+   "takeaway_ar": "يدعم هذا الفهم البيئي ربط التحولات الميكروبية اللعابية بالحالة الاستقلابية والالتهابية للمضيف، مع ضرورة الحذر نظراً لكون الدراسة رصدية ولم تثبت السببية المباشرة.",
+   "title_ar": "التنظيم البيئي للمجتمع الميكروبي اللعابي (salivary microbiome) بقيادة المضيف عبر الحمل (pregnancy)، والأنماط الظاهرية الاستقلابية (metabolic phenotypes) واللثوية (periodontal phenotypes)",
+   "doi": "10.1080/20002297.2026.2756133",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43141939/"
+  },
+  {
+   "pmid": "43141753",
+   "title": "Tetrahedral DNA nanostructure-based delivery of GHK-Cu alleviates inflammation and promotes periodontal tissue repair",
+   "journal": "Materials today. Bio",
+   "pub_date": "2026-11",
+   "authors": "Sui X, Zhou M, Zhou Q et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Consistent with the in vitro findings, in vivo evaluations in a murine experimental periodontitis model revealed that local administration of the nanodrug significantly attenuated tissue inflammation, facilitated orderly collagen synthesis, and effectively preserved the architecture of the alveolar bone crest without inducing systemic toxicity. Overall, GHK-Cu@TDNs serve as a dual-functional nanotherapeutic platform that alleviates inflammatory…",
+   "summary_ar": "هدفت الدراسة إلى تقييم فعالية منصة علاجية نانوية تعتمد على بنى الـ (DNA) رباعية السطوح لإيصال الببتيد (GHK-Cu) وحمايته من التحلل الأنزيمي لعلاج التهاب دواعم السن (Periodontitis). أظهرت التجارب المخبرية باستخدام خلايا جذعية من الرباط اللثوي البشري (hPDLSCs) أن العلاج النانوي قلل الإجهاد التأكسدي (Oxidative stress) وأحبط السيتوكينات الالتهابية وحفز التمايز العظمي (Osteogenic differentiation). كما أكدت التجارب في الحيوانات أن الإعطاء الموضعي للعلاج خفّض الالتهاب وحافظ على بنية العظم السنخي دون سمية جهازية.",
+   "takeaway_ar": "يمثل هذا العلاج النانوي استراتيجية واعدة لتخفيف الالتهاب وتجديد الأنسجة في أمراض دواعم السن، إلا أن ترجمة هذه النتائج للممارسة السريرية لا تزال تتطلب المزيد من الدراسات السريرية.",
+   "title_ar": "إيصال مركب (GHK-Cu) القائم على البنى النانوية للهندسة الحضرية لـ (Tetrahedral DNA nanostructures) لتخفيف الالتهاب وتعزيز إصلاح الأنسجة اللثوية (Periodontal tissue repair)",
+   "doi": "10.1016/j.mtbio.2026.103858",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43141753/"
+  },
+  {
+   "pmid": "43141512",
+   "title": "Association of Porphyromonas Gingivalis infection with exocrine autoimmunity and gut microbiome-metabolome signatures in Sjögren's disease-like experimental models",
+   "journal": "Journal of oral microbiology",
+   "pub_date": "2026-11",
+   "authors": "Mortazavi H, Said RS, Hoja I et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Oral PG infection acts as a localized environmental trigger that exacerbates focal salivary gland inflammation and mucin depletion in genetically susceptible NOD mice, accompanied by distinct fecal metabolomic and serum proteomic alterations.",
+   "summary_ar": "هدفت الدراسة إلى تقييم ما إذا كان تحدي الفم ببكتيريا البورفيروموناس اللغوية (Porphyromonas gingivalis - PG) يحفز المناعة الذاتية للغدد وإعادة تشكيل متعدد الميكرومات عبر خلفيات جينية متميزة باستخدام فئران NOD و Cry1/2DKO. أظهرت النتائج أن عدوى (PG) أدت إلى فقدان العظم السنخي وزيادة التهاب الغدد اللعابية ونضوب المخاط في فئران (NOD) القابلة للإصابة جينياً، مع حدوث تغييرات في أيض البراز وبروتينات بلازما الدم. أظهرت هذه النتائج أن العدوى الفموية بـ (PG) تعمل كمحفز بيئي موضعي يفاقم التهاب الغدد اللعابية لدى الفئران القابلة للإصابة وراثياً.",
+   "takeaway_ar": "تشير هذه الدراسة التجريبية على الفئران إلى أن عدوى (PG) الفموية قد تفاقم التهاب الغدد اللعابية في الحالات القابلة للإصابة وراثياً، ولكن هناك حاجة لمزيد من الدراسات السريرية لتأكيد هذه الآثار على البشر.",
+   "title_ar": "ارتباط عدوى البورفيروموناس اللغوية (Porphyromonas gingivalis) بالمناعة الذاتية الغددية الخارجية وبصمات ميكروبيوم الأمعاء والأيض في نماذج تجريبية شبيهة بمرض شوغرن (Sjögren's disease)",
+   "doi": "10.1080/20002297.2026.2754600",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43141512/"
+  },
+  {
+   "pmid": "43141133",
+   "title": "Crown Lengthening Videos on YouTube, TikTok, and Vimeo: A Comparative Study",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Tekbas I",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "prosth",
+     "label": "تعويضات"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Crown lengthening videos across YouTube, TikTok, and Vimeo frequently underrepresented key information related to biological rationale, treatment planning, healing, and risks. Video popularity did not reflect more comprehensive or higher-quality information.",
+   "summary_ar": "هدفت الدراسة إلى تقييم مقاطع الفيديو المتعلقة بإجراء تطويل التاج (Crown Lengthening) عبر منصات يوتيوب وتيك توك وفيميو. تم فحص وتحليل 267 مقطع فيديو عاماً باستخدام قائمة التحقق السريرية لتطويل التاج (CL-CCC)، وأداة (modified DISCERN) لتقييم موثوقية المعلومات، ومقياس الجودة الشاملة (GQS). أظهرت النتائج أن الفيديوهات غالباً ما تفتقر إلى معلومات أساسية، حيث وُجد أن الشرح المهني الشفهي يرتبط بدرجات أعلى، بينما لم تعكس شعبية الفيديو (عدد المشاهدات) جودته.",
+   "takeaway_ar": "تشير هذه النتائج إلى أن محتوى منصات التواصل الاجتماعي حول تطويل التاج (Crown Lengrathering) غالباً ما يقصر في تقديم معلومات شاملة؛ لذا يجب على أطباء الأسنان توجيه المرضى نحو مصادر موثوقة وعدم الاعتماد على شعبية الفيديوهات.",
+   "title_ar": "مقاطع فيديو تطويل التاج (Crown Lengthening) على منصات يوتيوب (YouTube)، وتيك توك (TikTok)، وفيميو (Vimeo): دراسة مقارنة",
+   "doi": "10.7759/cureus.119101",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43141133/"
+  },
+  {
+   "pmid": "43140998",
+   "title": "Rubber Dam Use in Endodontic Versus Adhesive Restorative Procedures Among General Dental Practitioners: A Multiregional Cross-Sectional Survey",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Sabbagh J, Nabbout F",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Self-reported routine RD use, defined as the \"I use it\" response category, was limited, particularly for adhesive restorative procedures, despite professional recommendations supporting RD isolation. Routine use was less frequent in the Middle East/Africa than in Europe, and routine endodontic users had fewer mean years of professional experience than non-users. These findings describe unadjusted associations in the surveyed sample during…",
+   "summary_ar": "هدف البحث إلى تقييم استخدام الحاجز المطاطي (Rubber Dam) ذاتياً في معالجة اللب (Endodontic) والإجراءات الترميمية اللاصقة (Adhesive Restorative) لدى 539 من ممارسي طب الأسنان العام في أوروبا والشرق الأوسط وأفريقيا. أظهرت النتائج أن الاستخدام الروتيني بلغ 47.5% في معالجة اللب و24.9% في الترميمات اللاصقة، وكان أقل بشكل ملحوظ في الشرق الأوسط وأفريقيا مقارنة بأوروبا. وتقتصر هذه النتائج على عينة مسحية غير ممثلة بالكامل وبدون تعديل متعدد المتغيرات.",
+   "takeaway_ar": "يُظهر هذا المسح انخفاضاً نسبياً في الاستخدام الروتيني للحاجز المطاطي (Rubber Dam)، سيما في الترميمات اللاصقة ومناطق الشرق الأوسط وأفريقيا، مما يبرز الحاجة إلى تعزيز التعليم المستمر مع الأخذ في الاعتبار الحدود المنهجية للدراسة.",
+   "title_ar": "استخدام الحاجز المطاطي (Rubber Dam) في إجراءات معالجة اللب (Endodontic) مقارنة بالإجراءات الترميمية اللاصقة (Adhesive Restorative Procedures) بين ممارسي طب الأسنان العام: دراسة مسحية مقطعية متعددة المناطق",
+   "doi": "10.7759/cureus.119089",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140998/"
+  },
+  {
+   "pmid": "43140857",
+   "title": "Oral Health-Related Quality of Life and Patient Satisfaction Following Non-surgical Endodontic Therapy With Different Root Canal Sealers: A Randomized Clinical Trial",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Madhavan S, B H, Varma L",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Non-surgical endodontic therapy improved patient-centered outcomes, with no clinically dominant difference among the evaluated sealers.",
+   "summary_ar": "هدفت هذه الدراسة إلى تقييم جودة الحياة المرتبطة بالصحة الفموية ورضا المرضى وتغيرات القلق بعد علاج جذور الأسنان (Root Canal Therapy) باستخدام ثلاثة أنواع مختلفة من مواد سد قنوات الجذر (Root Canal Sealers). شملت الدراسة تجربة سريرية عشوائية مزدوجة التعمية لـ 180 بالغاً تم تقسيمهم بالتساوي، حيث أظهرت النتائج تحسناً تدريجياً ومستداماً في جودة الحياة وارتفاعاً في رضا المرضى عبر المجموعات الثلاث، مع عدم وجود فروق ذات صلة سريرية بين المواد المستخدمة في الشفاء الذروي (Periapical Healing) أو الاحتفاظ بالأسنان على مدى عام كامل.",
+   "takeaway_ar": "يؤدي علاج قنوات الجذر غير الجراحي إلى تحسينات ملحوظة في جودة الحياة ورضا المرضى بغض النظر عن مادة سد القنوات المستخدمة، مع ضرورة أخذ الحذر نظراً لمحدودية الأدلة حول الفروق الدقيقة بين المواد على المدى الطويل.",
+   "title_ar": "جودة الحياة المرتبطة بالصحة الفموية (Oral Health-Related Quality of Life) ورضا المرضى بعد العلاج اللبي (Non-surgical Endodontic Therapy) غير الجراحي باستخدام مواد حشو قنوات الجذر المختلفة: تجربة سريرية عشوائية",
+   "doi": "10.7759/cureus.119090",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140857/"
+  },
+  {
+   "pmid": "43140425",
+   "title": "Radiographic and clinical outcome of vital pulp therapy using a resin-modified calcium silicate material: a retrospective study of 107 teeth in 68 dogs (2013-2025)",
+   "journal": "Frontiers in veterinary science",
+   "pub_date": "2026-11",
+   "authors": "Richman LW, Song E, Beebe D",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Overall, small sample size and substantial dataset imbalance limited statistical interpretation, thus also limiting direct comparison to other studies. When considered alongside the favorable handling characteristics of TC compared with those of calcium hydroxide and MTA described in the literature, the present findings provide preliminary clinical evidence supporting further investigation of TC as a pulp dressing material in veterinary…",
+   "summary_ar": "قامت هذه الدراسة الاسترجاعية بتقييم النتائج السريرية والشعاعية لعلاج اللب الحي (Vital Pulp Therapy) في 107 أسناناً لدى 68 كلباً باستخدام مادة سيليكات الكالسيوم المعدلة بالراتنج (TheraCal LC) كعامل تغطية لبية. بلغ معدل النجاح الإجمالي 91.6%، حيث سجلت حالات سوء الإطباق (malocclusion) معدل نجاح بلغ 96% بينما سجلت حالات الكسور (fractures) 28.6%، وتبين أن دواعي العلاج ومدة تعرض اللب لأكثر من 24 ساعة ترتبط ارتباطاً وثيقاً بزيادة احتمالية الفشل.",
+   "takeaway_ar": "تدعم النتائج استخدام مادة سيليكات الكالسيوم المعدلة بالراتنج (TheraCal LC) في علاج اللب الحي (Vital Pulp Therapy) للكلاب خصوصاً في حالات التعرض المتحكم به للب الناتجة عن سوء الإطباق، مع ضرورة الحذر في التفسير السريري نظراً لصغر حجم عينة الكسور.",
+   "title_ar": "النتائج الشعاعية والسريرية لعلاج اللب الحي (Vital Pulp Therapy) باستخدام مادة سيليكات الكالسيوم المعدلة بالراتنج: دراسة استرجاعية لـ 107 أسناناً في 68 كلباً (2013-2025)",
+   "doi": "10.3389/fvets.2026.1892125",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140425/"
+  },
+  {
+   "pmid": "43129089",
+   "title": "Orthodontic treatment need and perceived treatment demand among adolescents and their parents at a secondary school in Ho Chi Minh City, Vietnam: alignment and associated factors",
+   "journal": "Frontiers in oral health",
+   "pub_date": "2026-11",
+   "authors": "Trinh QTT, Nguyen XKN, Vo PDT et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In this school-based sample, clinically assessed and aesthetic treatment need differed substantially, while expressed desire for orthodontic correction was common among both adolescents and parents. Need-demand discordance was frequent, and dental dissatisfaction was closely associated with perceived treatment demand. These findings suggest that adolescent and parent perspectives can complement clinical and aesthetic assessment during treatment…",
+   "summary_ar": "هدفت الدراسة إلى مقارنة الحاجة العلاجية والجمالية المقيَّمة سريرياً لتقويم الأسنان (Orthodontic treatment need) مع الطلب المتوقع عليه من قِبل المراهقين وأولياء الأمور في عينة مدرسية ضمت 581 مشاركاً باستخدام مؤشر الحاجة لعلاج التقويم (Index of Orthodontic Treatment Need - IOTN). أظهرت النتائج تبايناً بين الحاجة السريرية والجمالية، بينما بلغ الطلب المتوقع نسبة 50.8% بين المراهقين و50.4% بين أولياء الأمور، وكانت عدم المצאهاة بين الاحتياجات والطلب أمراً شائعاً مع ارتباط عدم الرضا السني (Dental satisfaction) بقوة بالطلب على العلاج.",
+   "takeaway_ar": "تشير النتائج إلى أن رغبة المراهقين وأولياء الأمور في العلاج لا تتطابق دائماً مع الحاجة السريرية، مما يتطلب دمج تقييماتهم مع التقييم السريري أثناء الاستشارة، مع ضرورة الحذر وعدم تعميم هذه النتائج خارج نطاق الدراسة الحالية.",
+   "title_ar": "احتياجات العلاج التقويمي (Orthodontic treatment) والطلب المتوقع عليه بين المراهقين وأولياء أمورهم في مدرسة إعدادية بمدينة هو تشي منه في فيتنام: التوافق والعوامل المرتبطة به",
+   "doi": "10.3389/froh.2026.1948829",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43129089/"
+  },
+  {
+   "pmid": "43128940",
+   "title": "Salivary MMP-8 and MMP-9 in adults with type 1 diabetes: associations with periodontal status and clinical parameters",
+   "journal": "Frontiers in oral health",
+   "pub_date": "2026-11",
+   "authors": "Viana da Costa A, Parra Á, Gonçalves M et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Adults with T1DM presented a greater periodontal burden and higher salivary MMP-8 and MMP-9 levels than non-diabetic controls. MMP-8 showed a stronger association with periodontal clinical parameters than MMP-9 in the overall population. Within the T1DM group, associations were weak and no significant differences in MMP levels were observed across periodontal categories, underscoring the need for caution in interpreting the diagnostic relevance…",
+   "summary_ar": "هدفت هذه الدراسة المستعرضة التي شملت 154 بالغاً (95 مصاباً بداء السكري من النوع الأول و59 من غير المصابين) إلى تقييم مستويات الإنزيمات اللعابية (Salivary MMP-8 and MMP-9) وعلاقتها بالحالة اللثوية والمعايير السريرية. أظهر مرضى السكري انتشاراً وشدة أكبر لأمراض اللثة (Periodontal disease) ومستويات أعلى من إنزيمات (MMP-8) و(MMP-9) مقارنة بالمجموعة الضابطة. أظهر إنزيم (MMP-8) ارتباطات إيجابية ضعيفة مع معايير النزف عند السبر (Bleeding on probing) وعمق سبر الجيوب (Probing pocket depth) في مجموعة السكري، دون فروق دالة في مستويات الإنزيمات عبر فئات اللثة المختلفة داخل هذه المجموعة.",
+   "takeaway_ar": "على الرغم من ارتفاع مستويات إنزيمات (MMP-8) و(MMP-9) اللعابية لدى مرضى السكري من النوع الأول (Type 1 diabetes)، إلا أن ارتباطاتها الضعيفة بالحالة اللثوية تستدعي الحذر عند استخدامها كدلالات تشخيصية (Biomarkers) وتتطلب دراسات طولية لتأكيد قيمتها السريرية.",
+   "title_ar": "مستويات المبرمجات الحيوية (Salivary MMP-8 and MMP-9) في اللعاب لدى البالغين المصابين بداء السكري من النوع الأول (Type 1 diabetes): ارتباطاتها بالحالة اللثوية والمعايير السريرية",
+   "doi": "10.3389/froh.2026.1986892",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43128940/"
+  },
+  {
+   "pmid": "43128821",
+   "title": "Activity of Carboxymethyl Chitosan-Based Torch Ginger Flower Extract Nanoparticles on Biofilm Degradation in Oral Cavity",
+   "journal": "Journal of dentistry (Shiraz, Iran)",
+   "pub_date": "2026-12",
+   "authors": "Widodo AHB, Ichsyani M, Suhesti TS et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Torch ginger flower extract nanoparticles based on carboxymethyl chitosan are effective in degrading oral bacterial biofilms and demonstrate potential as a natural alternative for plaque control.",
+   "summary_ar": "هذه دراسة مخبرية (in vitro) تقييمية هدفت إلى بحث فعالية جزيئات مستخلص زهرة الزنجبيل الشمعداني النانوية (Nanoparticles) المحضرة بكربوكسي ميثيل شيتوزان في تحلل الغشاء الحيوي للبكتيريا المُمْرِضة للفم. أُجريت التجربة المخبرية بخمس مجموعات شملت تراكيز مختلفة من المستخلص النانوي ومقارنتها بالتحكم الإيجابي (كلورهكسيدين غلوكونات 0.2% - Chlorhexidine Gluconate)، وأظهرت النتائج أن جميع تراكيز المستخلص النانوي امتلكت نشاطاً معنوياً في تحلل الغشاء الحيوي لمختلف البكتيريا المختبرة بكفاءة قاربت أو تعادلت مع مجموعة التحكم.",
+   "takeaway_ar": "تُظهر هذه الدراسة المختبرية إمكانية استخدام مستخلص زهرة الزنجبيل الشمعداني النانوي كبديل طبيعي محتمل للتحكم في اللويحات السنية، ونظراً لكونها دراسة مخبرية فإنها تتطلب مزيداً من الأبحاث السريرية لتأكيد فعاليتها وأمانها للاستخدام البشري.",
+   "title_ar": "نشاط جزيئات مستخلص زهرة الزنجبيل الشمعداني (Torch Ginger Flower Extract) القائمة على كربوكسي ميثيل شيتوزان (Carboxymethyl Chitosan) في تحلل الغشاء الحيوي (Biofilm) في تجويف الفم",
+   "doi": "10.30476/dentjods.2026.108132.2789",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43128821/"
+  },
+  {
+   "pmid": "43128771",
+   "title": "Investigating Diagnostic and Prognostic Biomarkers in Gingival Crevicular Fluid across Systemic Conditions",
+   "journal": "Journal of dentistry (Shiraz, Iran)",
+   "pub_date": "2026-12",
+   "authors": "Amiri MA, Norouzi M, Hamedani S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "GCF has shown a potential opportunity in terms of diagnostic and prognostic evaluation of systemic diseases. By elucidating the intricate relationship between systemic health and periodontal status, this review has emphasized the untapped potential of GCF as a diagnostic means for systemic diseases, prognostication of their progression, and evaluation of therapy responses, a crucial step toward advancing personalized medicine.",
+   "summary_ar": "استعرضت هذه المراجعة السردية الأدبيات الحالية لتحديد تأثير مختلف الأمراض الجهازية على تكوين سائل اللثة (Gingival Crevicular Fluid - GCF) والمؤشرات الحيوية المرتبطة بها. شمل البحث دراسات بشرية أصلية من قاعدتي بيانات PubMed وScopus لتسليط الضوء على دور GCF في أمراض مثل متلازمة الأيض (Metabolic syndrome)، والسكري (Diabetes mellitus)، وأمراض القلب والأوعية الدموية (Cardiovascular diseases). أظهرت النتائج أن GCF يمتلك إمكانات واعدة كأداة تشخيصية وتنبؤية لتقييم الحالات الجهازية ومراقبة الاستجابة للعلاج.",
+   "takeaway_ar": "يمثل سائل اللثة (Gingival Crevicular Fluid) أداة واعدة محتملة للتشخيص والتنبؤ بالأمراض الجهازية في الممارسة السريرية، ورغم ذلك، تظل الأدلة مستمدة من دراسات رصدیة تتطلب مزيداً من البحث لتعزيز التطبيق السريري المخصص.",
+   "title_ar": "التحقيق في المؤشرات الحيوية التشخيصية والتنبؤية في سائل اللثة (Gingival Crevicular Fluid) عبر الحالات الجهازية",
+   "doi": "10.30476/dentjods.2026.106219.2679",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43128771/"
+  },
+  {
+   "pmid": "43128763",
+   "title": "The Effect of a Fluoride-Bioactive Glass Paste on Demineralized Enamel Surface Characteristics and Bond Strength to the Orthodontic Bracket",
+   "journal": "Journal of dentistry (Shiraz, Iran)",
+   "pub_date": "2026-12",
+   "authors": "Babanouri N, Moayedi S, Keshavarz H et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The F-BAG paste used in this experiment was an effective remineralizing agent. Samples treated with F-BAG paste demonstrated clinically acceptable bond strength to brackets, with minimal enamel damage after orthodontic bracket debonding.",
+   "summary_ar": "هدفت هذه الدراسة المخبرية إلى تقييم تأثير معجون الزجاج الحيوي الفلوريدي (F-BAG) على قوة القص الرابطة (Shear Bond Strength) لحمالات التقويم (Orthodontic Brackets) الملاصقة لميناء الأسنان منزوعة المعادن. شملت الدراسة استخدام مئة ضاحكة بشرية قسمت عشوائياً إلى أربع مجموعات، وتم فحص سطح الأسنان وتقييم قوة اللصق باستخدام جهاز اختبار عالمي. أظهرت النتائج أن مجموعة الزجاج الحيوي الفلوريدي ومجموعة تسلل الراتنج (Resin Infiltration) امتلكتا قوة لصق أعلى بكثير مقارنة بمجموعة الميناء منزوعة المعادن، مع وجود أيونات السيليكا في عينات معجون الزجاج الحيوي.",
+   "takeaway_ar": "يُعد معجون الزجاج الحيوي الفلوريدي (F-BAG) عاملاً فعالاً لإعادة التمعدن ويوفر قوة لصق مقبولة سريرياً لحمالات التقويم على الأسنان المعالجة، مع ضرورة الأخذ في الاعتبار أن هذه النتائج مستمدة من دراسة مخبرية (In vitro).",
+   "title_ar": "تأثير معجون الزجاج الحيوي الفلوريدي (Fluoride-Bioactive Glass Paste) على خصائص سطح الميناء (Enamel) منزوعة المعادن وقوة اللصق (Bond Strength) لتقويم الأسنان",
+   "doi": "10.30476/dentjods.2025.106500.2671",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43128763/"
+  },
+  {
+   "pmid": "43127886",
+   "title": "[Research progress of mitochondrial quality control in periodontal tissues]",
+   "journal": "Zhonghua kou qiang yi xue za zhi = Zhonghua kouqiang yixue zazhi = Chinese journal of stomatology",
+   "pub_date": "2026-12",
+   "authors": "Huang JL, Li R, Wang YZ et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "To fully elucidate the expression and regulation of MQC in periodontal tissues is of great significance to explore the pathogenesis of periodontitis. The review aims to provide a comprehensive overview about the research progress of MQC in different cells of periodontal tissues, providing new ideas for the study on the mechanism of periodontitis.",
+   "summary_ar": "تناولت هذه المقالة المراجعة دور نظام مراقبة جودة الميتوكوندريا (Mitochondrial quality control)، الذي يتضمن تكوين الميتوكوندريا، والانقسام والاندماج، والالتهام الذاتي للميتوكوندريا (Mitophagy)، في تنظيم وظائف الخلية. وهدفت إلى تلخيص التقدم البحثي لهذا النظام في خلايا أنسجة اللثة المختلفة، مما يسهم في استكشاف الآلية المرضية لالتهاب اللثة (Periodontitis). وقد أشارت إلى ارتباط اختلال وظائف الميتوكوندريا بحدوث العديد من الأمراض المزمنة ومنها التهاب اللثة.",
+   "takeaway_ar": "يُعد فهم دور نظام مراقبة جودة الميتوكوندريا في أنسجة اللثة واعداً لفهم آليات التهاب اللثة، ونظراً لكون الدراسة مقالة مراجعة وليست تجريبية سريرية، تظل هذه الأفكار بحاجة لمزيد من الدراسات السريرية لتأكيد مردودها العلاجي.",
+   "title_ar": "التقدم البحثي لمراقبة جودة الميتوكوندريا (Mitochondrial quality control) في أنسجة اللثة (Periodontal tissues)",
+   "doi": "10.3760/cma.j.cn112144-20260213-00116",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43127886/"
+  },
+  {
+   "pmid": "43127879",
+   "title": "[A preliminary study of the IFNα-ARRB2 axis involved in the maintenance of periodontal homeostasis by regulating the activation of CD169⁺ macrophages]",
+   "journal": "Zhonghua kou qiang yi xue za zhi = Zhonghua kouqiang yixue zazhi = Chinese journal of stomatology",
+   "pub_date": "2026-12",
+   "authors": "Xiong ZH, Lu JW, Luo LJ",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "silk ligation+Isotype group 3.54±0.15, P<0.001). Conclusions: IFN-α regulates the activation of CD169⁺ macrophages and periodontal tissue homeostasis through ARRB2, providing a novel molecular target for the therapy of periodontitis.",
+   "summary_ar": "هدفت الدراسة إلى استقصاء دور محور (IFNα-ARRB2) في تنظيم خلايا البلعميات الكبيرة (CD169⁺ macrophages) للحفاظ على التوازن الحيوي اللثوي باستخدام تحليلات النسخ الخلوي المفرد، وعينات الأنسجة اللثوية البشرية، وخلايا نخاع العظم للحيوانات، ونماذج الفئران المصابة بالتهاب الأنسجة الداعمة (Periodontitis). أظهرت النتائج ارتفاع تعبير (ARRB2) و(IFNα) في أنسجة التهاب اللثة، وأن تعطيل جين (Arrb2) أو تثبيط مستقبل (IFNAR1) أدى إلى تفاقم مظاهر التهاب اللثة وانخفاض أعداد البلعميات الكبيرة (CD169⁺ macrophages).",
+   "takeaway_ar": "تشير هذه النتائج التجريبية إلى دور محتمل لمحور (IFNα-ARRB2) في تنظيم الاستجابة الالتهابية اللثوية، وتتطلب الأدلة مزيداً من الدراسات السريرية لتأكيد إمكانية ترجمتها إلى علاجات موجهة لالتهاب الأنسجة الداعمة.",
+   "title_ar": "دراسة أولية حول محور الإنترفيرون ألفا-بيتا أريستين 2 (IFNα-ARRB2) المشارك في الحفاظ على التوازن الحيوي اللثوي من خلال تنظيم تنشيط خلايا البلعميات الكبيرة CD169⁺ (CD169⁺ macrophages)",
+   "doi": "10.3760/cma.j.cn112144-20260204-00092",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43127879/"
+  },
+  {
+   "pmid": "43127877",
+   "title": "[Study on the role and mechanism of absorbable collagen membranes in local bone formation during periodontally accelerated osteogenic orthodontics in rats]",
+   "journal": "Zhonghua kou qiang yi xue za zhi = Zhonghua kouqiang yixue zazhi = Chinese journal of stomatology",
+   "pub_date": "2026-12",
+   "authors": "Yang L, Liu Y, Liu YT",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In vitro, both membranes promote osteogenic differentiation of PDLCs, accompanied by changes in proteins associated with the TGF-β/SMAD2/3 pathway. The underlying mechanisms require further verification.",
+   "summary_ar": "دلت هذه الدراسة المخبرية على الفئران على دور أغشية الكولاجين القابلة للامتصاص، مثل غشاء الطبقة المخاطية التحتية للأمعاء الدقيقة (small intestinal submucosa أو SIS) وغشاء (Bio-Gide)، في تعزيز تجديد العظام بعد إجراءات تقويم الأسنان المعزز بتوليد العظم اللثوي (PAOO). أظهرت النتائج المخبرية والنسيجية بعد شهر واحد زيادة ملحوظة في الخلايا الإيجابية لمستضد (CD31) والخلايا الإيجابية للأوستيوكالسين (osteocalcin)، بالإضافة إلى تحفيز التعبير الجيني المرتبط بتكوين العظام عبر مسارات إشارات (TGF-β/SMAD).",
+   "takeaway_ar": "تشير هذه النتائج التجريبية على الحيوانات إلى أن استخدام أغشية الكولاجين القابلة للامتصاص قد يعزز تكون العظام محلياً في جراحات (PAOO)، مما يوفر أساساً تجريبياً لدعم التطبيق السريري، مع ضرورة الحذر نظراً لكونها دراسة حيوانية لم تتضمن تطبيق قوى تقويمية.",
+   "title_ar": "دراسة حول دور وآلية أغشية الكولاجين القابلة للامتصاص (absorbable collagen membranes) في تكوين العظام المحلية أثناء تقويم الأسنان المعزز بتوليد العظم اللثوي (periodontally accelerated osteogenic orthodontics أو PAOO) لدى الجرذان",
+   "doi": "10.3760/cma.j.cn112144-20260203-00089",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43127877/"
+  }
+ ]
+}
