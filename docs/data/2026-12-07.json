@@ -1,0 +1,690 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T18:03+03:00",
+ "ai_summaries": true,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43145365",
+   "title": "The generative adversarial networks (GANs) for case- or scenario-based teaching in orthodontic education, a scoping review",
+   "journal": "BMC medical education",
+   "pub_date": "2026-08",
+   "authors": "Borzabadi-Farahani A",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "GANs hold promise for advancing orthodontic education; however, the lack of standardization across GAN studies remains an issue. Limited evidence suggests that GAN-generated dental and facial images are sufficiently realistic, but current evidence derives from single-centre, single-population pilot studies with limited external validation. Larger, more diverse multi-centre datasets and conditional models tailored to specific malocclusion types…",
+   "summary_ar": "هدفت هذه المراجعة النطاقية إلى استكشاف الأدلة المتعلقة بتطبيقات شبكات الخصومة التوليدية (Generative Adversarial Networks أو GANs) في تعليم تقويم الأسنان عبر فحص قواعد بيانات متعددة حتى عام 2026. شملت المراجعة 7 دراسات استُخدمت فيها مجموعات بيانات تراوحت بين 302 و50,000 لتوليد صور وجهية، وصور بانورامية (Orthopantomograms أو OPGs)، وصور سيفالومترية جانبية (Lateral cephalograms)، وصور الأشعة المقطعية مخروطية الحزم (Cone-beam computed tomography أو CBCT)، والصور داخل الفم (Intraoral photographs). أظهرت النتائج أن الصور المُوَلدَة كانت غالباً غير مميزة عن الصور الحقيقية لدى الأطباء، كما ساهمت في تحسين دقة تشخيص الذكاء الاصطناعي وتقليل التعرض للإشعاع في صور الأشعة المقطعية مخروطية الحزم (CBCT).",
+   "takeaway_ar": "تقدم شبكات الخصومة التوليدية (GANs) إمكانات واعدة لتوليد صور واقعية لتعليم تقويم الأسنان، إلا أن الأدلة الحالية تقتصر على دراسات تجريبية محدودة من مركز واحد تتطلب مزيداً من التحقق الخارجي قبل الاعتماد السريري الواسع.",
+   "title_ar": "شبكات الخصومة التوليدية (Generative Adversarial Networks أو GANs) للتدريس القائم على الحالات أو السيناريوهات في تعليم تقويم الأسنان: مراجعة نطاقية (Scoping Review)",
+   "doi": "10.1186/s12909-026-10241-7",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145365/"
+  },
+  {
+   "pmid": "43145363",
+   "title": "Impact of periodontal indices and therapeutic interventions on COPD: a systematic review with meta-analysis",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Yesi X, Qiang S, Xiao S et al.",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Poorer periodontal status appears to be associated with COPD, but residual confounding, particularly by smoking, cannot be excluded. Evidence for periodontal treatment effects on COPD outcomes remains limited and should be interpreted cautiously.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-09871-6",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145363/"
+  },
+  {
+   "pmid": "43133412",
+   "title": "Prevalence of dental caries among adolescents in Sub-Saharan Africa: a systematic review and meta-analysis",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Ajayi DM, Gbadebo SO, Adebayo EG et al.",
+   "study_type": "تحليل تجميعي",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Adjusted bias-corrected prevalence shows approximately one in three adolescents in SSA is affected by dental caries. While disease severity remains relatively low, marked regional and contextual disparities underscore the need for early, prevention-oriented oral health strategies tailored to local epidemiological realities.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-09878-z",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133412/"
+  },
+  {
+   "pmid": "43145703",
+   "title": "Local antimicrobial delivery in periodontitis: Pharmacokinetic constraints, delivery-system design, meta-analytic evidence, and clinical interpretation",
+   "journal": "Periodontology 2000",
+   "pub_date": "2026-12",
+   "authors": "Tonetti MS, Bi M, Xie Y et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Sustained local antimicrobial delivery can provide a modest additional clinical benefit when used adjunctively with subgingival instrumentation, but the magnitude of benefit varies across formulations and studies and appears to attenuate over time. Local placement alone should not be assumed to provide adequate antimicrobial exposure; pharmacological activity and delivery-system performance must be considered together. Available evidence…",
+   "summary_ar": "هدفت هذه المراجعة إلى دمج المبادئ الحركية الدوائية والدوائية الديناميكية لإيصال مضادات الميكروبات موضعيًا في الجيوب اللثوية (periodontal pockets) مع أدلة التحليل التجميعي الحديثة (meta-analysis). اعتمدت الدراسة على مراجعة شاملة للمبادئ الدوائية وتجارب معشاة ذات شاهد تقيّم مضادات الميكروبات الموضعية كمساعدات للأجهزة تحت اللثوية (subgingival instrumentation). وأظهرت النتائج أن العلاج الموضعي يحقق تحسناً إضافياً طفيفاً في تقليل عمق سبر الجيوب (probing pocket depth) وكسب مستوى الارتباط السريري (clinical attachment level) بعد 6-9 أشهر، إلا أن هذا الأثر يتلاشى بمرور الوقت.",
+   "takeaway_ar": "يقدم الإيصال الموضعي لمضادات الميكروبات فائدة سريرية إضافية محدودة ومتضائلة بمرور الوقت عند استخدامه كمساعد للأجهزة تحت اللثوية، مع ضرورة تحديد المؤشرات المثلى واستخدامها بحذر نظراً لتفاوت الأدلة.",
+   "title_ar": "إيصال مضادات الميكروبات (antimicrobial delivery) الموضعي في التهاب الدواعم (periodontitis): القيود الحركية الدوائية، وتصميم أنظمة الإيصال، والأدلة التحليلية التجميعية، والتفسير السريري",
+   "doi": "10.1111/prd.70108",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145703/"
+  },
+  {
+   "pmid": "43145541",
+   "title": "Biomarkers Associated With Orthodontic Tooth Movement and Treatment Outcomes: A Scoping Review",
+   "journal": "Orthodontics & craniofacial research",
+   "pub_date": "2026-12",
+   "authors": "Varughese N, Ramadoss R, Krishnakumar K et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Despite the potential advantages of minimally invasive saliva and gingival crevicular fluid sampling, clinical translation remains limited. Future research should prioritize standardized protocols, prospective longitudinal studies, independent validation, and evaluation of added value beyond conventional orthodontic assessment.",
+   "summary_ar": "هدفت هذه المراجعة الاستكشافية إلى مسح الأدلة المتعلقة بالمؤشرات الحيوية المرتبطة بحركة الأسنان التقويمية (Orthodontic Tooth Movement - OTM)، والامتصاص الجذري الالتهابي المستحث تقويمياً (Orthodontically Induced Inflammatory Root Resorption - OIIRR). شملت الدراسة البحث في قواعد بيانات متعددة عن الأبحاث المنشورة حتى يناير 2026، حيث أُدرجت 52 دراسة صُنفت ضمن ستة مجالات شملت الالتهاب، وامتصاص العظم، وتكونه، وتكوين الأوعية الدموية وتشكيل الأنسجة، والامتصاص الجذري، والتصنيف الجزيئي. أظهرت النتائج تبايناً كبيراً في تصاميم الدراسات وطرق التحليل، مما يحد من المقارنات المباشرة بينها.",
+   "takeaway_ar": "على الرغم من تحديد العديد من المؤشرات الحيوية (Biomarkers) المرتبطة بحركة الأسنان التقويمية (Orthodontic Tooth Movement)، إلا أن الأدلة الحالية لا تثبت دقتها التشخيصية أو فائدتها السريرية المباشرة، مما يتطلب مزيداً من الدراسات الموحدة قبل تطبيقها في الممارسة العملية.",
+   "title_ar": "المؤشرات الحيوية (Biomarkers) المرتبطة بحركة الأسنان التقويمية (Orthodontic Tooth Movement) ونتائج العلاج: مراجعة استكشافية (Scoping Review)",
+   "doi": "10.1111/ocr.70212",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145541/"
+  },
+  {
+   "pmid": "43145034",
+   "title": "Are Powered and Manual Toothbrushes Equally Effective in Controlling Interproximal Plaque and Gingivitis? A Systematic Review With Meta-Analyse",
+   "journal": "International journal of dental hygiene",
+   "pub_date": "2026-12",
+   "authors": "Dantas PPA, de Oliveira LV, Langa GPJ et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Both powered and manual toothbrushes showed similar interproximal antigingivitis efficacy. Although higher interproximal antiplaque efficacy was observed with powered toothbrushes, the 'very low' certainty of evidence of this finding must be considered when interpreting this result.",
+   "summary_ar": "قامت هذه المراجعة المنهجية والتحليل التلوي بمقارنة قدرة فرش الأسنان الكهربائية واليدوية على التحكم في تراكم اللويحة بين الأسنان والتهاب اللثة عبر مراجعة التجارب السريرية العشوائية (Randomized Clinical Trials) من خمس قواعد بيانات. أظهرت النتائج تفوق فرش الأسنان الكهربائية في إزالة اللويحة بين الأسنان، بينما لم توجد فروق ذات صلة إحصائية في تقليل التهاب اللثة بين النوعين. وقد وُصفت اليقين في الأدلة (Certainty of Evidence) بأنها منخفضة جداً.",
+   "takeaway_ar": "تشير الدراسة إلى تفوق فرش الأسنان الكهربائية (Powered Toothbrushes) في إزالة اللويحة بين الأسنان (Interproximal Plaque) مع تقارب الفعالية في علاج التهاب اللثة (Gingivitis)، ولكن يجب تفسير هذه النتائج بحذر نظراً لأن جودة الأدلة (Quality of Evidence) كانت منخفضة جداً.",
+   "title_ar": "هل تعتبر فرش الأسنان الكهربائية (Powered Toothbrushes) واليدوية (Manual Toothbrushes) متساوية في الفعالية في السيطرة على اللويحة بين الأسنان (Interproximal Plaque) والتهاب اللثة (Gingivitis)؟ مراجعة منهجية مع تحليل تلوي (Systematic Review With Meta-Analysis)",
+   "doi": "10.1111/idh.70199",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145034/"
+  },
+  {
+   "pmid": "43146308",
+   "title": "Effect of Oral Health Education on Oral Hygiene and Periodontal Health Status of Institutionalized Orphans and Vulnerable Children in Benin City, Nigeria",
+   "journal": "Clinical, cosmetic and investigational dentistry",
+   "pub_date": "2026-12",
+   "authors": "Okuonghae EO, Okeigbemen SA, Braimoh OB",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The OHE programme significantly improved oral hygiene status, with changes differing between groups. However, no statistically significant improvement in periodontal health status was demonstrated. These findings suggest that OHE alone may improve oral hygiene but may be insufficient to address periodontal conditions, particularly where calculus is present. Combining OHE with appropriate professional periodontal care may improve periodontal…",
+   "summary_ar": "قيّمت هذه الدراسة شبه التجريبية تأثير برنامج منظم لتثقيف صحة الفم على نظافة الفم وحالة صحة اللثة بين 203 من الأطفال الأيتام والمستضعفين. أظهرت النتائج تحسناً ملحوظاً ذو دلالة إحصائية في حالة نظافة الفم لدى مجموعة التدخل مقارنة بالمجموعة الضابطة، بينما لم يُسجل أي تحسن ذو دلالة إحصائية في درجات مؤشر الحاجة لعلاج اللثة المجتمعي (Community Periodontal Index of Treatment Needs - CPITN) بعد ثلاثة أشهر.",
+   "takeaway_ar": "يشير هذا إلى أن تثقيف صحة الفم بمفرده قد يحسن النظافة ولكنه قد يكون غير كافٍ لعلاج حالات اللثة، مما يتطلب دمج التثقيف بالرعاية المهنية، مع ضرورة توخي الحذر نظراً لمحدودية النتائج.",
+   "title_ar": "تأثير تثقيف صحة الفم (Oral Health Education) على نظافة الفم وحالة صحة اللثة (Periodontal Health Status) للأطفال الأيتام والمستضعفين في مدينة بنين، نيجيريا",
+   "doi": "10.2147/CCIDE.S640809",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43146308/"
+  },
+  {
+   "pmid": "43145708",
+   "title": "Fusobacterium nucleatum enhances influenza A virus replication by inducing TMPRSS2 in airway epithelial cells",
+   "journal": "FEBS letters",
+   "pub_date": "2026-12",
+   "authors": "Kamio N, Takagi A, Tamura M et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "These results indicate that F. nucleatum promotes influenza virus replication by inducing TMPRSS2 in airway epithelial cells, with butyrate likely contributing to this effect.",
+   "summary_ar": "دُرست العلاقة بين صحة الفم وقابلية الإصابة بالإنفلونزا من خلال اختبار مستحضرات بكتيرية مختلفة على خلايا الظهارة التنفسية (Calu-3 airway epithelial cells). أظهرت النتائج أن مستحضرات بكتيريا الفوسوباكتريوم نوكليدات (Fusobacterium nucleatum) زادت بشكل ملحوظ من التعبير الجيني لإنزيم (TMPRSS2) وعززت تكاثُر فيروس الإنفلونزا أ، ودلّت التحليلات على أن مادة البิวتايريت (Butyrate) الموجودة في المستحضر تلعب دوراً رئيسياً في هذا التأثير.",
+   "takeaway_ar": "تشير هذه النتائج إلى احتمال ارتباط صحة اللثة بتفاقم عدوى الإنفلونزا عبر آليات بكتيرية، ولكن يبقى تأكيد هذه الآليات سريرياً بحاجة لمزيد من الدراسات.",
+   "title_ar": "تعزيز بكتيريا الفوسوباكتريوم نوكليدات (Fusobacterium nucleatum) لتكاثر فيروس الإنفلونزا أ (Influenza A virus) عبر تحفيز إنزيم (TMPRSS2) في خلايا الظهارة التنفسية (Airway epithelial cells)",
+   "doi": "10.1002/1873-3468.70519",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145708/"
+  },
+  {
+   "pmid": "43145391",
+   "title": "Health indifference, symptom reporting, hospitalization, and vaccination: a three-wave longitudinal analysis of the Japan Society and New Tobacco/Infodemic Survey (JASTIS)",
+   "journal": "BMC public health",
+   "pub_date": "2026-09",
+   "authors": "Oba H, Mitoma T, Tabuchi T et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "At the following survey wave, participants with higher scores on the study-specific health-interest index reported lower hospitalization and influenza vaccination and more frequent occurrence of several symptoms, identifying a group for further prospective study but not establishing healthcare avoidance.",
+   "summary_ar": "بحثthis الدراسة الارتباط بين اللامبالاة الصحية ولاحقا دخول المستشفى، والإبلاغ عن الأعراض، والحالات المزمنة، والتطعيم باستخدام تحليل طولاني لثلاث موجات سنوية (2021-2023) لعينة وطنية في اليابان بلغت 15,519 مشاركاً. أظهرت النتائج أن المشاركين الذين سجلوا درجات أعلى في اللامبالاة الصحية كانوا أقل عرضة لدخول المستشفى ولتلقي لقاح الإنفلونزا (Influenza vaccination)، بينما بلغوا عن أعراض معينة وحالات مرضية فموية مثل تسوس الأسنان (Dental caries) والتهاب الأنسجة الداعمة (Periodontitis) بشكل متكرر أكثر.",
+   "takeaway_ar": "ترتبط مستويات اللامبالاة الصحية الأعلى ببعض النتائج المتفاوتة كالإبلاغ عن أعراض أكثر وانخفاض معدلات تطعيم الإنفلونزا، مما يحدد مجموعة تستحق المزيد من الدراسات المستقبلية دون الجزم بوجود تجنب للرعاية الصحية.",
+   "title_ar": "اللامبالاة الصحية (health indifference)، الإبلاغ عن الأعراض، دخول المستشفى، والتطعيم: تحليل طولاني لثلاث موجات من مسح المجتمع والتبغ الجديد/الوباء المعلوماتي في اليابان (JASTIS)",
+   "doi": "10.1186/s12889-026-29450-2",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145391/"
+  },
+  {
+   "pmid": "43145371",
+   "title": "Orthodontic and surgical treatment patterns in hemifacial microsomia: a retrospective multi-institutional study in Japan",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Ishii T, Hirakawa T, Okayasu M et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Patients with hemifacial microsomia treated at participating institutions in Japan showed heterogeneous severity, frequent associated anomalies, and diverse orthodontic and surgical treatment pathways. These findings provide baseline information on treatment patterns observed in this historical multi-institutional cohort and may support standardization of assessment, terminology, data collection, interdisciplinary referral, and outcome reporting…",
+   "summary_ar": "استهدفت هذه الدراسة الرجعية متعددة المراكز في اليابان وصف توزيع الشدة، وتشوهات النمو المصاحبة، وأنماط العلاج التقويمي والجراحي لدى عينة كبيرة ضمت 584 مريضاً بمرض صغر النصف الوجهي (Hemifacial microsomia) تم علاجهم في 19 مؤسسة بين عامي 1990 و2018. أظهرت النتائج تبايناً في درجات الشدة وفق تصنيف بروزانسكي (Pruzansky classification) ووجود تشوهات مصاحبة متعددة مثل صوان الأذن الصغير (Microtia)، بالإضافة إلى تنوع المسارات العلاجية ما بين التقويم بمرحلتيه وجراحات تطويل العظم (Distraction osteogenesis).",
+   "takeaway_ar": "تُظهر هذه الدراسة المتعددة المراكز تنوعاً كبيراً في التدخلات التقويمية والجراحية لمرض صغر النصف الوجهي (Hemifacial microsomia)، مما يؤكد أهمية الرعاية متعددة التخصصات الفردية مع الحذر في تعميم الأنماط العلاجية كمعيار موحد.",
+   "title_ar": "أنماط العلاج التقويمي والجراحي في حالات صغر النصف الوجهي (Hemifacial microsomia): دراسة رجعية متعددة المراكز في اليابان",
+   "doi": "10.1186/s12903-026-09928-6",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145371/"
+  },
+  {
+   "pmid": "43145272",
+   "title": "Trajectories of Oral Health-Related Quality of Life and Risk of Unfavourable Events During Fixed Orthodontic Appliances in Chinese Young Adults: A Latent Growth Analysis",
+   "journal": "Orthodontics & craniofacial research",
+   "pub_date": "2026-12",
+   "authors": "Wang J, Sun Y, Cao M et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Distinct OHR-QoL trajectories during fixed appliance treatment could independently predict the risk of UEs during the subsequent active treatment and retention phase. These findings could facilitate early identification of high-risk patients and targeted preventive interventions.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1111/ocr.70210",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145272/"
+  },
+  {
+   "pmid": "43145209",
+   "title": "Pain trajectories following non-surgical periodontal therapy: beyond instrumentation modality",
+   "journal": "Odontology",
+   "pub_date": "2026-12",
+   "authors": "Kılıç H, Başar Ö, Dağ A",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Postoperative pain declined rapidly during the first week. Female sex and higher preoperative dental anxiety were associated with greater postoperative pain, highlighting the relevance of patient-related factors, particularly dental anxiety, to the pain experience.",
+   "summary_ar": "بحثت هذه الدراسة التوقعية (prospective study) في مسارات الألم على مدار سبعة أيام والعوامل المرتبطة به لدى 200 بالغ خضعوا لتنظيف الأسنان بالأدوات اليدوية أو بالموجات فوق الصوتية (ultrasonic instrumentation). أظهرت النتائج عدم وجود فرق دقيق إحصائياً في مسارات الألم بين الطريقتين، بينما ارتبط الجنس الأنثوي وارتفاع القلق السنوي (dental anxiety) بزيادة الألم بعد العملية، والذي انخفض بشكل سريع خلال الأسبوع الأول.",
+   "takeaway_ar": "تشير هذه النتائج إلى أن قلق المريض يساهم في شدة الألم بعد العلاج اللفظي (periodontal therapy) أكثر من نوع الأدوات المستخدمة، مع ضرورة الحذر نظراً للطبيعة غير العشوائية للدراسة.",
+   "title_ar": "مسارات الألم بعد العلاج اللفظي غير الجراحي (non-surgical periodontal therapy): إلى ما بعد طريقة الأدوات",
+   "doi": "10.1007/s10266-026-01644-5",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145209/"
+  },
+  {
+   "pmid": "43145206",
+   "title": "Micro-CT research themes and trends in Scopus Dentistry: a retrospective analysis using topic modelling and human assessment",
+   "journal": "Odontology",
+   "pub_date": "2026-12",
+   "authors": "Gülşen İT, Şatır S, Kıtoğlu MC et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Within this corpus, selected endodontic procedures and prosthesis fit gained relative share; stability and human assessment supported interpretation of these themes. Declining relative shares remain provisional because of limited stability or assignment plausibility, and the subject-area restriction limits generalisation.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1007/s10266-026-01641-8",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145206/"
+  },
+  {
+   "pmid": "43145205",
+   "title": "In-depth analysis of clinical periodontal health: site-specific characteristics within periodontal niches",
+   "journal": "Odontology",
+   "pub_date": "2026-12",
+   "authors": "Demir Yıldız Z, Acar B, Koç N et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Canine sites generally exhibited lower GW, AGW, and KGW than incisor sites, while STT showed tooth- and level-specific variations. These findings suggest that periodontal niches exhibit tooth-dependent patterns and reflect differences in local structural and microenvironmental characteristics even in health.",
+   "summary_ar": "هدفت هذه الدراسة المستعرضة (Cross-sectional study) إلى تقييم الخصائص الهيكلية والفيزيائية الكيميائية الخاصة بالمواقع المختلفة لأنسجة الفك العلوي الأمامية السليمة سريرياً وعلاقتها ببعضها لدى مجموعة من المشاركين. تم قياس رطوبة المخاطية (Mucosal wetness) ورطوبة اللثة (Gingival wetness) ودرجة الحموضة (pH) وحجم سائل التلم اللثوي (Gingival crevicular fluid - GCF) وسُمك الأنسجة الرخوة (Soft tissue thickness - STT) وعرض اللثة الملتصقة (Attached gingival width - AGW) وغيرها من المؤشرات. أظهرت النتائج وجود فروق ذات دلالة إحصائية خاصة بكل موقع؛ حيث سجلت مواقع الأناب (Canines) قيماً أقل في رطوبة اللثة وعرض اللثة الملتصقة مقارنة بمواقع القواطع (Incisors)، مما يثبت وجود ملفات بيئية دقيقة متميزة حتى في حال الصحة.",
+   "takeaway_ar": "تُظهر الأنسجة اللثوية السليمة اختلافات هيكلية وبيئية دقيقة تعتمد على نوع السن، مما يجب أخذه بعين الاعتبار في الممارسة السريرية رغم الحاجة لمزيد من الأدلة.",
+   "title_ar": "تحليل متعمق للصحة اللثوية السريرية (Clinical periodontal health): خصائص خاصة بكل موقع داخل النطاقات اللثوية (Periodontal niches)",
+   "doi": "10.1007/s10266-026-01637-4",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145205/"
+  },
+  {
+   "pmid": "43145204",
+   "title": "NLRP6 attenuates PAMPs-induced inflammation through NF-κB-associated regulation of YAP signaling in apical periodontitis",
+   "journal": "Odontology",
+   "pub_date": "2026-12",
+   "authors": "Yi X, Zheng Z, Leng F et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "NLRP6 negatively regulates PAMPs-induced inflammatory responses in HPDLCs and is associated with changes in NF-κB signaling and YAP phosphorylation. The effects of NLRP6 silencing and IKK inhibition suggest functional crosstalk between NF-κB and YAP-associated signaling, although the underlying molecular interactions remain to be established.",
+   "summary_ar": "بحثthis الدراسة دور بروتين (NLRP6) في تنظيم الالتهاب بآفات التهاب الذروة السنية (AP) وعلاقته بإشارات (NF-κB) و(YAP) باستخدام أنسجة بشرية وخلايا الرباط اللثوي البشري (HPDLCs) المحفزة. أظهرت النتائج زيادة تعبير (NLRP6) في آفات التهاب الذروة، بينما أدى إسكات هذا البروتين إلى تعزيز التعبير الجيني للالتهاب وزيادة فسفرة (p65)، مما يشير إلى وجود تفاعل مشترك بين مسارات (NF-κB) و(YAP).",
+   "takeaway_ar": "يقدم هذا البحث فهمًا أساسيًا لدور بروتين (NLRP6) في تعديل الاستجابات الالتهابية المرتبطة بالتهاب الذروة السنية، ورغم أن النتائج تشير لتداخل إشاري، إلا أنها مخبرية وتحتاج لمزيد من الدراسات السريرية لتحديد قيمتها العلاجية.",
+   "title_ar": "بروتين (NLRP6) يخفف الالتهاب المستحث بأنماط الجزيئات المرتبطة بمسببات الأمراض (PAMPs) من خلال التنظيم المرتبط بعامل (NF-κB) لإشارات (YAP) في التهاب الذروة السنية (Apical Periodontitis)",
+   "doi": "10.1007/s10266-026-01642-7",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145204/"
+  },
+  {
+   "pmid": "43144860",
+   "title": "[Management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society]",
+   "journal": "Zhonghua jie he he hu xi za zhi = Zhonghua jiehe he huxi zazhi = Chinese journal of tuberculosis and respiratory diseases",
+   "pub_date": "2026-12",
+   "authors": "Chinese Thoracic Society",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Potential causes of the delayed response should be investigated, and the patient's clinical status should be reassessed dynamically (3C).Recommendation 37.3: For patients with CAP who experience initial treatment failure, the diagnostic and treatment plans should be reassessed and revised immediately (3C).Question 38:When should hospitalized patients with CAP be considered for discharge?Recommendation 38: Discharge may be considered when a…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.3760/cma.j.cn112147-20260930-00594",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43144860/"
+  },
+  {
+   "pmid": "43140147",
+   "title": "Association of vertical facial morphology with occlusal force changes after masseter botulinum toxin ınjection in bruxism: a prospective T-scan study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Ermis FM, Mogul EA",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "general",
+     "label": "عام"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "A statistically significant within-group reduction in right-left occlusal force imbalance was observed in the low-angle group at day 15 following masseter BTX-A injection. However, the between-group comparison of change scores (p = 0.965) and the time × group interaction (p = 0.920) were not statistically significant. Therefore, this within-group observation should not be interpreted as evidence of a differential treatment effect between the…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-09868-1",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140147/"
+  },
+  {
+   "pmid": "43133449",
+   "title": "Guideline awareness and knowledge in the emergency management of traumatic dental injuries: a multicenter cross-sectional study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Torun A, Başar Ö, Şallı İ et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "general",
+     "label": "عام"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "A persistent gap in guideline awareness and self-reported knowledge exists in the emergency management of TDIs, characterized by limited theoretical knowledge, low self-perceived competence, and minimal awareness of validated documentation tools, despite the international and national publication of evidence-based recommendations. Targeted implementation strategies including hands-on training, structured emergency department decision-making…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-09892-1",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133449/"
+  },
+  {
+   "pmid": "43133426",
+   "title": "Association of socioeconomic status on parental knowledge, attitudes, and practices regarding dental fluorosis in Salem, Tamil Nadu: a cross-sectional study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Sampathraj R, Varghese AA, Gainneos PD et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The findings suggest that significant socioeconomic disparities exist in parental KAP regarding dental fluorosis, with lower SES groups exhibiting critical gaps in preventive practices. Current awareness programs appear insufficient. Public health policies could benefit from shifting from generalized information to targeted behavioural change interventions, including clearer guidance on age-appropriate toothpaste and the integration of oral…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-09489-8",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133426/"
+  },
+  {
+   "pmid": "43133344",
+   "title": "Association of fluoride exposure with thyroid morphology and function in children from iodine-adequate areas: a cross-sectional study in Tianjin, China",
+   "journal": "Environmental health : a global access science source",
+   "pub_date": "2026-09",
+   "authors": "Duan Y, Wang Y, Li F et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Childhood fluoride exposure in iodine-adequate areas is associated with altered thyroid morphology and function, including reduced thyroid volume, lower goiter risk, lower FT4, reduced risk of elevated TSH, and increased risk of low FT3. Evaluating fluoride health risks requires considering multiple thyroid indicators and complementary exposure biomarkers.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12940-026-01337-0",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133344/"
+  },
+  {
+   "pmid": "43133314",
+   "title": "Retirement and incident complete tooth loss in older adults: a multinational cohort study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Han S, Abdalraheem MAM, Wei L et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "general",
+     "label": "عام"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Retirement was independently and consistently associated with a higher risk of incident complete tooth loss across three culturally and economically distinct populations, suggesting that the retirement transition may represent an underrecognized window for oral health surveillance and preventive intervention in aging populations.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-09891-2",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133314/"
+  },
+  {
+   "pmid": "43145403",
+   "title": "Incidental cone-beam computed tomography diagnosis of pre-eruptive intracoronal resorption in an impacted maxillary third molar: a case report",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Sabban H",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "CBCT clarified a PEIR lesion that panoramic imaging had left ambiguous. Because reviewing the whole imaging volume is a professional obligation in every examination, the case illustrates how a clinically silent incidental finding can be identified and then managed through a patient-centred assessment of benefits and harms.",
+   "summary_ar": "تمت دراسة حالة مريضة تبلغ من العمر 57 عاماً خضعت لتصوير الطبقي المحوري القُمعي الباعث (Cone-beam computed tomography - CBCT) كجزء من إعادة تأهيل الأسنان. أظهر الفحص وجود عيب كثيف مختلط في العاج التاجي لضرس عقل علوي منطمر وغير باحث لأعراض، مما أدى إلى تشخيص الإصابة بالامتصاص التاجي السابق للبزغ (PEIR). تم تدبير الحالة بحذر ودون تأكيد نسيجي نظراً لغياب الأعراض والمخاطر الجراحية للقلع.",
+   "takeaway_ar": "يُظهر هذا التقرير أهمية فحص حجم التصوير كاملاً بالـ (CBCT) لاكتشاف الآفات الصامتة مثل (PEIR)، مع ضرورة الاعتماد على تقييم سريري يوازن بين المخاطر والفوائد عند اختيار التدبير المحافظ، مع التذكير بأن تقارير الحالة تقدم أدلة محدودة.",
+   "title_ar": "التشخيص العرضي لامتصاص تاجي سابق للبزغ (Pre-eruptive intracoronal resorption - PEIR) في ضرس عقل علوي منطمر باستخدام التصوير الطبقي المحوري القُمعي الباعث: تقرير حالة",
+   "doi": "10.1186/s12903-026-09867-2",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145403/"
+  },
+  {
+   "pmid": "43144404",
+   "title": "Management of Chronic Inflammatory Gingival Enlargement: A Case Series",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Ghodpage PS, Rani A, Gupta S et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Gingivectomy was performed on the gingival overgrowth using different surgical techniques such as scalpel gingivectomy, electrocautery, and lasers. Patients were followed up for six months and showed excellent aesthetic and functional outcomes.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.7759/cureus.119182",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43144404/"
+  },
+  {
+   "pmid": "43144245",
+   "title": "Nonsurgical Endodontic Treatment of a Maxillary First Molar With Four Roots, Including Two Palatal Roots, and Five Separate Root Canals: A Case Report",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Sayyad Soufdoost R, Thakar S, Rajaei N",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "After six months, the patient had no clinical symptoms. This case underscores the possibility of complex anatomical variations in maxillary first molars, which can be addressed through a precise assessment of pulpal floor anatomy and the application of advanced imaging and magnification technologies to minimize the risk of missed canals.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.7759/cureus.119178",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43144245/"
+  },
+  {
+   "pmid": "43143941",
+   "title": "Clinical Reasoning and Individualized Management of a Large Dentigerous Cyst in an Elderly Patient: A Case Report",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Obeidat S, Fahd A, Zebda H",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "prosth",
+     "label": "تعويضات"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Given that dentigerous cysts may occur in older adults and can be misdiagnosed clinically as common periodontal conditions, appropriate imaging and histopathological evaluation are essential for accurate diagnosis. Definitive surgical management, guided by the patient's preferences and overall health status, allowed effective treatment of the lesion while preserving existing oral function and the patient's fixed prosthesis.",
+   "summary_ar": "استعرضت هذه الدراسة تقرير حالة لمريض يبلغ من العمر 77 عاماً عانى من أعراض متكررة في الفك، حيث ركز المنهج على التقييم السريري، التصوير البانورامي (Panoramic radiography)، والخزعة الجراحية (Incisional biopsy) للوصول إلى التشخيص الدقيق. أظهرت النتائج نجاح الاستئصال الكامل للكيس مع السن المغمورة تحت التخدير العام، مع ملاحظة تجديد مرضٍ للعظم دون انتكاس خلال متابعة مدتها سنة واحدة.",
+   "takeaway_ar": "تؤكد هذه الحالة أهمية التشخيص الدقيق وإشراك المريض في خطة العلاج الجراحي، مع الأخذ في الاعتبار أن تقرير الحالة يقدم دليلاً محدوداً لا يمكن تعميمه على نطاق واسع.",
+   "title_ar": "التفكير السريري والإدارة الفردية لكيس مسني كبير (Dentigerous Cyst) لدى مريض مسن: تقرير حالة",
+   "doi": "10.7759/cureus.119150",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43143941/"
+  },
+  {
+   "pmid": "43135621",
+   "title": "Aesthetic Camouflage of a Complex Malocclusion Using Lithium Disilicate Laminate Veneers and a Zirconia Fixed Dental Prosthesis: A Clinical Case Report",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Chaudhary K, Dutta S, Singh R et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This case demonstrates the role of an individualized prosthodontic approach in the aesthetic management of complex malocclusion when orthodontic correction is not pursued. Careful assessment of periodontal health, restorative space, and occlusal loading is essential to ensure appropriate treatment planning and restorative prognosis.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.7759/cureus.119046",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43135621/"
+  },
+  {
+   "pmid": "43135326",
+   "title": "Radiographic Bone Fill in Molar Furcations Following Nonsurgical Treatment of Stage III, Grade C Periodontitis: A Four-Year Follow-Up Case Report",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Valente P, Sbrenna L, Ferrola FR et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "These findings suggest that exclusively ultrasonic subgingival instrumentation, as part of a comprehensive nonsurgical treatment approach incorporating adjunctive systemic antibiotics and sustained supportive periodontal care, may be associated with substantial clinical improvement and favorable radiographic bone changes in advanced periodontitis. However, radiographic bone fill does not establish true periodontal regeneration, and the…",
+   "summary_ar": "تناول تقرير الحالة هذا تقييم النتائج السريرية والشعاعية لمريضة تبلغ من العمر 28 عاماً تعاني من التهاب الأنسجة الداعمة للأسنان (Stage III, grade C periodontitis). خضعت المريضة لعلاج غير جراحي شمل الآلات بالموجات فوق الصوتية (Piezoelectric ultrasonic instrumentation) مع استخدام مضادات حيوية جهازية مساعدة، ومتابعة علاجية داعمة. أظهرت النتائج تحسناً ملحوظاً في عمق جيوب التحقيق (Probing pocket depth) مع ملاحظة امتلاء عظمي شعاعي في بعض العيوب الخلفية ومناطق تشعبات الأضراس دون تدخل جراحي.",
+   "takeaway_ar": "قد يترافق العلاج غير الجراحي الشامل مع المضادات الحيوية والمتابعة بتحسن سريري وتغيرات شعاعية إيجابية، لكن هذا التقرير المستند إلى حالة فردية لا يؤكد حدوث تجديد حقيقي للأنسجة الداعمة (Periodontal regeneration) ولا يمكن تعميمه.",
+   "title_ar": "امتلاء العظم الشعاعي في تشعبات الأضراس (Molar Furcations) بعد العلاج غير الجراحي لالتهاب الأنسجة الداعمة للأسنان (Periodontitis) من المرحلة الثالثة والدرجة سي: تقرير حالة بمتابعة لمدة أربع سنوات",
+   "doi": "10.7759/cureus.119059",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43135326/"
+  },
+  {
+   "pmid": "43134129",
+   "title": "Periodontitis, Tooth Loss, and Oral Health-Related Quality of Life in Older Adults: A Life-Course Interpretation",
+   "journal": "Gerodontology",
+   "pub_date": "2026-12",
+   "authors": "Shaikh MEU",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": false,
+   "conclusion": "",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1111/ger.70144",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43134129/"
+  },
+  {
+   "pmid": "43133724",
+   "title": "The anatomical basis of vestibuloplasty with connective tissue grafting: A case series",
+   "journal": "Clinical advances in periodontics",
+   "pub_date": "2026-12",
+   "authors": "Cabrera PO, Iwanaga J",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The single-step LVE with CTG and CAF remains a clinically effective approach for RC in the mandibular anterior segment. New anatomical data confirm that the superior fibers of the MT-ILI define the mucogingival junction and are the primary source of vestibular tension. Anatomically informed dissection to the distal border of both lateral incisors is the critical determinant of success.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1002/cap.70136",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133724/"
+  },
+  {
+   "pmid": "43133626",
+   "title": "Regenerative management of a maxillary molar Class III furcation defect",
+   "journal": "Clinical advances in periodontics",
+   "pub_date": "2026-12",
+   "authors": "Tsuji S, Iwayama T, Takedachi M",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The successful 5-year clinical and radiographic outcomes of this case suggest that satisfying the tissue engineering triad-the combination of a potent biologic (rhFGF2), an osteoconductive scaffold (CO3Ap/collagen membrane), and cellular resources (autogenous bone)- may support long-term stability in maxillary Class III furcation defects, offering a viable tooth-preserving option in carefully selected cases where baseline conditions permit.",
+   "summary_ar": "بحث هذا التقرير تقنية هندسة الأنسجة (Tissue engineering) لمعالجة عيب شعب جذري متقدم من الدرجة الثالثة في ضرس علوي لدى مريضة تبلغ من العمر 67 عاماً. تضمنت الطريقة استخدام عامل نمو الخلايا الليفية البشري المؤتلاف 2 (recombinant human fibroblast growth factor 2 أو rhFGF2) مع أباتيت الكربونات (Carbonate apatite أو CO3Ap) وعظم ذاتي وطعم غشائي كولاجيني (Collagen membrane). أظهرت النتائج بعد 5 سنوات استقراراً سريرياً وشعاعياً ملحوظاً مع التئام العيب وتحسن مستوى الارتباط السريري (Clinical attachment level أو CAL).",
+   "takeaway_ar": "يشير هذا التقرير إلى أن نهج هندسة الأنسجة المعتمد على تلبية متطلبات الثالوث التجديدي قد يحقق استقراراً طويل الأمد في عيوب الشعب الجذري المعقدة، مع ضرورة الحذر نظراً لكون الدراسة تقرير حالة فردية يتطلب انتقاداً دقيقاً للحالات.",
+   "title_ar": "التدبير التجديدي لعيوب الشعب الجذري (Furcation defect) من الدرجة الثالثة في ضرس علوي",
+   "doi": "10.1002/cap.70133",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43133626/"
+  }
+ ]
+}
