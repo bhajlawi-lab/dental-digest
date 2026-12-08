@@ -1,0 +1,602 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T18:21+03:00",
+ "ai_summaries": false,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43150110",
+   "title": "Dentinal tubule penetration of nanoparticle-incorporated calcium hydroxide as an intracanal medicament: a systematic review",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Gupta D, Dsouza TS, Pais KP",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Within the limitations of the available evidence, derived exclusively from in vitro and ex vivo studies with considerable methodological heterogeneity, nanoparticle-incorporated calcium hydroxide appears to provide greater dentinal tubule penetration than conventional calcium hydroxide and may offer additional antimicrobial and biological advantages. However, dentinal tubule penetration is a surrogate laboratory outcome and no included study…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "اختراق الأنابيب العاجية (Dentinal tubules) لهيدروكسيد الكالسيوم المحمل بالجسيمات النانوية (Nanoparticles) كدواء داخل القناة: مراجعة ممنهجة",
+   "doi": "10.1186/s12903-026-09886-z",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150110/"
+  },
+  {
+   "pmid": "43150422",
+   "title": "Mitochondrial quality control of mesenchymal stem cells in bone-related diseases: from mechanisms to emerging therapeutic opportunities",
+   "journal": "Stem cell research & therapy",
+   "pub_date": "2026-09",
+   "authors": "Liu Y, Cui C, Lu C et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Furthermore, as mitochondrial restoration emerges as a critical factor for therapeutic outcomes, this review evaluates promising approaches, ranging from small molecule drugs to biomaterials and cell-based therapies, highlighting the underlying pathways by which they modulate MQC networks to rescue MSC function. We aim to provide mechanistic insights into the role of MSC-related MQC in bone health and explore potential therapeutic prospects for…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "مراقبة جودة الميتوكوندريا (Mitochondrial quality control) للخلايا الجذعية اللحمية (Mesenchymal stem cells) في أمراض العظام: من الآليات إلى الفرص العلاجية الناشئة",
+   "doi": "10.1186/s13287-026-05253-5",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150422/"
+  },
+  {
+   "pmid": "43150359",
+   "title": "Clinical Applications of Pomegranate-Based Interventions in Oral Diseases: A Systematic Review",
+   "journal": "Oral diseases",
+   "pub_date": "2026-12",
+   "authors": "Qadir BH, Fadhil HNM, Mahmood MK",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Pomegranate-based interventions may provide potential benefits for certain oral health outcomes, although the heterogeneity and methodological concerns limit confidence. Currently, there is not enough evidence to show that it is equivalent to, or better than, conventional treatments. Further trials are needed with uniform preparations, thorough safety reporting, and longer follow-up.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "الاستخدامات السريرية للتدخلات المستندة إلى الرمان في أمراض الفم: مراجعة ممنهجة",
+   "doi": "10.1111/odi.70593",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150359/"
+  },
+  {
+   "pmid": "43149767",
+   "title": "Non-surgical management of peri-implantitis: an evidence mapping scoping review",
+   "journal": "Clinical oral investigations",
+   "pub_date": "2026-12",
+   "authors": "Sidharthan S, Anand GK, Das S D R",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The non-surgical peri-implantitis evidence base relies heavily on short-term surrogate outcomes and provides limited evidence on sustained, patient-relevant disease resolution. A harmonized composite endpoint for disease resolution, evaluated over a follow-up horizon appropriate for a chronic disease, is the principal priority for future research.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "الإدارة غير الجراحية التهاب ما حول الزرعات (Peri-implantitis): مراجعة نطاقية لرسم خريطة الأدلة",
+   "doi": "10.1007/s00784-026-07328-2",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149767/"
+  },
+  {
+   "pmid": "43149512",
+   "title": "C1R- or C1S-Related Periodontal Ehlers-Danlos Syndrome",
+   "journal": "American journal of medical genetics. Part C, Seminars in medical genetics",
+   "pub_date": "2026-12",
+   "authors": "Kapferer-Seebacher I, van Dijk FS, Byers PH et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "These proteins are components of the complement 1 complex that initiates the classical complement pathway, but the pathomechanism of pEDS appears to be related to the collagenase function of activated C1s. pEDS thus represents the first EDS type that is not caused by deficient production of connective-tissue collagens but by abnormal activation of a collagen-degrading enzyme that interferes with production and maintenance of the extracellular…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "متلازمة إهولر-دانلوس (Ehlers-Danlos syndrome) اللثوية المرتبطة بـ C1R أو C1S",
+   "doi": "10.1002/ajmg.c.70043",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149512/"
+  },
+  {
+   "pmid": "43148846",
+   "title": "Reconceptualizing the Progression of Apical Periodontitis: Inflammasomes as Osteoimmune Platforms Modulating the Transition from Infection-Driven Inflammation to sustained Periapical Bone Resorption",
+   "journal": "Journal of endodontics",
+   "pub_date": "2026-12",
+   "authors": "Ríos-Osorio N, Silva EJNL, Fernández-Grisales R et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The proposed framework should be interpreted as a biologically plausible synthesis of current evidence rather than a definitive mechanistic model. It provides a conceptual explanation for how osteoimmune dysregulation may sustain inflammation and bone resorption after the initial microbial insult while remaining dependent on microbial priming, thereby helping to explain lesion persistence, heterogeneous healing responses, and the biological…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "إعادة تصور تطور التهاب حول الذروة (Apical periodontitis): الجسيمات الالتهابية (Inflammasomes) كمنصات مناعية عظمية تنظم الانتقال من الالتهاب الناتج عن العدوى إلى امتصاص العظم حول الذروة المستدام",
+   "doi": "10.1016/j.joen.2026.12.004",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148846/"
+  },
+  {
+   "pmid": "43148845",
+   "title": "Mitochondrial transfer in endodontics: From intercellular rescue to therapeutic transplantation",
+   "journal": "Journal of endodontics",
+   "pub_date": "2026-12",
+   "authors": "Gu L, Tay F",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Preclinical findings support a possible contribution of mitochondrial transfer to cellular rescue, inflammatory regulation, and repair. Dye-independent validation, durable donor-organelle function, controlled delivery, and safety are required before clinical evaluation of mitochondrial transplantation.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "نقل الميتوكوندريا (Mitochondrial transfer) في علاج اللب (Endodontics): من الإنقاذ بين الخلايا إلى الزراعة العلاجية",
+   "doi": "10.1016/j.joen.2026.12.002",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148845/"
+  },
+  {
+   "pmid": "43147383",
+   "title": "Dual roles of macrophages in dental implant restoration: recent progress and future perspective",
+   "journal": "Odontology",
+   "pub_date": "2026-12",
+   "authors": "Yu M, Li Y, Yang X et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Additionally, we comprehensively outline recent advancements in material research aimed at modulating macrophage phenotypes to optimize the immune microenvironment of implants, covering various modification strategies involving metals, ceramics, polymers, and composite materials. This review aims to elucidate the dual roles of macrophages in osteoimmunomodulation and provide new references for the development of therapeutic strategies to improve…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "الأدوار المزدوجة للبلاعم (Macrophages) في ترميم زرعات الأسنان: التقدم الحديث والمنظور المستقبلي",
+   "doi": "10.1007/s10266-026-01639-2",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43147383/"
+  },
+  {
+   "pmid": "43150539",
+   "title": "Aggregate index of systemic inflammation and periodontitis in dentate adults aged 30 years or older: A cross-sectional study of NHANES 2009-2014",
+   "journal": "Medicine",
+   "pub_date": "2026-12",
+   "authors": "Yuan D, Liu Y, Ding W et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Higher AISI was associated with modestly greater odds of prevalent periodontitis in survey-weighted analyses, and the association was stable across sensitivity analyses. The temporal direction and clinical relevance of the association require further study.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "المؤشر الإجمالي للالتهاب الجهازي والتهاب اللثة (Periodontitis) لدى البالغين الذين لديهم أسنان في عمر 30 عاماً أو أكثر: دراسة مقطعية من مسح (NHANES 2009-2014)",
+   "doi": "10.1097/MD.0000000000051843",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150539/"
+  },
+  {
+   "pmid": "43150500",
+   "title": "Association of preoperative periodontal status, local bone conditions, and primary stability with early complications after immediate implant placement in patients with periodontitis: A retrospective cohort study",
+   "journal": "Medicine",
+   "pub_date": "2026-12",
+   "authors": "Zhang S",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Early complications after immediate implant placement in patients with periodontitis were associated with preoperative periodontal inflammation, impaired local bone support, and reduced primary mechanical stability. Assessment of probing depth, bleeding on probing, alveolar bone loss, and insertion torque may facilitate perioperative risk stratification and inform patient selection for immediate implant placement.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "ارتباط حالة اللثة قبل العملية، وحالات العظم المحلي، والثبات الأولي بالمضاعفات المبكرة بعد زرع الأسنان الفوري لدى مرضى التهاب اللثة: دراسة أقران استرجاعية",
+   "doi": "10.1097/MD.0000000000051544",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150500/"
+  },
+  {
+   "pmid": "43150488",
+   "title": "Clinical effectiveness of iRoot BP combined with concentrated growth factor for pulp regeneration in necrotic immature permanent teeth: A single-center retrospective cohort study",
+   "journal": "Medicine",
+   "pub_date": "2026-12",
+   "authors": "Fan J, Zhang Q, Qiao L et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "iRoot BP combined with CGF was associated with better regenerative outcomes in these teeth, and part of this association may operate through cellular activity. Because treatment allocation was not randomized, these associations are observational and should not be read as causal.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "الفعالية السريرية لـ iRoot BP مجتمعاً مع عامل النمو المركز (Concentrated growth factor) لتجديد لب الأسنان في الأسنان الدائمة غير المكتملة الناتجة عن النخر: دراسة أقران استرجاعية أحادية المركز",
+   "doi": "10.1097/MD.0000000000051674",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150488/"
+  },
+  {
+   "pmid": "43150301",
+   "title": "Gingival crevicular fluid levels of prolactin hormone in obese patients with stage II and III periodontitis before and after nonsurgical periodontal therapy: a quasi-experimental study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-11",
+   "authors": "Marie TAG, Hommos AM, Mahmoud SA et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "NSPT significantly decreased GCF prolactin levels in obese patients with Stage II and III periodontitis. This suggests that elevated PRL may represent a promising biomarker candidate associated with active periodontal disease, and its reduction indicates a dynamic role for local prolactin during periodontal healing and inflammation resolution in obese individuals, warranting further investigation into its functional implications and biomarker…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "مستويات هرمون البرولاكتين (Prolactin) في السائل اللثوي السكري (Gingival crevicular fluid) لدى المرضى السمنة المصابين بالتهاب اللثة (المرحلتين الثانية والثالثة) قبل وبعد العلاج اللثوي غير الجراحي: دراسة شبه تجريبية",
+   "doi": "10.1186/s12903-026-10178-9",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150301/"
+  },
+  {
+   "pmid": "43150299",
+   "title": "Community periodontal index based screening findings and healthcare expenditures: a 7-year cohort study of male employees in Japan",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Matsuzaki K, Sozu T, Kawamura T",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Our findings suggest that a CPI-based screening finding of ≥ 3 is independently associated with higher long-term dental expenditures. Promoting corporate CPI-based screening as a low-threshold, population-level marker has the potential to serve as a strategy for identifying individuals at risk for elevated healthcare burdens.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "نتائج الفحص القائمة على مؤشر اللثة المجتمعي (Community periodontal index) والنفقات الصحية: دراسة أقران مدتها 7 سنوات للموظفين الذكور في اليابان",
+   "doi": "10.1186/s12903-026-09863-6",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150299/"
+  },
+  {
+   "pmid": "43150128",
+   "title": "Effects of intracanal medicaments on inflammation and mineralization in LPS-induced human apical papilla cells",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Techachan S, Teerawatvatin T, Srisuwan T",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "All medicaments, even at low concentrations, reduced hAPC viability. TAP promoted inflammation and impaired mineralization. CH induced strong mineralization responses but showed high cytotoxicity. DAP and Dex demonstrated better biocompatibility with minimal effects on inflammation and odontogenic differentiation. These findings suggest varying impacts of intracanal medicaments on inflammatory modulation and odontogenic potential, with…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "تأثير الأدوية داخل القناة على الالتهاب والتمعدن في خلايا الحليمة الذروية البشرية المستحثة بعدوى عديدة السكاريد الشحمي (LPS)",
+   "doi": "10.1186/s12903-026-09905-z",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150128/"
+  },
+  {
+   "pmid": "43150126",
+   "title": "An in vitro study of a novel chitosan hydrogel blocking agent to prevent microbial leakage via abutment screws of dental implants",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Li F, Tang W",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Using chitosan hydrogel to prevent microbial leakage at the implant-abutment interface is feasible, and it can provide an estimate of effect size before large-scale clinical trials, guiding future in vivo studies.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "دراسة مخبرية لعامل حجب هيدروجل الشيتوزان (Chitosan hydrogel) الجديد لمنع التسرب الميكروبي عبر براغي الدعم لزرعات الأسنان",
+   "doi": "10.1186/s12903-026-09707-3",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150126/"
+  },
+  {
+   "pmid": "43150113",
+   "title": "Association of oral health with incident pancreatic cancer among individuals with atrial fibrillation: a population-based cohort study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Chang Y, Leem GH, Wang S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In this population-based AF cohort, periodontitis was associated with higher pancreatic cancer incidence. Further studies are needed to determine whether these associations are causal and whether improving oral health can modify pancreatic cancer risk.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-09820-3",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150113/"
+  },
+  {
+   "pmid": "43149574",
+   "title": "Oronasal fistula shows strong correlation with oral microbial dysbiosis and disease susceptibility",
+   "journal": "International journal of oral science",
+   "pub_date": "2026-12",
+   "authors": "Chen J, Liu Y, Chen Z et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Additionally, patients with ONF exhibited an increased abundance of oral infection-associated pathogens, indicating a potential risk for oral infectious diseases, such as caries and periodontitis. These findings provide new insights into microbiota alterations in ONF and may inform microbiome-targeted strategies to improve surgical outcomes and oral health care for patients with cleft palate and ONF.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1038/s41368-026-00474-z",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149574/"
+  },
+  {
+   "pmid": "43149553",
+   "title": "Metformin and Its Derivative HL156A Alleviate Periodontitis Through RAD51-Mediated DNA Repair",
+   "journal": "Journal of clinical periodontology",
+   "pub_date": "2026-12",
+   "authors": "Thanh LV, Ahn SG",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Metformin and HL156A were associated with restoration of RAD51-dependent DNA repair, reduced periodontal inflammation and preservation of alveolar bone structure. These findings support DNA repair pathways as potential therapeutic targets for chronic periodontitis.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1111/jcpe.70238",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149553/"
+  },
+  {
+   "pmid": "43149526",
+   "title": "Sensory Experiences During Dental Dedicated Magnetic Resonance Imaging",
+   "journal": "Journal of oral rehabilitation",
+   "pub_date": "2026-12",
+   "authors": "Nuwailati R, de la Villefromoy L, Gaalaas L et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "ddMRI demonstrates a mild, well-tolerated sensory profile and high procedural completion rates. The absence of sensitization and evidence of habituation across repeated exposures support its suitability for both cross-sectional diagnostic use and longitudinal clinical monitoring in dento-maxillofacial practice.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1111/joor.70395",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149526/"
+  },
+  {
+   "pmid": "43149337",
+   "title": "CCR3antagonist Has the Potential to Serve as an Acellular Trauma Treatment Agent Capable of Inhibiting Bone Resorption by Regulating the Migration of CCR3-Positive Cells and the RANKL/OPG Ratio via the CCL11-CCR3 Axis",
+   "journal": "Dental traumatology : official publication of International Association for Dental Traumatology",
+   "pub_date": "2026-12",
+   "authors": "Inoue Y, Hayashi Y, Iida N et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This study suggests that CCL11 stimulation may induce monocyte migration and osteoclast differentiation and that CCR3 regulates osteoclast differentiation. CCR3A may modulate the secretory environment and monocyte inflammatory responses, thereby inhibiting osteoclast formation. These findings suggest that CCR3A may have potential as an acellular trauma treatment agent to inhibit bone and tooth root resorption.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1111/edt.70174",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43149337/"
+  },
+  {
+   "pmid": "43146896",
+   "title": "An alternative technique for space closure in patients with missing anterior teeth",
+   "journal": "Journal of orthodontics",
+   "pub_date": "2026-12",
+   "authors": "Har-Zion G",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "According to our experience, this simple apparatus overcomes most of the disadvantages of other alternatives, such as face masks and temporary anchorage devices, and offers a practical and efficient solution suitable for routine use in an everyday orthodontic practice.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1177/14653125261508862",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43146896/"
+  },
+  {
+   "pmid": "43146665",
+   "title": "High-Resolution Salivary Microbial Profiling of Prevotella and Gemella Species in Periodontal Health and Disease using Next-Generation Sequencing - An Evaluative Study",
+   "journal": "Indian journal of dental research : official publication of Indian Society for Dental Research",
+   "pub_date": "2026-12",
+   "authors": "Sridhar K, Arun KV, Alamelu S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Salivary profiling of Prevotella and Gemella species reveals distinct microbial signatures associated with periodontal health and disease. These findings support their utility as non-invasive microbial biomarkers for periodontal disease surveillance. Further studies are warranted to explore their roles in disease progression.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.4103/ijdr.ijdr_605_25",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43146665/"
+  },
+  {
+   "pmid": "43146596",
+   "title": "The Effect of Alcohol and Tobacco Consumption on Self-Rated Periodontal Disease Among Indigenous Adults",
+   "journal": "Community dentistry and oral epidemiology",
+   "pub_date": "2026-12",
+   "authors": "Reid NE, Ju X, Hedges J et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Daily alcohol use significantly increases the risk of periodontitis, independent of smoking and other risk factors. Smoking remains an additional contributor to disease burden. Findings highlight the importance of reducing alcohol and tobacco use to improve oral health outcomes in Indigenous communities.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1111/cdoe.70145",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43146596/"
+  },
+  {
+   "pmid": "43142490",
+   "title": "Ultrasound-based fractal analysis of the masseter muscle in bruxism: a retrospective cross-sectional study",
+   "journal": "Oral radiology",
+   "pub_date": "2026-12",
+   "authors": "Akkoca F, Uluşahin U, İlhan G et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "general",
+     "label": "عام"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "USG-based fractal analysis was associated with higher masseter muscle FD in the bruxism group across multiple regions and conditions, independent of side, condition, and depth. However, the modest effect sizes and the poor diagnostic discrimination observed in ROC analysis indicate that FA should be regarded as a complementary quantitative imaging measure reflecting group-level differences in image-derived structural complexity, rather than a…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1007/s11282-026-00982-y",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43142490/"
+  },
+  {
+   "pmid": "43150918",
+   "title": "The ADAPT Framework: Integrating Clinical Protocols With Individualized Care in Endodontics",
+   "journal": "International endodontic journal",
+   "pub_date": "2026-12",
+   "authors": "Shehadat SA, Nagendrababu V, Abbott PV",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": false,
+   "conclusion": "",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1111/iej.70322",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43150918/"
+  },
+  {
+   "pmid": "43147192",
+   "title": "[Spontaneous eruption of a buccally impacted maxillary canine following skeletal anchorage-supported unilateral molar distalization]",
+   "journal": "Orvosi hetilap",
+   "pub_date": "2026-12",
+   "authors": "Laith N, Gurdán Z",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Orv Hetil. 2026; 167(49): 1995-2001.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1556/650.2026.33719",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43147192/"
+  }
+ ]
+}
