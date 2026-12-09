@@ -1,0 +1,702 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T20:55+03:00",
+ "ai_summaries": true,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43154786",
+   "title": "Long-Term Prognosis of Orthodontic-Related External Root Resorption: A Systematic Review and Meta-Analysis",
+   "journal": "The journal of evidence-based dental practice",
+   "pub_date": "2026-08",
+   "authors": "Wei L, Liao N, Dai J et al.",
+   "study_type": "تحليل تجميعي",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The available quantitative evidence applies specifically to maxillary incisors with canine-related resorption: a pooled long-term deterioration rate of 14.6% and recovery rate of 19.2% were observed after orthodontic treatment of the etiologic canine. These estimates should be interpreted as condition-specific descriptors rather than universal prognostic rates for all forms of ORERR. Across all included studies, tooth loss directly attributable…",
+   "summary_ar": "هدفت هذه المراجعة المنهجية والتحليل التجميعي إلى تقييم الإنذار بعيد المدى للأسنان المتأثرة بامتصاص الجذور الخارجي المرتبط بتقويم الأسنان (ORERR) بعد انتهاء العلاج التقويمي، بناءً على 8 دراسات رصْديّة شملت 330 مريضاً بمتوسط متابعة لا يقل عن 3 سنوات. أظهرت النتائج أن معظم الأسنان بقيت مستقرة وقابلة للاستخدام السريري مع ندرة فقدان الأسنان، في حين بلغ معدل التدهور المجمع 14.6% ومعدل التعافي المجمع 19.2% للأسنان المرتبطة بامتصاص القواطع العلوية الناجم عن الأنياب المغمورة.",
+   "takeaway_ar": "تظل معظم الأسنان المصابة بامتصاص الجذور الخارجي المرتبط بتقويم الأسنان (ORERR) مستقرة وقابلة للاستخدام على المدى الطويل، مع ضرورة الحذر في التعميم نظراً لأن تقديرات التدهور والتعافي تقتصر حالياً على القواطع العلوية المتأثرة بالأنياب المغمورة.",
+   "title_ar": "الإنذار بعيد المدى لامتصاص الجذور الخارجي المرتبط بتقويم الأسنان (Orthodontic-Related External Root Resorption - ORERR): مراجعة منهجية وتحليل تجميعي",
+   "doi": "10.1016/j.jebdp.2026.102337",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43154786/"
+  },
+  {
+   "pmid": "43154784",
+   "title": "Presence of Keratinized Mucosa and Width of ≥2 mm May Be Associated With a Lower Peri‑Implantitis Incidence",
+   "journal": "The journal of evidence-based dental practice",
+   "pub_date": "2026-08",
+   "authors": "Cheng LL",
+   "study_type": "تحليل تجميعي",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Not reported. Systematic review and meta-analysis.",
+   "summary_ar": "استهدفت هذه المراجعة المنهجية والتحليل التجميعي (Systematic Review with Meta-Analysis) تقييم العلاقة بين عرض الغشاء المخاطي المتقرن والإصابة بأمراض حول الغرسات. أظهرت النتائج أن وجود الغشاء المخاطي المتقرن بعرض يبلغ 2 مم أو أكثر قد يرتبط بانخفاض معدل حدوث التهاب حول الغرسات. نظراً لطبيعة الدراسات المضمنة، يجب تفسير هذه النتائج بحذر في الممارسة السريرية.",
+   "takeaway_ar": "قد يساعد الحفاظ على عرض كافٍ من الغشاء المخاطي المتقرن (Keratinized Mucosa) في تقليل خطر التهاب حول الغرسات (Peri-Implantitis)، مع ضرورة توخي الحذر نظراً لقوة الأدلة المتاحة.",
+   "title_ar": "وجود الغشاء المخاطي المتقرن (Keratinized Mucosa) وعرض ≥2 مم قد يرتبط بانخفاض حدوث التهاب حول الغرسات (Peri-Implantitis)",
+   "doi": "10.1016/j.jebdp.2026.102336",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43154784/"
+  },
+  {
+   "pmid": "43154783",
+   "title": "Effectiveness of Resin Infiltration in the Management of Non-Cavitated Occlusal, Proximal, and Smooth Surface Caries: A Systematic Review and Meta-Analysis",
+   "journal": "The journal of evidence-based dental practice",
+   "pub_date": "2026-08",
+   "authors": "Tan Y, Ku JCK, Yu M et al.",
+   "study_type": "تحليل تجميعي",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The present findings suggest that resin infiltration may be considered as an option for managing noncavitated carious lesions, especially in primary teeth, for which the certainty of evidence is moderate. However, the certainty of evidence is low for permanent teeth and proximal surfaces, and limited for smooth surfaces; Therefore, these conclusions should be interpreted cautiously.",
+   "summary_ar": "هدفت هذه المراجعة المنهجية والتحليل التجميعي لتقييم فعالية التسلل الراتنجي في منع تقدم آفات التسوس غير المتكهفة اعتماداً على 24 دراسة شملت 1601 سناً تم البحث عنها في قواعد بيانات متعددة حتى يونيو 2025. أظهرت النتائج أن التسلل الراتنجي كان أكثر فعالية في تثبيط تقدم التسوس بغض النظر عن نوع الأسنان (اللبنية أو الدائمة) أو السطح (باستثناء السطوح الإنسدادية Occlusal Surfaces)، مع تأثيرات ملحوظة خلال 1-12 شهراً وبعد 24 شهراً. يُعد هذا الإجراء خياراً علاجياً محتملاً لتسوس الأسنان غير المتكهف، خصوصاً في الأسنان اللبنية (Primary Teeth) حيث كانت جودة الأدلة متوسطة.",
+   "takeaway_ar": "يمكن النظر في استخدام التسلل الراتنجي (Resin Infiltration) كخيار لتدبير آفات التسوس غير المتكهف (Non-Cavitated Carious Lesions)، لا سيما في الأسنان اللبنية، ولكن ينبغي تفسير هذه النتائج بحذر نظراً لانخفاض جودة الأدلة في الأسنان الدائمة والسطوح الملامسة (Proximal Surfaces).",
+   "title_ar": "فعالية التسلل الراتنجي (Resin Infiltration) في تدبير تسوس الأسنان غير المُتكهّف (Non-Cavitated Carious Lesions) على السطوح الإنسدادية والملامسة والناعمة: مراجعة منهجية وتحليل تجميعي (Meta-Analysis)",
+   "doi": "10.1016/j.jebdp.2026.102335",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43154783/"
+  },
+  {
+   "pmid": "43154782",
+   "title": "Clinical Photographs May Aid Caries Detection but Should not Replace Clinical Examination",
+   "journal": "The journal of evidence-based dental practice",
+   "pub_date": "2026-09",
+   "authors": "Lee ES, Kim BI",
+   "study_type": "تحليل تجميعي",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This research did not receive any specific grant from funding agencies in the public, commercial, or not-for-profit sectors. Systematic review with meta-analysis of data.",
+   "summary_ar": "هدفت هذه الدراسة، وهي عبارة عن مراجعة منهجية (Systematic Review) وتحليل تجميعي (Meta-analysis)، إلى تقييم دقة استخدام الصور السريرية في الكشف عن تسوس الأسنان. تم تحليل البيانات المتاحة لاستكشاف مدى فائدة هذه الصور كأداة تشخيصية مساعدة. وأظهرت النتائج أن الصور السريرية قد تكون ذات فائدة في المساعدة على الكشف عن التسوس.",
+   "takeaway_ar": "تشير النتائج إلى أن الصور السريرية يمكن أن تُستخدم كأداة مساعدة في كشف تسوس الأسنان، مع ضرورة عدم اعتمادها كبديل للفحص السريري التقليدي نظراً لحدود الأدلة الحالية.",
+   "title_ar": "الصور السريرية (Clinical Photographs) قد تساعد في الكشف عن تسوس الأسنان (Dental Caries) ولكن يجب ألا تحل محل الفحص السريري",
+   "doi": "10.1016/j.jebdp.2026.102341",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43154782/"
+  },
+  {
+   "pmid": "43154780",
+   "title": "Osseodensification May Improve Primary Implant Stability in Low-Density Bone, But Clinical Benefit Remains Unproven",
+   "journal": "The journal of evidence-based dental practice",
+   "pub_date": "2026-09",
+   "authors": "Afrashtehfar KI, Habbal A, Saeed MH",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Not reported. Umbrella review of systematic reviews and meta-analyses.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1016/j.jebdp.2026.102339",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43154780/"
+  },
+  {
+   "pmid": "43153298",
+   "title": "Assessment of predictive performance of risk factor-based machine learning models for early childhood caries: A systematic review",
+   "journal": "Journal of the Indian Society of Pedodontics and Preventive Dentistry",
+   "pub_date": "2026-12",
+   "authors": "Khan SY, Atif M, Antony E et al.",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Random forest was the most frequently used model and demonstrated promising performance compared with other ML methods and conventional approaches. XGBoost, Ridge approach, decision-tree outperformed random forest in few studies. Integrating multifactorial risk factors such as microbial, behavioral, sociodemographic, and environmental variables gave better results.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.4103/jisppd.jisppd_485_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43153298/"
+  },
+  {
+   "pmid": "43152940",
+   "title": "Dropout while using removable clear aligners vs. fixed orthodontic appliances: a systematic review and meta-analysis of randomized clinical trials",
+   "journal": "Progress in orthodontics",
+   "pub_date": "2026-12",
+   "authors": "Meira M, Sicilia L, Oliveira N et al.",
+   "study_type": "تحليل تجميعي",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Based on the available low-certainty evidence, no definitive conclusion could be drawn regarding the impact of orthodontic appliance type​ on dropout rates. The meta-analysis showed no statistically significant difference in dropout between clear aligners and fixed appliances, and treatment duration was not a statistically significant moderator of the treatment effect.",
+   "summary_ar": "هدفت هذه المراجعة المنهجية والتحليل التجميعي إلى تقييم ومقارنة معدلات الانقطاع عن العلاج التقويمي بين المرضى الذين عولجوا باستخدام المصففات الشفافة (Clear aligners) وأولئك الذين عولجوا بالأجهزة الثابتة التقليدية. شملت الدراسة اثنتي عشرة تجربة سريرية عشوائية تم البحث عنها في قواعد بيانات متعددة. أظهرت النتائج عدم وجود فروق ذات دلالة إحصائية في معدلات الانقطاع عن العلاج بين نوعي الأجهزة، كما لم تكن مدة العلاج عاملاً معدلاً ذو دلالة إحصائية.",
+   "takeaway_ar": "بناءً على الأدلة الحالية منخفضة اليقين، لا يمكن تقديم استنتاج حاسم حول تأثير نوع جهاز التقويم على معدلات الانقطاع عن العلاج، مما يتطلب الحذر عند تفسير هذه النتائج في الممارسة السريرية.",
+   "title_ar": "الانقطاع عن العلاج باستخدام أجهزة التقويم الشفاف المتحركة (Removable clear aligners) مقابل أجهزة التقويم الثابتة (Fixed orthodontic appliances): مراجعة منهجية وتحليل تجميعي لتجارب سريرية عشوائية",
+   "doi": "10.1186/s40510-026-00657-8",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43152940/"
+  },
+  {
+   "pmid": "43156077",
+   "title": "[Study on the influence of comprehensive pediatric dental behavior management approach integrating whole-process situational immersion on children's compliance during dental visits]",
+   "journal": "Shanghai kou qiang yi xue = Shanghai journal of stomatology",
+   "pub_date": "2026-10",
+   "authors": "Zhang Y, Cui J, Su H et al.",
+   "study_type": "تجربة عشوائية مضبوطة",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The comprehensive pediatric dental behavior management approach integrating whole-process situational experience can effectively alleviate children's anxiety and fear during dental visits, improve their compliance and treatment completion rate, and enhance parents' satisfaction. It is a safe and efficient new strategy for pediatric dental behavior management.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43156077/"
+  },
+  {
+   "pmid": "43156072",
+   "title": "[Analysis of 3D-printed personalized titanium mesh combined with CGF membrane in alveolar ridge defect and implant restoration of the maxillary anterior region]",
+   "journal": "Shanghai kou qiang yi xue = Shanghai journal of stomatology",
+   "pub_date": "2026-10",
+   "authors": "Cai J, Jiang Y",
+   "study_type": "تجربة عشوائية مضبوطة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Er:YAG laser combined with antibiotics can significantly reduces the BOP-positive rate, improves periodontal inflammation and bone density, and demonstrates good safety in children with stage Ⅲ grade C periodontitis.",
+   "summary_ar": "قياس الفعالية السريرية لاستخدام ليزر الإربيوم ييتريوم ألومنيوم غارنت (Er:YAG laser) مع المضادات الحيوية في علاج أطفال مصابين بالتهاب دواعم السن من المرحلة الثالثة الدرجة C (stage Ⅲ grade C periodontitis). شملت الدراسة 94 طفلاً قُسّموا عشوائياً إلى مجموعتين (تجريبية وضابطة)، حيث تلقت المجموعة التجريبية ليزر Er:YAG مع المضادات الحيوية. أظهرت النتائج تحسناً معنوياً في الفعالية الكلية، ومؤشرات دواعم السن، والمؤشرات الالتهابية في مصل الدم، وكثافة العظم لصالح المجموعة التجريبية.",
+   "takeaway_ar": "يشير استخدام ليزر Er:YAG مع المضادات الحيوية إلى تحسن في الالتهاب وكثافة العظم لدى الأطفال المصابين بالتهاب دواعم السن المدروس، مع ضرورة الحذر في تعميم النتائج نظراً لطبيعة العينة المحددة.",
+   "title_ar": "تحليل شبكة التيتانيوم المخصصة المطبوعة ثلاثية الأبعاد (3D-printed personalized titanium mesh) مع غشاء العوامل المركزة للنمو (CGF membrane) في عيوب العظم السنخي (alveolar ridge defect) والتعويضات المزروعة في منطقة الفك العلوي الأمامي",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43156072/"
+  },
+  {
+   "pmid": "43156070",
+   "title": "[Evaluation of the effects of Twin-block appliances in children with skeletal ClassⅡmalocclusion and mandibular retrusion: a randomized controlled study]",
+   "journal": "Shanghai kou qiang yi xue = Shanghai journal of stomatology",
+   "pub_date": "2026-10",
+   "authors": "Niu Y, Ji X, Qi K",
+   "study_type": "تجربة عشوائية مضبوطة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Twin-block appliance can effectively improve the masticatory function and bite force, promote the growth of the mandible and the improvement of the sagittal position, and significantly improve the facial soft tissue profile in the treatment of skeletal Class Ⅱ children with mandibular retrusion.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43156070/"
+  },
+  {
+   "pmid": "43153308",
+   "title": "Comparative evaluation of obturation quality and postoperative pain using pediatric rotary and manual file systems in primary molars: A randomized clinical trial",
+   "journal": "Journal of the Indian Society of Pedodontics and Preventive Dentistry",
+   "pub_date": "2026-12",
+   "authors": "More PV, Chalakkal P, Dias F",
+   "study_type": "تجربة عشوائية مضبوطة",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "KNP and KSS demonstrated greater optimal obturations than manual files (MK).",
+   "summary_ar": "دُرست جودة الحشو والألم بعد علاج اللب (Pulpectomy) في الأرحاء المؤقتة السفلية (Primary mandibular molars) لستين طفلًا تتراوح أعمارهم بين 5-8 سنوات، حيث تم توزيعهم عشوائياً على ثلاث مجموعات باستخدام مبردات Kedo Nano Plus (KNP) وKedo-S Square (KSS) والمبردات اليدوية (Manual K files - MK). أظهرت مجموعات التحضير الآلي نسبة أعلى من الحشو المثالي، بالإضافة إلى انخفاض كبير ذو دلالة إحصائية في الألم بعد 24 ساعة مقارنة بمجموعة المبردات اليدوية.",
+   "takeaway_ar": "تشير هذه الدراسة إلى أن استخدام المبردات الآلية (Rotary files) قد يحسن من جودة الحشو ويقلل الألم المبكر مقارنة بالمبردات اليدوية في علاج الأسنان المؤقتة، مع ضرورة توخي الحذر نظراً لحجم العينة المحدود.",
+   "title_ar": "التقييم المقارن لجودة الحشو (Obturation quality) والألم بعد الجراحة (Postoperative pain) باستخدام أنظمة المبردات الآلية (Rotary file systems) والمبرود اليدوية (Manual file systems) في الأسنان المؤقتة (Primary molars): تجربة سريرية عشوائية (Randomized clinical trial)",
+   "doi": "10.4103/jisppd.jisppd_383_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43153308/"
+  },
+  {
+   "pmid": "43153302",
+   "title": "Effectiveness of a prenatal behavior change communication intervention on maternal oral health knowledge, behaviors, clinical outcomes, and dental service utilization: A randomized controlled trial",
+   "journal": "Journal of the Indian Society of Pedodontics and Preventive Dentistry",
+   "pub_date": "2026-12",
+   "authors": "Xavier AM, Varma BR, Radhamany K et al.",
+   "study_type": "تجربة عشوائية مضبوطة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The prenatal BCC intervention significantly improved maternal oral health knowledge, clinical outcomes, and care utilization, thereby supporting their integration into routine prenatal care.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.4103/jisppd.jisppd_419_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43153302/"
+  },
+  {
+   "pmid": "43153170",
+   "title": "Adjunctive collagen membrane use may improve horizontal bone augmentation in periodontally accelerated osteogenic orthodontics: a randomized clinical trial",
+   "journal": "Progress in orthodontics",
+   "pub_date": "2026-12",
+   "authors": "Liu Y, Song Y, Liang Y et al.",
+   "study_type": "تجربة عشوائية مضبوطة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Within the limitations of this small exploratory trial, adjunctive collagen membrane use during PAOO was associated with greater horizontal buccal radiographic hard-tissue thickness at 12 months. No listed adverse events were recorded in either group.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s40510-026-00656-9",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43153170/"
+  },
+  {
+   "pmid": "43158662",
+   "title": "Comparative effectiveness of surgical-assisted orthodontic approaches on rate of orthodontic tooth movement during canine retraction with fixed appliances: A systematic review incorporating a network meta-analysis",
+   "journal": "American journal of orthodontics and dentofacial orthopedics : official publication of the American Association of Orthodontists, its constituent societies, and the American Board of Orthodontics",
+   "pub_date": "2026-12",
+   "authors": "Wazwaz F, Seehra J, Papageorgiou SN et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Evidence from randomized trials indicates that all surgical-assisted methods accelerate canine retraction in postsurgical month 1, with diminishing effects thereafter. Corticotomy was the most effective, followed by laser-assisted micro-osteoperforation. However, because of the significant heterogeneity of the included studies, the results and conclusions should be interpreted with caution, whereas longer-term and potential adverse effects are…",
+   "summary_ar": "هدفت هذه المراجعة المنهجية والتحليل التلوي الشبكي إلى تقييم فعالية التداخلات المساعدة جراحياً في تسريع حركة الأسنان أثناء رجوع الأنياب باستخدام أجهزة تقويم الأسنان الثابتة (fixed appliances). شملت الدراسة 41 بحثاً مملكاً تضم 832 مشاركاً لمقارنة تأثير تقنيات مختلفة مثل قطع القشرة العظمية (corticotomy) وثقوب العظم الدقيقة (micro-osteoperforation). أظهرت النتائج أن جميع الطرق الجراحية زادت من معدل رجوع الأنياب بشكل ملحوظ في الشهر الأول، حيث كانت تقنية قطع القشرة العظمية (corticotomy) الأكثر فعالية، تليها الثقوب الدقيقة بمساعدة الليزر (laser-assisted micro-osteoperforation)، مع تناقص هذا التأثير في الأشهر اللاحقة.",
+   "takeaway_ar": "تساعد التدخلات الجراحية مثل قطع القشرة العظمية (corticotomy) في تسريع رجوع الأنياب (canine retraction) خلال الشهر الأول بشكل ملحوظ، ولكن يجب تفسير هذه النتائج بحذر نظراً لوجود تبايُن كبير بين الدراسات وضعف فهم التأثيرات الجانبية طويلة الأمد.",
+   "title_ar": "الفعالية المقارنة للنهج التقويمية المساعدة جراحياً على معدل حركة الأسنان التقويمية (orthodontic tooth movement) أثناء رجوع الأنياب (canine retraction) باستخدام الأجهزة الثابتة (fixed appliances): مراجعة منهجية تتضمن تحليلاً تلوياً شبكياً (network meta-analysis)",
+   "doi": "10.1016/j.ajodo.2026.10.012",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158662/"
+  },
+  {
+   "pmid": "43158012",
+   "title": "Microcombination Injury: A Research Hypothesis on Interactions Between Distinct Tissue Insults After Dental Trauma",
+   "journal": "Dental traumatology : official publication of International Association for Dental Traumatology",
+   "pub_date": "2026-12",
+   "authors": "Cehreli ZC, Kahler B, Tewari N",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "general",
+     "label": "عام"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This proposal sets out a research question and conditions under which it could be rejected. Direct evidence of a distinct additional insult and of interaction is still needed.",
+   "summary_ar": "قُدّمت فرضية بحثية جديدة تُعرف بـ \"إصابة الدمج الدقيق\" (Microcombination Injury) لوصف وجود إصابة رضّية سنية (Traumatic Dental Injury) مصحوبة بإصابة أخرى منفصلة تشريحياً في نسيج داعم لم يتم رصدها روتينياً، ودراسة تأثيرها المشترك على الشفاء. اعتمدت الدراسة على وضع إطار نظري لتحديد هذه الإصابات واختبار تأثيرها على مقياس المخاطر مقارنة بالتأثيرات الفردية. أشارت الخلاصة إلى أن هذه الفرضية لا تزال بحاجة إلى أدلة بحثية مباشرة لتأكيد وجود التفاعل النسجي ولم يتم إثباتها بعد.",
+   "takeaway_ar": "لا توجد حالياً اختبارات سريرية لتشخيص إصابة الدمج الدقيق (Microcombination Injury)، ولا تتطلب هذه الفرضية أي تغيير في التوصيات الحالية للتصوير أو العلاج أو المتابعة بانتظار توفر أدلة بحثية.",
+   "title_ar": "إصابة الدمج الدقيق (Microcombination Injury): فرضية بحثية حول التفاعلات بين الإصابات النسجية المختلفة بعد رضوض الأسنان (Traumatic Dental Injury)",
+   "doi": "10.1111/edt.70171",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158012/"
+  },
+  {
+   "pmid": "43157882",
+   "title": "Association of Dental Caries and Periodontitis on Oral Health-related Quality of Life among Indian Population: A Systematic Review and Meta-Analysis",
+   "journal": "Journal of International Society of Preventive & Community Dentistry",
+   "pub_date": "2026-09",
+   "authors": "Arjun RN, Balasubramaniam A, Arumugham IM et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Dental caries and periodontitis may adversely affect OHRQoL among the Indian population. However, substantial heterogeneity, variability in OHRQoL instruments, and the observational nature of included studies warrant cautious interpretation of pooled estimates.PROSPERO Reg no: CRD42022348536.",
+   "summary_ar": "استهدفت هذه المراجعة المنهجية والتحليل التلوي تقييم الارتباط بين تسوس الأسنان، التهاب الأنسجة الداعمة، وجودة الحياة المرتبطة بالصحة الفموية بين السكان في الهند بناءً على دراسات رصدية. شمل التحليل 48 دراسة، وأظهرت النتائج أن تسوس الأسنان المبكر لدى الأطفال ارتبط بجودة حياة أسوأ، بينما أظهر التحليل التلوي للبالغين ارتباط التهاب الأنسجة الداعمة بانخفاض ملحوظ في جودة الحياة، في حين كان الاتجاه نحو تسوس الأسنان غير ذي دلالة إحصائية.",
+   "takeaway_ar": "قد يؤثر تسوس الأسنان والتهاب الأنسجة الداعمة سلباً على جودة الحياة المرتبطة بالصحة الفموية للمرضى، لكن يجب تفسير هذه النتائج بحذر نظراً لوجود تباين كبير واعتماد الأدلة على دراسات رصدية ذات يقين منخفض إلى منخفض جداً.",
+   "title_ar": "ارتباط تسوس الأسنان (Dental Caries) والتهاب الأنسجة الداعمة (Periodontitis) بجودة الحياة المرتبطة بالصحة الفموية (Oral Health-related Quality of Life - OHRQoL) بين السكان في الهند: مراجعة منهجية وتحليل تلوي",
+   "doi": "10.4103/jispcd.jispcd_51_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43157882/"
+  },
+  {
+   "pmid": "43157307",
+   "title": "Toward microbiome-driven precision periodontal medicine: integrating multi-omics profiling, host-microbiome interactions, and personalized therapeutic strategies",
+   "journal": "Frontiers in medicine",
+   "pub_date": "2026-11",
+   "authors": "Su G, Sajid S, Faryal S et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This framework shifts periodontal care from static microbial classification toward individualized management based on biological response states. Future translation will require standardized multi-omics pipelines, multicenter validation cohorts, interpretable computational models, and prospective clinical trials to determine whether microbiome-informed strategies improve outcomes beyond conventional periodontal care.",
+   "summary_ar": "استعرضت هذه الدراسة كيف تساهم التقنيات الحديثة وتحليلات المجموعات الحيوية المتعددة في فهم التباين السريري لأمراض اللثة (Periodontitis). اعتمدت المراجعة على مسح للأدبيات العلمية المنشورة حتى يوليو 2026 لفحص المؤشرات الحيوية الميكروبية والمضيفة واستجابات العلاج. وخلصت إلى أن المؤشرات الأساسية مثل (Porphyromonas gingivalis) ومكمل الكومپليمنت (Complement C3c) قد تساعد في تقسيم المخاطر الحيوية، رغم الحاجة لمزيد من التحقق السريري.",
+   "takeaway_ar": "تشير الأدبيات إلى إمكانية استخدام المؤشرات الحيوية وتقنيات (Multi-omics) لتخصيص علاج اللثة مستقبلاً، لكن هذه الاستراتيجيات لا تزال بحاجة لتجارب سريرية استباقية وتجارب متعددة المراكز قبل اعتمادها كأدوات سريرية معتمدة.",
+   "title_ar": "نحو طب لثة دقيق مدفوع بالمجتمع الميكروبي (Microbiome): دمج ملفات التحليل متعدد المجموعات الحيوية (Multi-omics profiling)، وتفاعلات المضيف والمجتمع الميكروبي (Host-microbiome interactions)، واستراتيجيات العلاج المخصصة",
+   "doi": "10.3389/fmed.2026.1972864",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43157307/"
+  },
+  {
+   "pmid": "43157197",
+   "title": "Mesenchymal stem cell-based therapy for diabetic periodontitis: preclinical evidence, immunometabolic rationale, and translational barriers",
+   "journal": "Frontiers in immunology",
+   "pub_date": "2026-11",
+   "authors": "Liu Z, Mu J, Shi Y et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "MSC-based therapy has a plausible multidimensional rationale in DP. However, the central challenge is not whether MSCs can modulate immunity, but whether-and how-that capacity can be preserved within the diabetic microenvironment. DP-specific models and longitudinal studies integrating periodontal and metabolic outcomes are needed to define appropriate cell products, delivery strategies, safety criteria, and patient populations.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.3389/fimmu.2026.1984190",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43157197/"
+  },
+  {
+   "pmid": "43156804",
+   "title": "Interplay between mitochondrial quality control and regulated cell death in osteoclast function and periodontal bone loss",
+   "journal": "Frontiers in cell and developmental biology",
+   "pub_date": "2026-11",
+   "authors": "Mao J, Xiong J, Tang L et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This review systematically examines the mechanisms through which the MQC-RCD axis regulates osteoclast function and contributes to inflammatory periodontal bone destruction, with particular emphasis on osteoclast fate and alveolar bone homeostasis. We further discuss therapeutic strategies targeting mitochondrial homeostasis, regulated cell death, and inflammatory signaling, together with emerging precision delivery approaches, and highlight…",
+   "summary_ar": "استعرضت هذه الدراسة المرجعية الآليات التي تحكم وظيفة خلايا هدم العظم وفقدان العظم السنخي الناتجة عن التهاب دواعم السن (periodontitis). ناقشت الدراسة كيف يؤدي اضطراب مراقبة جودة الميتوكوندريا تحت الإجهاد التأكسدي إلى أشكال مختلفـة من موت الخلايا المُبَحْلَث، مع وجود تأثير متبادل بينهما يسهم في التدمير العظمي. خلصت المراجعة إلى تسليط الضوء على استراتيجيات علاجية محتملة تستهدف استقرار الميتوكوندريا والالتهاب للحد من فقدان العظم.",
+   "takeaway_ar": "قد توفر استراتيجيات استهداف الميتوكوندريا وموت الخلايا المُبَحْلَث آفاقاً علاجية مستقبلية للسيطرة على فقدان العظم في التهاب دواعم السن، مع ضرورة إجراء المزيد من الدراسات السريرية لتأكيد هذه الفوائد.",
+   "title_ar": "التفاعل بين مراقبة جودة الميتوكوندريا (mitochondrial quality control) وموت الخلايا المُبَحْلَث (regulated cell death) في وظيفة خلايا هدم العظم (osteoclasts) وفقدان العظم حول السن (periodontal bone loss)",
+   "doi": "10.3389/fcell.2026.2004752",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43156804/"
+  },
+  {
+   "pmid": "43156256",
+   "title": "Hypomineralisation of second primary molars (HSPM) as predictive sign of molar incisor hypomineralisation (MIH) in permanent dentition",
+   "journal": "European journal of paediatric dentistry",
+   "pub_date": "2026-12",
+   "authors": "Defabianis P, Laguel B",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "A putative relationship between HSPM and MIH has been reported in the scientific literature. The aim of this presentation is to define this entity and identify its clinical and etiological characteristics, its relationship with caries onset, and its predictive role in the onset of MIH, in order to define more appropriate therapeutic strategies: the understanding of predisposing and related factors could help in initiating early treatment and MIH…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.23804/ejpd.2026.2926",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43156256/"
+  },
+  {
+   "pmid": "43156255",
+   "title": "MIH and HSPM: Recognising Early to Intervene Better",
+   "journal": "European journal of paediatric dentistry",
+   "pub_date": "2026-12",
+   "authors": "Paglia L",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In this issue, we publish two contributions from the dental schools of the Uni-versities of Trieste and Turin, which address the topic with the aim of identifying sound clinical solutions to be translated into daily practice. We hope you enjoy this issue.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.23804/ejpd.2026.27.04.01",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43156255/"
+  },
+  {
+   "pmid": "43155830",
+   "title": "Endocannabinoid system dysregulation in oral diseases: mechanistic insights and therapeutic modulation",
+   "journal": "Journal of cannabis research",
+   "pub_date": "2026-09",
+   "authors": "Bonilla M, O'Valle F, Carretero-Fernández M et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "medicine",
+     "label": "طب وأمراض الفم"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The ECS is emerging as a relevant regulatory network in oral medicine, integrating immune modulation, inflammatory signaling, oxidative stress, and cellular proliferation. Evidence from periodontitis, OLP, and OSCC suggests that ECS dysregulation may contribute to both chronic inflammation and tumor-related pathways. However, current knowledge remains largely derived from experimental and observational studies, and clinical evidence is still…",
+   "summary_ar": "استعرضت هذه المراجعة دور اختلال تنظيم نظام القنب الداخلي (endocannabinoid system) في أمراض الفم مثل التهاب دواعم السن (periodontitis)، والحزاز اللحي الفموي (oral lichen planus)، وسطان الخلايا الحرشفية الفموي (oral squamous cell carcinoma)، والتهاب الغشاء المخاطي للفم (oral mucositis). اعتمدت الدراسة على الأدلة قبل السريرية ومراجعة المؤلفات لتقييم تأثير المركبات القنبية (cannabinoids) في تقليل الالتهاب، ومكافحة مسببات الأمراض، وتحفيز موت خلايا السرطان. وأظهرت النتائج أن تعديل هذا النظام قد يقدم فوائد علاجية، رغم تفاوت الأدوار بحسب السياق المرضي.",
+   "takeaway_ar": "تشير الأدلة التجريبية إلى أن تعديل نظام القنب الداخلي قد يمثل نهجاً علاجياً واعداً لأمراض الفم الالتهابية والسرطانية، إلا أن الأدلة السريرية لا تزال محدودة وتتطلب مزيداً من التجارب السريرية المصممة جيداً.",
+   "title_ar": "اختلال تنظيم نظام القنب الداخلي (Endocannabinoid system) في أمراض الفم: رؤى آلية والتعديل العلاجي",
+   "doi": "10.1186/s42238-026-00504-x",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43155830/"
+  },
+  {
+   "pmid": "43155687",
+   "title": "Variability of sleep bruxism: a 6-month study using portable electromyography and electrocardiography",
+   "journal": "BMC oral health",
+   "pub_date": "2026-12",
+   "authors": "Handermann R, Herpel C, Richter K et al.",
+   "study_type": "دراسة رصدية",
+   "specs": [
+    {
+     "id": "general",
+     "label": "عام"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In this cohort of healthy young adults, device-derived SB appears to be a highly individual phenomenon. Relatively small month-to-month fluctuations were observed, suggesting limited long-term variation within individuals. There is also limited evidence for stable temporal patterns.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-10615-9",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43155687/"
+  },
+  {
+   "pmid": "43155674",
+   "title": "Influence of genetic variation on susceptibility to caries and periodontitis: protocol for the prospective observational OKAPI study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-11",
+   "authors": "Pakosch-Nowak D, Baumann M, Koos B et al.",
+   "study_type": "دراسة رصدية",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The study was conducted in accordance with the Declaration of Helsinki, and approved by the Ethics Committee of the medical faculty of the Ruhr University Bochum (23-7821-BR, date of approval: 07.06.2023), Ethics committee of the Westphalia-Lippe Medical Association (2024-299-f-S date of approval 01.07.2023). The study is registered in the German Clinical Trials Register (DRKS) DRKS-ID: DRKS00032425.",
+   "summary_ar": "تهدف هذه الدراسة الرصدية إلى تقييم مدى ارتباط تعدد الأشكال الجينية (Genetic polymorphisms)، وتحديداً الجين (AQP5) وجينات أخرى مرتبطة بتكوين الأسنان وإفراز اللعاب والالتهاب، بمدى حدة تسوس الأسنان والتهاب دواعم السن. تعتمد المنهجية على فحص التعبير الجيني للمرشحين في عينات اللعاب المأخوذة من المرضى. ونظراً لكون الدراسة بروتوكولاً بحثياً، فإنها لا تقدم نتائج سريرية نهائية بعد، بل تضع الأساس لفهم الاختلافات الفردية في صحة الفم.",
+   "takeaway_ar": "قد تسهم هذه الدراسة مستقبلاً في توفير رؤى حول الوقاية والعلاج الشخصي (Individualized prevention and treatment) بناءً على الاستعداد الوراثي، إلا أن الأدلة السكانية لا تزال محدودة وتحتاج إلى استكمال النتائج.",
+   "title_ar": "تأثير التباين الجيني على القابلية للإصابة بتسوس الأسنان (Dental Caries) والتهاب دواعم السن (Periodontitis): بروتوكول دراسة (OKAPI) الرصدية المستقبلية",
+   "doi": "10.1186/s12903-026-10098-8",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43155674/"
+  },
+  {
+   "pmid": "43155424",
+   "title": "Hydrogel-Based Sequential Delivery of Scutellaria baicalensis and Drynaria fortunei for Periodontal Regeneration: An Integrative Review",
+   "journal": "Phytotherapy research : PTR",
+   "pub_date": "2026-12",
+   "authors": "Wang R, Wei C, Cheng H et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "fortunei functionalized hydrogels show potential as a sequential immune-osteogenic therapy for periodontitis, but evidence remains preliminary: clinical data are lacking and superiority of sequential over simultaneous release is unproven. Head-to-head comparisons in periodontitis models are needed to validate this strategy.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1002/ptr.70569",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43155424/"
+  },
+  {
+   "pmid": "43155351",
+   "title": "Beyond Braces: A Scoping Review of Youth-Focused Oral Health Education, Health Promotion and HPV Vaccination Advocacy in Orthodontic Settings",
+   "journal": "Journal of cancer education : the official journal of the American Association for Cancer Education",
+   "pub_date": "2026-12",
+   "authors": "Crespo E, Oliphant JA",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This search revealed that little has been published on orthodontists and their health education and promotion practices, and that only one peer-reviewed article and one grey literature thesis addressed HPV vaccination. These findings highlight a gap in the literature and a need for further research on the potential role orthodontists may play in HPV health education and health promotion for adolescents.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1007/s13187-026-03054-1",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43155351/"
+  },
+  {
+   "pmid": "43155329",
+   "title": "The Association of Periodontitis With Diabetes Mellitus-A Synthesis of Systematic Reviews",
+   "journal": "International journal of dental hygiene",
+   "pub_date": "2026-12",
+   "authors": "Willems EJS, Weijdijk LPM, Schoenmakers MGP et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "A negligible to small association was found between PerioD and DM. However, causality could not be confirmed.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1111/idh.70149",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43155329/"
+  },
+  {
+   "pmid": "43152441",
+   "title": "Digital Dentistry in the Curriculum",
+   "journal": "Journal of dental education",
+   "pub_date": "2026-12",
+   "authors": "Nizami MZI, Sultana N, Duangthip D et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "By linking digital adoption to clearly defined learning outcomes and clinical judgment, this paper provides a practical guide for preparing graduates who can use digital tools safely, critically, and ethically in modern dental practice. To make the educational framework operational, the paper specifies example learning activities, progression decisions, and outcome measures; these are proposed teaching approaches rather than demonstrated…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1002/jdd.70475",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43152441/"
+  },
+  {
+   "pmid": "43151913",
+   "title": "Neuroinflammatory mechanisms underlying Alzheimer's disease risk and progression in Down syndrome",
+   "journal": "Frontiers in cellular neuroscience",
+   "pub_date": "2026-11",
+   "authors": "Heeres N, Zittel M, Grinis D et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Current evidence suggests that neuroinflammation could potentially act as a modifier of AD pathology and progression in patients with DS rather than as an independent initiator of the disease. However, the existing evidence remains more associative, and further longitudinal studies are needed to establish the timeline between immune dysregulation and AD pathology, identify DS-specific inflammatory biomarkers, and evaluate potential therapeutic…",
+   "summary_ar": "بحثت هذه المراجعة العلمية في دور آليات الالتهاب العصبي في تطور مرض ألزهايمر لدى المصابين بمتلازمة داون الناتجة عن التثلث الصبغي 21. لخصت المراجعة الأدلة الحالية حول العوامل الالتهابية مثل السيتوكينات (Cytokines) وتفعيل خلايا الدبق الميكروي (Microglial activation) وأمراض اللثة (Periodontal disease) وتأثيرها المحتمل. وأشارت النتائج إلى أن الالتهاب العصبي قد يسهم كمعدل لمرض ألزهايمر وتطوره بدلاً من أن يكون المسبب الرئيسي المستقل.",
+   "takeaway_ar": "تشير الأدلة إلى أن الالتهاب العصبي قد يساهم في تفاقم مرض ألزهايمر لدى مرضى متلازمة داون، ولكن نظراً لأن الأدلة الحالية ارتباطية، فلا توجد تطبيقات علاجية قاطعة بانتظار نتائج الدراسات الطولية المستقبلية.",
+   "title_ar": "آليات الالتهاب العصبي (Neuroinflammation) الكامنة وراء خطر الإصابة بمرض ألزهايمر (Alzheimer's disease) وتطوره في متلازمة داون (Down syndrome)",
+   "doi": "10.3389/fncel.2026.1997534",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43151913/"
+  },
+  {
+   "pmid": "43151748",
+   "title": "Molar restorations and the masticatory system: an anatomical narrative review of the pathway from occlusal geometry to temporomandibular symptoms",
+   "journal": "Frontiers in oral health",
+   "pub_date": "2026-11",
+   "authors": "Khalaf LF, Amin RA, Khalaf RF et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Therefore, large restorations that deviate from the anatomically appropriate occlusal form are best regarded as possible contributing factors rather than independent causes. Accurate restorative anatomy and correction of an objectively identifiable iatrogenic interference are reasonable components of restorative care, but such correction is not evidence of effectiveness for treating or preventing TMDs, and the findings do not support an occlusal…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.3389/froh.2026.1989964",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43151748/"
+  }
+ ]
+}
