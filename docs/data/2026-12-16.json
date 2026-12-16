@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T03:14+03:00",
+ "generated_at": "2026-12-16T18:15+03:00",
  "ai_summaries": true,
  "demo": false,
  "items": [
@@ -697,6 +697,680 @@
    "title_ar": "تحديد موقع الشريان الحنكي الكبير (Greater Palatine Artery - GPA) ביחס لعرض وعمق الحنك: دراسة مقطعية بالموجات فوق الصوتية",
    "doi": "10.1111/jcpe.70237",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43187941/"
+  },
+  {
+   "pmid": "43193959",
+   "title": "3D direct-printed shape memory aligners in adult anterior open bite: clinical and biomechanical evidence from a scoping review",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Al-Nuaimi HSH, Radzi Z, Alnajar H et al.",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "3D direct-printed aligners demonstrate promising biomechanical advantages for the treatment of AOB in adults. Nevertheless, their clinical effectiveness and long-term stability remain uncertain due to the predominance of preclinical evidence. Further well-designed clinical studies are required before SMP aligners can be considered a reliable alternative to conventional orthodontic approaches.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-09723-3",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43193959/"
+  },
+  {
+   "pmid": "43194086",
+   "title": "Periodontitis and infertility: a critical narrative review with qualitative synthesis and an author-proposed translational roadmap for preconception periodontal research",
+   "journal": "Reproductive biology and endocrinology : RB&E",
+   "pub_date": "2026-09",
+   "authors": "Omori K, Miyake T, Takashiba S",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Research should move beyond cross-sectional associations toward prospective, couple-level observational studies that establish temporality, control major confounding, and quantify periodontal and broader oral inflammatory burden. If these studies support the hypothesis, staged feasibility and mechanistic intervention trials can then determine whether periodontal treatment modifies relevant biological pathways without disrupting fertility care.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12958-026-01616-y",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194086/"
+  },
+  {
+   "pmid": "43195034",
+   "title": "Compartmentalized multi-matrix biochemical signatures of mineral dysregulation, bone remodeling, and collagen degradation in periodontitis",
+   "journal": "Frontiers in medicine",
+   "pub_date": "2026-12",
+   "authors": "Qi H, Huang X, Yu D",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Periodontitis is associated with a coordinated but compartmentalized biochemical phenotype characterized by pronounced local mineral dysregulation, altered bone remodeling with an osteoclastogenic/resorption-dominant component, and enhanced extracellular-matrix degradation. The more extensive mineral differences observed in GCF than in saliva or serum are compatible with compartment-specific periodontal alterations. However, differences in…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.3389/fmed.2026.1982530",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195034/"
+  },
+  {
+   "pmid": "43194758",
+   "title": "Impact of social determinants on dental care utilization and unmet dental treatment needs among fishermen in Chennai - a multilayer perceptron neural network analytical cross-sectional study",
+   "journal": "International maritime health",
+   "pub_date": "2026-12",
+   "authors": "Guna R, Prasad V, Priyadharshini I et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Fishermen exhibited low dental care utilization and high levels of unmet treatment need, influenced by behavioral and socioeconomic determinants. Targeted interventions focusing on awareness, accessibility, affordability, and behavioral modification are essential to improve oral health outcomes in this vulnerable population.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.5603/imh.111923",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194758/"
+  },
+  {
+   "pmid": "43194576",
+   "title": "Engineered Lysins Reduce Porphyromonas gingivalis in Polymicrobial Biofilms",
+   "journal": "Journal of dental research",
+   "pub_date": "2026-12",
+   "authors": "Yao F, He J, Chen F et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In a mouse periodontitis model incorporating patient-derived subgingival microbiota, selected PlyPds attenuated histopathological signs of periodontal inflammation and significantly inhibited alveolar bone loss compared with LysPd078 and minocycline. Collectively, these results establish membrane-active peptide-enabled lysins as a promising platform for developing microenvironment-adapted antimicrobials for periodontitis.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1177/00220345261503532",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194576/"
+  },
+  {
+   "pmid": "43194457",
+   "title": "Prognostic Factors for Periapical Healing and Root Development After Regenerative Endodontic Procedures in Immature Permanent Teeth: A Retrospective Cohort Study",
+   "journal": "International endodontic journal",
+   "pub_date": "2026-12",
+   "authors": "Lu J, Lu Y, Jiang X et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "prosth",
+     "label": "تعويضات"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Intrusion was associated with a higher risk of treatment failure and impaired root maturation; avulsion and crown fracture were associated with poorer root maturation. Periapical lesions > 50 mm2 were associated with an increased risk for both outcomes, whereas intermediate-sized lesions were not, suggesting a continuous dose-response relationship with 50 mm2 as an exploratory cut-off. Moorrees Stage 5 was independently associated with a higher…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1111/iej.70327",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194457/"
+  },
+  {
+   "pmid": "43194434",
+   "title": "Airborne Chlorine During Simulated Endodontic Irrigation: A Bench-Top and Phantom-Head Laboratory Study",
+   "journal": "International endodontic journal",
+   "pub_date": "2026-12",
+   "authors": "Šehović A, Kapralos V, Attin T et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "These descriptive findings do not establish universal effect sizes, yet they do raise concerns when NaOCl is alternated with acidic solutions during root canal irrigation.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1111/iej.70328",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194434/"
+  },
+  {
+   "pmid": "43194429",
+   "title": "Influence of Kinematic Measurement Devices on the Recorded Reciprocating Motion of Endodontic Motors: A Laboratory Study",
+   "journal": "International endodontic journal",
+   "pub_date": "2026-12",
+   "authors": "Moriya PT, de Carvalho KKT, De-Deus G et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Measurement device characteristics were associated with differences in recorded reciprocating angles and rotational speeds, independently and through motor model × device interactions that varied among motors, whereas net cycle angle was not significantly affected. Absolute reciprocating angles and rotational speeds should therefore be interpreted in relation to the measurement methodology and motor platform evaluated.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1111/iej.70326",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194429/"
+  },
+  {
+   "pmid": "43194112",
+   "title": "Effects of tooth position, magnitude, and attachment on anterior tooth movement success in clear aligner therapy: a retrospective cohort study",
+   "journal": "Head & face medicine",
+   "pub_date": "2026-09",
+   "authors": "Hankewycz A, Nalabothu P, Sharma M et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The clinical predictability of anterior tooth movements in clear aligner therapy is determined primarily by movement type, tooth position, and prescribed magnitude rather than attachment design alone. Rotations and lingual inclination in incisors represent high-risk movement categories requiring adjunctive strategies or modified patient expectations. These success rates reflect clinician-determined treatment acceptability at first refinement…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s13005-026-00654-6",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194112/"
+  },
+  {
+   "pmid": "43194041",
+   "title": "Pregnancy-associated unmet dental care need despite lower unmet general care need: evidence of a dental-specific gap from two national surveys",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Kim SJ, Cho HJ",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Pregnancy was associated with a dental-specific gap in care: unmet dental-care need was higher while unmet general-care need was not, and pregnancy-related reasons were prominent whereas conventional cost and time/access barriers were reported less often. This occurred despite self-perceived oral health that was no worse and no clear evidence of better clinical periodontal status. Antenatal care may be a useful point at which to address…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-10021-1",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194041/"
+  },
+  {
+   "pmid": "43194022",
+   "title": "Accuracy of different electronic apex locators for working length determination in simulated apical root resorption: an in vitro study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Gür Çetin D, Şeker AS",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Within the limitations of this in vitro study, simulated ARR negatively affected the accuracy of WL determination using EALs. However, this effect varied depending on the EAL used. Among the evaluated devices, X-Smart Pro+ best maintained WL measurement accuracy after simulated ARR.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-10011-3",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194022/"
+  },
+  {
+   "pmid": "43194011",
+   "title": "Implant prosthetic emergence angle and its association with peri-implant health and disease",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Şahi̇n T, Boncukçu O",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Patients whose implants have an EA above 30° are significantly more associated with peri-implantitis. Additional studies are needed to further elucidate the relationship between EA and peri-implant tissue condition.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-10028-8",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194011/"
+  },
+  {
+   "pmid": "43194010",
+   "title": "Relative cortical bone density at the infrazygomatic crest area in adolescents: a CBCT-based analysis of correlation with cervical vertebral maturation",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Peng Y, Yu T, Zhang Y et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In this exploratory analysis, relative cortical bone density at the adolescent IZC was positively associated with CVM advancement, with a notable inter-cohort difference observed between the Cvs4 and Cvs5 stages. These rHU imaging data offer stage-matched radiographic references for the adolescent IZC area. Nevertheless, uncalibrated grayscale signals cannot reflect actual bone mechanical performance, and comprehensive anatomical assessment of…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-10022-0",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194010/"
+  },
+  {
+   "pmid": "43193978",
+   "title": "Positional and morphological characteristics of palatally impacted maxillary central incisors",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Wu G, Dai W, Yu W et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Palatally impacted maxillary central incisors feature a low, palatally tipped, distogingivally rotated crown, with cervical-third labiopalatal root dilaceration. A positive association was observed between dental age and the probability of root dilaceration.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-09993-x",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43193978/"
+  },
+  {
+   "pmid": "43193744",
+   "title": "Cytocompatibility and antibiofilm efficacy of a sodium hypochlorite/HEDP mixture for regenerative endodontic procedures: an in vitro and ex vivo study",
+   "journal": "Clinical oral investigations",
+   "pub_date": "2026-12",
+   "authors": "Nawar NN, Raafat SN, Heidar S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Within the limits of this static in vitro/ex vivo model, a stem cell-tolerated dilution of NaOCl/HEDP (144 µg/mL HEDP) reduced a mature E. faecalis biofilm to a degree not significantly different from CIP. These findings are preliminary.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1007/s00784-026-07334-4",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43193744/"
+  },
+  {
+   "pmid": "43193711",
+   "title": "Three-dimensional morphometric, thermographic, and profilometric characterization after implantoplasty of SLActive dental implants: An in vitro study",
+   "journal": "Clinical oral investigations",
+   "pub_date": "2026-12",
+   "authors": "Hajj FASA, Lo-Sardo A, Martínez-Alcaraz P et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Under the present in vitro conditions, implantoplasty results in measurable implant surface volume reduction and decreased surface roughness. External implant surface temperatures recorded during implantoplasty under continuous water irrigation remain below commonly cited thermal injury thresholds.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1007/s00784-026-07341-5",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43193711/"
+  },
+  {
+   "pmid": "43192925",
+   "title": "Comparison of Pain Control for Orthodontic Pain Using Paracetamol or Etoricoxib",
+   "journal": "Anesthesia progress",
+   "pub_date": "2026-12",
+   "authors": "Panwar K, Halder S, Kar R et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Paracetamol and etoricoxib are effective in managing pain among patients undergoing fixed orthodontic treatment, with comparable efficacy observed between the 2. Further research is needed to elucidate their impact on salivary β-endorphin levels and optimize pain management strategies in orthodontic practice.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.2344/ANPR-26-0007",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192925/"
+  },
+  {
+   "pmid": "43192898",
+   "title": "Third-Molar Impaction Patterns in Patients With Premolar-Extraction Orthodontic History: A Cross-Sectional Comparison With Orthodontically Untreated Patients",
+   "journal": "Journal of stomatology, oral and maxillofacial surgery",
+   "pub_date": "2026-12",
+   "authors": "Wu S, Hu L, Jing L et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Patients in the PEOH group showed a higher proportion of medium-level third-molar impaction in both jaws than those in the NOH group. Mandibular mesioangular impaction was associated with higher odds of caries-related radiographic findings in both groups. Given the cross-sectional design and the lack of data on age at tooth extraction and third-molar developmental stage, the observed differences in impaction types should be interpreted…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1016/j.jormas.2026.103117",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192898/"
+  },
+  {
+   "pmid": "43192796",
+   "title": "Investigating the Impact of Varied Post Preparation Depths and Widths on the Trueness of Five Intraoral Scanners",
+   "journal": "Journal of dentistry",
+   "pub_date": "2026-12",
+   "authors": "Masri MA, Jaghsi AA",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Scanner type and preparation geometry influenced the trueness and completeness of direct post-space acquisition.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1016/j.jdent.2026.107250",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192796/"
+  },
+  {
+   "pmid": "43192428",
+   "title": "First successful magnesium-based plate osteosynthesis in humans: case report of a fibula free flap for mandibular reconstruction",
+   "journal": "Journal of cranio-maxillo-facial surgery : official publication of the European Association for Cranio-Maxillo-Facial Surgery",
+   "pub_date": "2026-12",
+   "authors": "Rendenbach C, Schmitz A, Ruf P et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Incomplete degradation, plate dislocation and local bone loss are relevant limitations. Controlled studies are needed before broader clinical use.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1016/j.jcms.2026.109993",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192428/"
+  },
+  {
+   "pmid": "43192414",
+   "title": "Dental implantation in segmental mandibular defects - advancing beyond current limitations",
+   "journal": "Journal of cranio-maxillo-facial surgery : official publication of the European Association for Cranio-Maxillo-Facial Surgery",
+   "pub_date": "2026-12",
+   "authors": "Lewandowski T, Linderkamp ML, Papazacharias E et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The number of patients who receive dental implantation following SMR remains low. SDI are a promising option when CDI is not possible because of limitations in surrounding soft and hard tissue, and may help increase dental rehabilitation rates.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1016/j.jcms.2026.109980",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192414/"
+  },
+  {
+   "pmid": "43192354",
+   "title": "Effects of Porphyromonas gingivalis Mfa1 fimbriae on gingival epithelium and alveolar bone in periodontal tissue destruction",
+   "journal": "Journal of oral biosciences",
+   "pub_date": "2026-12",
+   "authors": "Fujitsuka H, Kikuchi T, Hayashi JI et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "These findings suggest that Mfa1 fimbriae induce breakdown of epithelial barrier function in gingival epithelial cells and contribute to periodontal tissue destruction. Therefore, targeting fimbriae-associated signaling may represent a potential therapeutic strategy for limiting epithelial barrier disruption and alveolar bone loss in periodontitis.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1016/j.job.2026.100851",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192354/"
+  },
+  {
+   "pmid": "43192207",
+   "title": "Two-step microwave-assisted synthesis of silver and copper oxide nanostructured gels: Balancing antibacterial efficacy and cytocompatibility for endodontic application",
+   "journal": "Biomaterials advances",
+   "pub_date": "2026-12",
+   "authors": "Berrio-Niño ME, Jerez-Olate C, Sánchez-Sanhueza G et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Cytocompatibility improved markedly upon gelation: hPDLC death fell from 82 to 86% in the free nanosols to 4.9 ± 1.3% for Ag/2P-gel and 7.9 ± 2.1% for Cu/2P-gel at 72 h, comparable to Blank/2P-gel, while Cu/2P-gel retained a > 3 log10 bacterial reduction within 2 h. These findings support PVA/PVP-based gels as candidate biocompatible systems for endodontic disinfection, pending further validation on dentin-associated mature biofilms.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1016/j.bioadv.2026.215360",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192207/"
+  },
+  {
+   "pmid": "43192086",
+   "title": "Cephalometric changes from pretreatment to the end of treatment, retention and long-term follow-up: a retrospective study of paired lateral cephalograms",
+   "journal": "European journal of orthodontics",
+   "pub_date": "2026-12",
+   "authors": "El-Bialy T, Bhandi S, Licari FW et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The archive supports only descriptive estimates of total change from pretreatment and cannot separate relapse from treatment change. Serial measurements from AI-generated landmarks need formal reliability testing before being used to judge stability.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1093/ejo/cjag085",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43192086/"
+  },
+  {
+   "pmid": "43187854",
+   "title": "Three-dimensional assessment of planned versus achieved anterior tooth positions with PET-G clear aligners: a retrospective study",
+   "journal": "Clinical oral investigations",
+   "pub_date": "2026-12",
+   "authors": "Casagrande CPM, Kühlman DC, Miranda PMB et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In cases referred for refinement, planned anterior tooth positions were not fully achieved at the end of the initial series with this system, and residual discrepancies were smaller for buccolingual tipping. The findings should not be generalised to all patients or to PET-G as a material.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1007/s00784-026-07336-2",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43187854/"
+  },
+  {
+   "pmid": "43187845",
+   "title": "Effectiveness of photodynamic therapy and citric acid in the in vitro decontamination of dental implants: a qualitative fluorescence-based biofilm analysis",
+   "journal": "Lasers in medical science",
+   "pub_date": "2026-12",
+   "authors": "Zandoná J, Souza MA, Nascimento CA et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Under the tested conditions, PDT alone showed limited antimicrobial efficacy. The numerical reduction observed with CA + PDT was not statistically distinguishable from the relevant comparison groups after Holm adjustment.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1007/s10103-026-05132-8",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43187845/"
+  },
+  {
+   "pmid": "43187814",
+   "title": "Clinical predictors of long-term survival in cracked and fractured teeth treated with direct adhesive restorations: a retrospective practice-based study based on up to 13 years of follow-up",
+   "journal": "Clinical oral investigations",
+   "pub_date": "2026-12",
+   "authors": "Al-Haj Husain N, Wierichs RJ, Meyer-Lückel H et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Crack extension in directly restored cracked teeth could be identified as the significant predictor of both survival and success. Crack extensions reaching more apically, especially in split teeth, were associated with a significantly higher risk of complications and related tooth loss.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1007/s00784-026-07293-w",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43187814/"
+  },
+  {
+   "pmid": "43187556",
+   "title": "Actinomyces detection in periapical granulomas and radicular cysts using real-time PCR in comparison with H&E and Brown and Brenn histochemical staining: a clinicopathological study",
+   "journal": "BDJ open",
+   "pub_date": "2026-12",
+   "authors": "Hussein SA, Abdullah BH",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Real-time PCR detected Actinomyces in periapical FFPE tissue considerably more often than histochemical staining. Staining alone is unreliable for detecting Actinomyces.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1038/s41405-026-00518-w",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43187556/"
+  },
+  {
+   "pmid": "43187516",
+   "title": "Comparative evaluation of osteo-conductive capacity of gold nanoparticle-enriched injectable platelet-rich fibrin of human dental pulp stem cells: an ex-vivo study",
+   "journal": "Restorative dentistry & endodontics",
+   "pub_date": "2026-11",
+   "authors": "Panda B, Aggarwal V, Jena D",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "AuNP-i-PRF enhanced proliferation, growth factor release, and osteogenic differentiation of human DPSCs compared with i-PRF alone. These findings suggest that AuNP-i-PRF may serve as a promising biomaterial for regenerative endodontic and bone tissue engineering applications; however, further in vivo studies are required to confirm its clinical potential.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.5395/rde.2026.51.e48",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43187516/"
+  },
+  {
+   "pmid": "43187515",
+   "title": "Antimicrobial activity of cobalt oxide nanoparticles against Fusobacterium nucleatum: an in vitro study",
+   "journal": "Restorative dentistry & endodontics",
+   "pub_date": "2026-11",
+   "authors": "Jayakumar S, S H, Karunakaran J et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Co3O4 nanoparticles in this investigation revealed strong antimicrobial action with effective antibiofilm activity comparable to or higher than 3% NaOCl at certain concentrations (500, 250, and 125 µg/mL). Co3O4 nanoparticles showed ≥80% cytocompatibility at concentrations ≤31.25 µg/mL and demonstrated moderate antibiofilm activity.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.5395/rde.2026.51.e47",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43187515/"
   }
  ]
 }
