@@ -1,0 +1,710 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T13:56+03:00",
+ "ai_summaries": true,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43199980",
+   "title": "Efficacy of probiotics as an adjuvant therapy for periodontitis in patients with type 2 diabetes mellitus: an updated meta-analysis of randomized controlled trials",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Huang X, Wu D, Shuai T et al.",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In patients with periodontitis and T2DM, current randomized evidence does not support consistent additional benefits of probiotics for the principal periodontal or metabolic endpoints. Improvements observed in selected bleeding- and inflammation-related outcomes may reflect a short-term anti-inflammatory effect, but the evidence remains too limited and heterogeneous to support routine clinical recommendation.",
+   "summary_ar": "هدفت هذه المراجعة المنهجية والتحليل التلوي إلى تقييم فعالية البروبيوتيك كمساعد للعلاج اللثوي غير الجراحي (Non-surgical periodontal therapy) لدى 511 مشاركاً من مرضى السكري من النوع الثاني المصابين بالتهاب الدعم السني عبر 8 تجارب سريرية معشاة. أظهرت النتائج أن استخدام البروبيوتيك لم يحسن بشكل كبير عمق السبر (Probing depth) أو مستوى الارتباط السريري (Clinical attachment level)، مع وجود تحسد محدود في بعض مؤشرات النزف والالتهاب النظامي.",
+   "takeaway_ar": "لا توجد أدلة كافية تدعم التوصية السروية الروتينية باستخدام البروبيوتيك لعلاج التهاب الدعم السني لدى مرضى السكري من النوع الثاني نظراً لعدم وجود فوائد ثابتة على المؤشرات الرئيسية.",
+   "title_ar": "فعالية البروبيوتيك (Probiotics) كعلاج مساعد لالتهاب الدعم السني (Periodontitis) لدى مرضى السكري من النوع الثاني (Type 2 diabetes mellitus): تحليل تلوي مُحدّث للتجارب السريرية المعشاة ذات الشاهد",
+   "doi": "10.1186/s12903-026-09661-0",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199980/"
+  },
+  {
+   "pmid": "43199975",
+   "title": "Absolute external apical root resorption after self-ligating bracket treatment: a systematic review and meta-analysis of 2D and 3D imaging studies",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Kanpittaya P, Nantanee R, Kulvitit S et al.",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Treatment with SLBs is associated with a measurable degree of root resorption of approximately 0.74 mm linear shortening and 27.83 mm³ volume loss in maxillary central incisors. However, these pooled estimates should not be interpreted as stable clinical benchmark values, as certainty of evidence was very low, heterogeneity was high, subgroup sizes were small, and some variance estimates depended on imputed change-score standard deviations and…",
+   "summary_ar": "استهدفت هذه المراجعة المنهجية والتحليل التلوي تجميع الأدلة المتاحة حول المقدار المطلق لامتصاص الجذور الذروية الخارجية (EARR) لدى المرضى المعالجين بالأجهزة ذاتية الربط (SLBs) باستخدام القياسات الخطية والحجمية، وتقييم تأثير طرق التصوير المختلفة. شملت الدراسة 13 بحثاً للتحليل النوعي و9 أبحاث للتحليل الكمي باستخدام نموذج التأثيرات العشوائية. وأظهرت النتائج أن القواطع المركزية الفكية علوية شهدت امتصاصاً خطياً مجمعاً بلغ 0.74 مم ونقصاً حجمياً بلغ 27.83 مم³، مع عدم وجود فرق ذي دلالة إحصائية بين طريقتي التصوير ثنائي وثلاثي الأبعاد.",
+   "takeaway_ar": "يرتبط العلاج بالأجهزة ذاتية الربط (SLBs) بدرجة قابلة للقياس من امتصاص الجذور، إلا أن هذه التقديرات المجمعة لا ينبغي اعتبارها معايير سريرية ثابتة نظراً لأن جودة الأدلة كانت منخفضة للغاية وارتفاع درجة التباين.",
+   "title_ar": "امتصاص الجذور الذروية الخارجية المطلق (absolute external apical root resorption - EARR) بعد العلاج بالأجهزة ذاتية الربط (self-ligating brackets - SLBs): مراجعة منهجية وتحليل تلوي لدراسات التصوير ثنائي وثلاثي الأبعاد",
+   "doi": "10.1186/s12903-026-10012-2",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199975/"
+  },
+  {
+   "pmid": "43199953",
+   "title": "Salivary biomarkers in hyperglycemia in pregnancy: a scoping review",
+   "journal": "BMC endocrine disorders",
+   "pub_date": "2026-10",
+   "authors": "Wu Z, Huang Y, Lyu L et al.",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Findings for salivary glucose, MDA, and selected adipokines support further investigation in HIP, particularly GDM, but their diagnostic utility remains unestablished. Reported discriminatory performance is study-specific and requires confirmation through prospective studies with standardized collection and assay methods, appropriate consideration of periodontal status, and validation in independent cohorts.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "المؤشرات الحيوية في اللعاب (Salivary biomarkers) لدى المصابات بارتفاع سكر الدم أثناء الحمل: مراجعة استكشافية",
+   "doi": "10.1186/s12902-026-02647-7",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199953/"
+  },
+  {
+   "pmid": "43200615",
+   "title": "Advanced Three-Dimensional and Microphysiological Models of Periodontal Ligament Mechanobiology Relevant to Orthodontic Tooth Movement: A Scoping Review",
+   "journal": "Orthodontics & craniofacial research",
+   "pub_date": "2026-12",
+   "authors": "Espada-Salgado FM, Oprea B, Iuga MM",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "These platforms support mechanistic and preclinical investigation but do not reproduce the full complexity of human periodontal tissues. More consistent mechanical reporting, external biological validation and reproducibility assessment are needed before clinical translation.",
+   "summary_ar": "هدفت هذه المراجعة الاستكشافية إلى رصد النماذج ثلاثية الأبعاد (3D) والنماذج الفسيولوجية الدقيقة المتقدمة لميكانيكا بيولوجيا رباط دواعم السن (PDL) المرتبطة بحركة الأسنان التقويمية (OTM). شملت الدراسة تحليل 37 بحثاً من أصل 1164 سجلاً، واستخدمت منصات تجريبية متنوعة شملت هلاميات مائية (Hydrogels) وسقالات وموائع دقيقة، حيث كانت الأحمال المرتبطة بالضغط هي السياق الميكانيكي الأكثر شيوعاً. أظهرت النتائج استجابات شملت إشارات التهابية، وإعادة تشكيل المصفوفة (Matrix Remodelling)، مع اختلاف النتائج باختلاف ظروف التحميل وخصائص المصفوفة.",
+   "takeaway_ar": "تدعم هذه النماذج الأبحاث الميكانيكية وما قبل السريرية، لكنها لا تحاكي التعقيد الكامل لأنسجة دواعم السن البشرية، مما يتطلب مزيداً من التحقق البيولوجي قبل الترجمة السريرية.",
+   "title_ar": "النماذج ثلاثية الأبعاد المتقدمة والنماذج الفسيولوجية الدقيقة لميكانيكا بيولوجيا رباط دواعم السن (Periodontal Ligament) ذات الصلة بحركة الأسنان التقويمية (Orthodontic Tooth Movement): مراجعة استكشافية",
+   "doi": "10.1111/ocr.70215",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43200615/"
+  },
+  {
+   "pmid": "43200199",
+   "title": "An Evolutionary Approach to Studying Periodontal Tissues",
+   "journal": "Journal of dental research",
+   "pub_date": "2026-12",
+   "authors": "LeBlanc ARH, Iftikhar F, Mestriner G et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Whereas many species of reptiles and ancient mammal forerunners exhibited dental ankylosis, the mechanisms underlying the complete mineralization of the periodontium appear to be diverse, suggesting that there are multiple regulatory factors that can contribute to periodontal homeostasis. We suggest that evolutionary periodontology, including integrated studies of the periodontia of mammals and nonmammalian vertebrates, will yield new insights…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "نهج تطوري لدراسة أنسجة دواعم السن (Periodontal tissues)",
+   "doi": "10.1177/00220345261509161",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43200199/"
+  },
+  {
+   "pmid": "43197349",
+   "title": "Adaptive host-microbe-biomaterial interfaces in periodontal and peri-implant regeneration",
+   "journal": "Odontology",
+   "pub_date": "2026-12",
+   "authors": "Zhang M, Lin H",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The four-function framework is a design and testing heuristic rather than a validated treatment sequence. Translation will depend on showing added benefit over contemporary care, with reproducible manufacturing and sustained safety under oral exposure, rather than on antimicrobial activity, macrophage markers or bone fill alone.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "واجهات التفاعل التكيفية بين العضيف، والميكروبات، والمواد الحيويَّة في تجديد دواعم السن وحول الغرسات",
+   "doi": "10.1007/s10266-026-01649-0",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43197349/"
+  },
+  {
+   "pmid": "43196896",
+   "title": "α-Gal syndrome in periodontal and implant surgery: Oral to nonoral biological consequences of mammalian-derived biomaterials and procedures-a narrative review",
+   "journal": "Journal of the American Dental Association (1939)",
+   "pub_date": "2026-12",
+   "authors": "Romanos GE, Parker DJ",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Sensitization alone does not predict a reaction, so substitution should be based on phenotype. For periodontal and implant surgery, a measured response comprises AGS awareness and screening, phenotype-guided substitution of mammalian-derived biomaterials in affected patients, allergist comanagement, and anaphylaxis preparedness.",
+   "summary_ar": "بحثthis المقال متلازمة ألفا-جال (α-Gal syndrome) المرتبطة بالمواد الحيوية ذات المنشأ الثديي المستخدمة في العلاجات اللثوية (periodontal) وزراعة الأسنان (implant therapy). استخدمت الدراسة منهجية المراجعة السردية (narrative review) عبر البحث في قواعد بيانات متعددة حتى فبراير 2026. وأظهرت النتائج أن احتمالية وجود مستضد ألفا-جال تكون أقوى في التامور الخنازيري المثبت بالغلوتاالديهايد (glutaraldehyde-fixed porcine pericardium) وأضعف في العظام البقرية المكلّسة ذات درجات الحرارة العالية، مع وجود نقص في الأدلة السريرية الكمية المباشرة.",
+   "takeaway_ar": "للممارسة السريرية، يُنصح بزيادة الوعي بمتلازمة ألفا-جال (α-Gal syndrome) وفحص المرضى واستبدال المواد الحيوية ذات المنشأ الثديي للمصابين بناءً على المظهر السريري (phenotype)، مع التبرير بأن الأدلة الحالية تعتمد على الأساس البيولوجي وليست تجارب سريرية قطعية.",
+   "title_ar": "متلازمة ألفا-جال (α-Gal syndrome) في جراحات لثوية (periodontal) وزراعة الأسنان: العواقب الحيوية من الفموية إلى غير الفموية للمواد الحيوية ذات المنشأ الثديي والإجراءات - مراجعة سردية",
+   "doi": "10.1016/j.adaj.2026.08.019",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43196896/"
+  },
+  {
+   "pmid": "43195993",
+   "title": "Primary hyperparathyroidism and dental implants in adults: A scoping review of implant outcomes, mandibular bone findings, and preventive considerations",
+   "journal": "Journal of clinical and experimental dentistry",
+   "pub_date": "2026-11",
+   "authors": "Pardal-Peláez B, Pardal-Refoyo JL",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Current evidence does not allow reliable estimation of implant failure prevalence or implant survival in adults with PHPT. The literature is sparse, heterogeneous, and largely indirect. Careful implant planning should therefore be based on endocrine diagnosis, metabolic assessment, radiographic evaluation of mandibular bone condition, and consideration of rehabilitation after endocrine control and bone recovery.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "فرط جار الدرق الأولي (Primary hyperparathyroidism) وغرسات الأسنان لدى البالغين: مراجعة استكشافية لنتائج الغرسات، ونتائج عظام الفك السفلي، الاعتبارات الوقائية",
+   "doi": "10.4317/jced.64532",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195993/"
+  },
+  {
+   "pmid": "43195956",
+   "title": "Oral microbiome-based therapeutics: clinical evidence, translational barriers, and potential systemic implications",
+   "journal": "Journal of oral microbiology",
+   "pub_date": "2026-12",
+   "authors": "Ismail H, Al-Daoud F, Mushtaq G",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Translation requires indication-specific trials, standardized products, effective local delivery, durable outcomes, genome-level safety assessment, manufacturing control and clear regulatory pathways. Whether oral microbiome modification improves systemic outcomes remains to be established; direct human evidence is limited, and trials must distinguish microbiome-specific effects from benefits mediated by conventional oral treatment.",
+   "summary_ar": "استعرضت هذه المراجعة السردية المنظمة العلاجات الحيوية الميكروبية للفم مثل البروبيوتيك (Probiotics) والعلاجات الأخرى ذات الصلة بصحة الفم والاضطرابات المرتبطة به. أظهرت النتائج أن البروبيوتيك تمتلك أقوى الأدلة البشرية كعلاجات مساعده قصيرة الأجل للعلاج اللثوي غير الجراحي (Nonsurgical periodontal therapy)، بينما لا تزال العلاجات الأخرى مثل العاثيات (Phages) وزرع ميكروبيوتا الفم (OMT) في مراحل تجريبية أو ما قبل السريرية. كما أن الأدلة على تحسين النتائج الجهازية تظل محدودة وتتطلب مزيداً من التحقيق.",
+   "takeaway_ar": "تمتلك البروبيوتيك أدلة محدودة كعلاجات مساعدة لعلاج اللثة (Periodontal therapy)، بينما تظل معظم العلاجات الأخرى بحاجة إلى تجارب سريرية موحدة وموجهة قبل إمكانية تطبيقها في الممارسة اليومية.",
+   "title_ar": "العلاجات القائمة على ميكروبيوم الفم (Oral microbiome): الأدلة السريرية، عوائق النقل الترجمي، والآثار الجهازية المحتملة",
+   "doi": "10.1080/20002297.2026.2774541",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195956/"
+  },
+  {
+   "pmid": "43195875",
+   "title": "Functional framework nucleic acids for oral-maxillofacial theranostics: design principles, disease applications, and translational perspectives",
+   "journal": "RSC advances",
+   "pub_date": "2026-12",
+   "authors": "Wang Q, Chen W, Lin Y et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Beyond serving as nucleic acid carriers, FNAs are increasingly recognized as biologically active structures capable of modulating cellular responses and adapting to disease-associated microenvironments. Future progress will likely depend on integrating pathway-directed design with complementary biomaterials and developing formulation strategies that align FNA properties with the specific requirements of oral-maxillofacial diseases.",
+   "summary_ar": "استعرضت هذه الدراسة المراجعة دور الأحماض النووية الهيكلية (Framework nucleic acids - FNAs)، وخاصة الهياكل رباعية السطوح (tetrahedral framework nucleic acids - tFNAs)، في التغلب على الحواجز البيولوجية في تجويف الفم وتطبيقاتها في التشخيص والعلاج. ناقشت المراجعة مبادئ التصميم للهياكل، وتقدمها في التشخيص الحيوي، وتطبيقاتها العلاجية في تجديد اللثة والعظام، ونخر العظام المرتبط بالأدوية (medication-related osteonecrosis of the jaw)، والتئام الجروح، وسرطان الخلايا الحرشفية الفموية (oral squamous cell carcinoma). وأظهرت النتائج أن هذه الهياكل لا تعمل فقط كناقلات، بل تمتلك أيضاً نشاطاً بيولوجياً يعدل الاستجابات الخلوية.",
+   "takeaway_ar": "تقدّم الأحماض النووية الهيكلية إمكانات واعدة للتشخيص والعلاج الفموي الوجهي بقدرتها على استهداف الأنسجة وتعديل الاستجابة الخلوية، إلا أن ترجمة هذه النتائج سريرياً لا تزال تتطلب مزيداً من التقييم للسلامة الحيوية وثبات التصنيع.",
+   "title_ar": "الأحماض النووية الهيكلية الوظيفية (Functional framework nucleic acids) للتشخيص والعلاج الفموي الوجهي (oral-maxillofacial theranostics): مبادئ التصميم، تطبيقات الأمراض، وآفاق الترجمة",
+   "doi": "10.1039/d6ra06685b",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195875/"
+  },
+  {
+   "pmid": "43195550",
+   "title": "Oral and pulmonary microbiota, autoantibody profiles, and serological changes in rheumatoid arthritis: associations, mechanistic hypotheses, and evidence gaps in the oral-lung-joint axis",
+   "journal": "Frontiers in immunology",
+   "pub_date": "2026-12",
+   "authors": "Guzmán-Guzmán IP, Gutiérrez-Pérez IA, Falfán-Valencia R et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Existing longitudinal studies indicate that RF and ACPA status is relatively stable in many patients, and direct evidence linking longitudinal microbial changes to subsequent seroconversion remains limited. Well-controlled prospective studies with serial paired mucosal and serum samples are needed to evaluate the proposed oral-pulmonary-joint relationships.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "الميكروبات الفموية والرئوية، وملامح الأجسام المضادة الذاتية، والتغيرات المصليَّة في التهاب المفاصل الروماتويدي (Rheumatoid arthritis): الارتباطات، والفرضيات الآلية، وفجوات الأدلة في محور الفم والرئة والمفاصل",
+   "doi": "10.3389/fimmu.2026.2008595",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195550/"
+  },
+  {
+   "pmid": "43195369",
+   "title": "The periodontal-intestinal barrier axis: histological, microbiological and immunological similarities and clinical recommendations",
+   "journal": "Frontiers in dental medicine",
+   "pub_date": "2026-12",
+   "authors": "Simon C, Maillard S",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conversely, IBD is associated with changes in the composition of the oral microbiota and shifts in immune balance within the oral cavity. The aim of this narrative review is to provide an overview of the current knowledge regarding the histological, microbiological and immunological similarities between the periodontal and intestinal barriers, clinical implications and practical recommendations for both gastroenterologists and oral healthcare…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "محور حاجز دواعم السن والأمعاء: أوجه التشابه النسيجيَّة، والميكروبيولوجيَّة، والمناعيَّة والتوصيات السريريَّة",
+   "doi": "10.3389/fdmed.2026.1897493",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195369/"
+  },
+  {
+   "pmid": "43199993",
+   "title": "Active periodontal inflammation and lymph node metastasis in breast cancer",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Tayfun Buyukeken IS, Koksal H, Eren OO et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The findings suggest that active periodontal inflammation, characterized by bleeding sites with probing pocket depth ≥ 4 mm in patients with severe periodontitis, may be associated with lymph node metastasis in breast cancer. These observations highlight the potential relevance of periodontal evaluation in breast cancer patients.",
+   "summary_ar": "هدف البحث إلى دراسة العلاقة بين التهاب دواعم السن وانتقال العقد اللمفاوية في سرطان الثدي. شملت الدراسة مستعرضة التصميم (Cross-sectional study) 71 مريضة مصابة حديثاً بسرطان الثدي، حيث خضعن لفحص دواعم السن وتقييم المؤشرات الحيوية الالتهابية في اللعاب والدم. أظهرت النتائج أن وجود جيوب دواعم سن بعمق 4 مم أو أكثر مع نزف عند السبر (Bleeding on probing) ارتبط بشكل كبير بانتقال العقد اللمفاوية لدى مريضات التهاب دواعم السن الشديد.",
+   "takeaway_ar": "تشير هذه النتائج إلى احتمال ارتباط التهاب دواعم السن (Periodontal inflammation) النشط بانتقال العقد اللمفاوية (Lymph node metastasis) في سرطان الثدي، مما يبرز أهمية تقييم صحة الفم، مع ضرورة الحذر نظراً لطبيعة الدراسة التي لا تأكيد فيها للسببية المباشرة.",
+   "title_ar": "التهاب دواعم السن (Periodontal inflammation) النشط وانتقال العقد اللمفاوية (Lymph node metastasis) في سرطان الثدي (Breast cancer)",
+   "doi": "10.1186/s12903-026-09865-4",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199993/"
+  },
+  {
+   "pmid": "43199969",
+   "title": "High-frequency enhanced vision transformer for automated sagittal skeletal malocclusion classification and orthodontic screening prioritization on lateral cephalograms",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Chen K, Wang L, Li Q et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The proposed HFE-ViT improves image-based sagittal skeletal malocclusion classification on LCRs by combining global attention modeling with high-frequency boundary enhancement and provides supportive interpretability evidence consistent with clinically relevant anatomical regions. The calibrated referral-likelihood score may support orthodontic screening prioritization, although prospective multicenter validation remains necessary before…",
+   "summary_ar": "دحضرت الدراسة تطوير نموذج محول رؤية محسّن عالي التردد (HFE-ViT) لتحسين دقة تصنيف سوء الإطباق الهيكلي الساجي وتحديد أولويات الفحص، وذلك باستخدام مجموعتي بيانات عامتين ضمتا 1256 مشاركاً. أظهر النموذج تحسناً في الأداء مع مساحة تحت المنحنى (AUC) تراوحت بين 0.879 و0.897، بالإضافة إلى تقديم نتائج تفسيرية متوافقة مع المناطق التشريحية المحددة من قبل الخبراء.",
+   "takeaway_ar": "قد يساهم نموذج (HFE-ViT) المُعاير في دعم أولويات الفحص التقويمي وتصنيف سوء الإطباق على الصور السيفالومترية، رغم الحاجة إلى إدراج تحققات سريرية متعددة المراكز قبل التطبيق العملي.",
+   "title_ar": "محول الرؤية المحسّن عالي التردد (High-Frequency Enhanced Vision Transformer) لتصنيف سوء الإطباق الهيكلي الساجي (Sagittal Skeletal Malocclusion) وتحديد أولويات الفحص التقويمي على الصور السيفالومترية الجانبية (Lateral Cephalograms)",
+   "doi": "10.1186/s12903-026-09853-8",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199969/"
+  },
+  {
+   "pmid": "43199968",
+   "title": "Investigating the potential role of YTHDC2 in hyperlipidemia-accelerated periodontitis",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Li S, Yang Y, Lu C et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Taken together, our study found that dysregulation of YTHDC2 expression is closely associated with alveolar bone resorption, which is a key pathological outcome of periodontitis. In addition, in vitro experiments showed that YTHDC2 knockdown suppressed the inflammatory response of PDLSCs under combined high-fat and inflammatory stimulation. These findings suggest that YTHDC2 may play a regulatory role in the pathological process by which…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "تحري الدور المحتمل لـ YTHDC2 في التهاب دواعم السن المتسارع بسبب فرط شحميات الدم (Hyperlipidemia)",
+   "doi": "10.1186/s12903-026-10031-z",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199968/"
+  },
+  {
+   "pmid": "43199967",
+   "title": "Effect of a tele-orthodontics platform on knowledge, attitudes, and practices among orthodontic professionals in Yemen: a single-arm pretest-posttest intervention study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Al-Saidi TMM, Al-Akwa AA, Ishaq RARA et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The tele-orthodontics platform provided a small increase in knowledge, although the high baseline scores and the limitation of the 3-point scale's ceiling effect might have restricted this result. Attitudes and practices did not change, which points to a continuing disconnect between acquiring knowledge and clinical adaptation. Similar knowledge gains regardless of level of engagement indicate that even indirect exposure can help to strengthen…",
+   "summary_ar": "هدفت هذه الدراسة إلى تقييم تأثير منصة تقويم الأسنان عن بُعد (Tele-orthodontics platform) على المعرفة والمواقف والممارسات (KAP) لثمانين من أخصائيي ومقيمي تقويم الأسنان في اليمن خلال فترة متابعة امتدت لعام كامل باستخدام تصميم الاختبار القبلي والبعدي. أظهرت النتائج زيادة ملحوظة وصغيرة في مستوى المعرفة (Knowledge) بعد التدخل (خاصة لدى الإناث)، بينما لم تُسجل أي تغيرات معنوية في المواقف (Attitudes) أو الممارسات (Practices)، مع الإبلاغ عن مشكلات تقنية ومخاوف تتعلق بالخصوصية كأبرز العقبات.",
+   "takeaway_ar": "قد تُسهم منصات تقويم الأسنان عن بُعد (Tele-orthodontics platforms) في تحسين المعرفة بشكل طفيف، إلا أن غياب التغير في الممارسات السريرية يشير إلى الحاجة لدراسات إضافية وحذر في الاعتماد عليها لتغيير الأداء السريري نظراً لمحدودية الأدلة ووجود عوائق تقنية.",
+   "title_ar": "تأثير منصة تقويم الأسنان عن بُعد (Tele-orthodontics platform) على المعرفة والمواقف والممارسات بين ممارسي تقويم الأسنان في اليمن: دراسة تدخلية أحادية الذراع قبل وبعد الاختبار",
+   "doi": "10.1186/s12903-026-09823-0",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199967/"
+  },
+  {
+   "pmid": "43199963",
+   "title": "Patient-reported outcomes following nonsurgical treatment of endo-perio lesions: oral health-related quality of life and sleep quality in a retrospective observational study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Cekic EC, Karaaslan F, Bulak N et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Nonsurgical endodontic and periodontal therapy was associated with improvements in both OHRQoL and sleep quality across all groups, with greater observed changes in patients with higher baseline disease burden. These findings highlight the importance of incorporating patient-reported outcome measures into routine endo-perio care and may inform multidisciplinary, patient-centered management strategies.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "النتائج التي يبلغ عنها المريض بعد العلاج غير الجراحي للآفات اللبية حول السنية: جودة الحياة المتعلقة بصحة الفم جودة النوم في دراسة رصديَّة بأثر رجعي",
+   "doi": "10.1186/s12903-026-09484-z",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199963/"
+  },
+  {
+   "pmid": "43199720",
+   "title": "Identification of candidate PANoptosis-related genes in chronic periodontitis through mendelian randomization and transcriptomic analysis",
+   "journal": "Journal of applied genetics",
+   "pub_date": "2026-12",
+   "authors": "Xin X, Xin W",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Pathway and immune analyses placed the signature within a cytokine-rich, PANoptosis-mechanism-enriched inflammatory context but did not establish PANoptosis execution or cell-specific regulation. The panel is therefore a hypothesis-generating candidate that requires experimental confirmation and prospective clinical validation.",
+   "summary_ar": "هدفت الدراسة إلى استقصاء دور الموت الخلوي المتكامل الذي يجمع بين الاستماتة والالتهاب (PANoptosis) في التهاب دواعم السن المزمن (CP). عبر دمج بيانات النسخ الجيني مع بيانات الارتباط الجيني الشامل واستخدام التعلم الآلي، تم تحديد توقيع جيني مؤلف من ستة جينات (KLHL6, IGFLR1, C4A, STAP1, VIM, ALOX15B) أظهر قدرة تمييزية على مستوى المواقع السريرية. أشارت التحليلات المنافذ إلى ارتباط هذه الجينات ببيئة التهابية غنية بالسيروكينات دون إثبات السببية الجينية أو التنفيذ الخلوي.",
+   "takeaway_ar": "يمثل هذا التوقيع الجيني نموذجاً مرشحاً لتوليد الفرضيات حول دور (PANoptosis) في التهاب دواعم السن (CP)، ولكنه يتطلب تأكيداً تجريبياً ودراسات سريرية مستقبلية قبل اعتماده في الممارسة.",
+   "title_ar": "تحديد الجينات المرشحة المتعلقة بالموت الخلوي (PANoptosis) في التهاب دواعم السن المزمن (Chronic Periodontitis) من خلال التحليل المندلي العشوائي (Mendelian Randomization) والتحليل النسخي (Transcriptomic Analysis)",
+   "doi": "10.1007/s13353-026-01137-9",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199720/"
+  },
+  {
+   "pmid": "43199403",
+   "title": "Vascularized Human Dental Tissue-on-Chip Models for Bacterial Infection and Antibiotic Prophylaxis",
+   "journal": "Advanced healthcare materials",
+   "pub_date": "2026-12",
+   "authors": "Svanberg S, Jusková P, Mitsiadis TA et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The versatility of the platform is further explored by recapitulating infection in the periodontal ligament, another vascularized dental tissue highly susceptible to bacterial invasion. Overall, the dental soft-tissue models presented here provide valuable tools for studying oral infections and offer broad applicability for drug screening, biomaterial testing, and interdisciplinary research.",
+   "summary_ar": "دُرس نموذج ميكروفلويدي وعائي (Vascularized Microfluidic Model) للبُلبة السنية (Dental Pulp) والرباط السنخي السني (Periodontal Ligament) لدراسة التفاعلات بين المضيف والعامل الممرض. استُخدمت خلايا مستمدة من المرضى وخلايا بطانية (Endothelial Cells) لتشكيل أوعية دقيقة، مع إحداث عدوى بكتيرية باستخدام سلالة الإشريكية القولونية (Escherichia coli). أظهرت النتائج حدوث تغيرات مورفولوجية شديدة مع فقدان الوصلات المحكمة البطانية (Endothelial Tight Junctions)، بينما نجحت الوقاية الكيميائية بالمضادات الحيوية مثل الأموكسيسيلين (Amoxicillin) في منع العدوى.",
+   "takeaway_ar": "توفر هذه النماذج المخبرية أدوات واعدة لدراسة الالتهابات الفمويّة واختبار الأدوية، إلا أن تطبيقها السريري لا يزال بحاجة لمزيد من التحقق نظراً لاعتمادها على بيئة مخبرية محاكاة.",
+   "title_ar": "نماذج أنسجة الأسنان البشرية الوعائية على الرقاقة (Vascularized Dental Tissue-on-Chip) للعدوى البكتيرية والوقاية بالمضادات الحيوية",
+   "doi": "10.1002/adhm.72072",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43199403/"
+  },
+  {
+   "pmid": "43198880",
+   "title": "The blind spot of artificial intelligence tooth segmentation: interproximal trueness of intraoral scan, cone-beam computed tomography and fused models across different crowding levels",
+   "journal": "Journal of dentistry",
+   "pub_date": "2026-12",
+   "authors": "Salloum J, Kmeid R, Bouserhal J et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "prosth",
+     "label": "تعويضات"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Whole-crown metrics masked interproximal error in IOS-based workflows. The CBCT-only interproximal advantage was sensitive to clustering and warrants caution.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "المنطقة العمياء لتقسيم الأسنان بالذكاء الاصطناعي: دقة المسافات البينية للمسح داخل الفم، والتصوير المقطعي المحوسب المخروطي، والنماذج المدمجة عبر مستويات تزاحم مختلفة",
+   "doi": "10.1016/j.jdent.2026.107249",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198880/"
+  },
+  {
+   "pmid": "43198735",
+   "title": "Digital Volumetric Assessment of Residual Tooth Structure as a Predictor of Restoration and Tooth Survival in Endodontically Treated Posterior Teeth: A 6-Year Longitudinal Study",
+   "journal": "Journal of endodontics",
+   "pub_date": "2026-12",
+   "authors": "Rahim N, Ab Aziz MH, Austin R et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "While nanohybrid ceramic-resin CAD/CAM restorations allow conservative preparation, their 6-year survival in this cohort was lower than figures reported for traditional indirect materials. Preservation of tooth structure particularly maintaining >40% residual volume and ≥3 coronal walls were strongly associated with improved restoration and tooth survival. Intraoral scanner-based volumetric analysis may offer an objective, reproducible approach…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "التقييم الحجمي الرقمي لبنية الأسنان المتبقية كمؤشر لبقاء الترميم والأسنان في الأسنان الخلفية المعالجة لبياً: دراسة طوليَّة لمدة 6 سنوات",
+   "doi": "10.1016/j.joen.2026.12.005",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198735/"
+  },
+  {
+   "pmid": "43198717",
+   "title": "HDAC6-mediated FOXO1 acetylation and phosphorylation control periodontal inflammatory responses",
+   "journal": "Journal of immunology (Baltimore, Md. : 1950)",
+   "pub_date": "2026-11",
+   "authors": "Lohner H, Han X, Liang S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In vivo, using oral gavage infection and ligature-induced mouse periodontitis models, HDAC6-deficient mice exhibited significantly reduced inflammatory cell infiltration in gingival tissues and substantial protection against alveolar bone loss compared to wild-type controls. Collectively, these findings establish that HDAC6 orchestrates periodontal inflammation through the coordinated regulation of FOXO1 acetylation and phosphorylation…",
+   "summary_ar": "دُرس دور إنزيم الأسيتيل (HDAC6) في تنظيم الاستجابات الالتهابية اللثوية الناتجة عن عدوى بكتيرية باستخدام نموذج البكتيريا (Porphyromonas gingivalis). أظهرت النتائج أن نقص أو تثبيط HDAC6 يزيد من أسيتيلَة وتَفْسَفُر بروتين (FOXO1)، مما يؤدي إلى احتجازه في السيتوبلازم وتقليل إنتاج السيتوكينات المؤيدة للالتهاب مع تعزيز استقطاب الخلايا البلعمية نحو النمط المضاد للالتهاب (M2)، فضلاً عن تقليل فقدان العظم السنخي في الفئران.",
+   "takeaway_ar": "تشير النتائج إلى أن استهداف (HDAC6) قد يُمثل هدفاً علاجياً واعداً لأمراض التهاب اللثة (Periodontitis)، رغم أن هذه الأدلة مستمدة من دراسات حيوانية تحتاج لمزيد من التحقق الإكلينيكي.",
+   "title_ar": "تحكم أسيتيلَة (Acetylation) وتَفْسَفُر (Phosphorylation) بروتين FOXO1 الوسيط بواسطة HDAC6 في الاستجابات الالتهابية اللثوية",
+   "doi": "10.1093/jimmun/vkag323",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198717/"
+  },
+  {
+   "pmid": "43198670",
+   "title": "Factors Associated with Achieving Facial Symmetry After Sagittal Split Ramus Osteotomy in Adults with Facial Asymmetry: A Retrospective Observational Cohort Study Using Cephalograms",
+   "journal": "Journal of stomatology, oral and maxillofacial surgery",
+   "pub_date": "2026-12",
+   "authors": "Yoshizaki R, Abe A, Mizuno S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Preoperative Me-midline deviation and early postoperative hyoid positional changes were associated with facial symmetry after SSRO. These findings may support residual-asymmetry estimation and patient counseling.",
+   "summary_ar": "هدفت هذه الدراسة الاسترجاعية التي شملت 48 مريضاً بالغاً إلى تحديد العوامل القياسية الرأسية القبلية والبعدية المبكرة المرتبطة بتحقيق التناظر الوجهي بعد إجراء قطع العظم السهمي الناصف للشعبة (SSRO) وحده. تم قياس المعلمات الهيكلية القبلية وإزاحة العظم اللامي (Hyoid displacement) بعد شهر واحد، حيث أظهرت النتائج أن 43.8% من المرضى حققوا تناظراً وجهياً. وأشار التحليل اللوجستي المتعدد إلى أن انحراف الذقن عن الخط المنصف قبلياً، والتغير في مسافة السرج-اللامي، والتغير في زاوية الناتئ الأنف-السرج-اللامي كانت مرتبطة بشكل مستقل بتحقيق التناظر.",
+   "takeaway_ar": "تشير هذه النتائج إلى أن الانحراف القبلي لمنتصف الذقن والتغيرات المبكرة في وضع العظم اللامي قد تساعد في تقدير عدم التناظر المتبقي واستشارة المرضى، مع ضرورة توخي الحذر نظراً للطبيعة الاسترجاعية وصغر حجم العينة في هذه الدراسة.",
+   "title_ar": "العوامل المرتبطة بتحقيق التناظر الوجهي بعد قطع العظم السهمي الناصف للشعبة (Sagittal Split Ramus Osteotomy - SSRO) لدى البالغين المصابين عدم تناظر الوجه (Facial Asymmetry): دراسة أترابية رصديّة استرجاعية باستخدام الصور القياسية الرأسية (Cephalograms)",
+   "doi": "10.1016/j.jormas.2026.103124",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198670/"
+  },
+  {
+   "pmid": "43198668",
+   "title": "Classification of alveolar osseous housing and incidence of labial bone perforation during virtual implant placement in the edentulous anterior maxilla: a cone-beam computed tomography study",
+   "journal": "Journal of stomatology, oral and maxillofacial surgery",
+   "pub_date": "2026-12",
+   "authors": "Weng Y, Jiang C",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Actual cortical perforation and an insufficient residual labial bone envelope are distinct outcomes. Class II morphology and greater implant-axis/alveolar-axis discrepancy were consistently associated with adverse labial outcomes. The proposed classification may support preoperative risk assessment; observed morphometric and angular values should not be interpreted as validated clinical cutoffs.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "تصنيف الغطاء العظمي السنخي ومعدل حدوث انثقاب العظم الشفوي أثناء وضع الغرسة الافتراضي في الفك العلوي الأمامي فاقد الأسنان: دراسة بالتصوير المقطعي المحوسب المخروطي",
+   "doi": "10.1016/j.jormas.2026.103120",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198668/"
+  },
+  {
+   "pmid": "43198606",
+   "title": "Reactive Oxygen Species-Responsive Hydrogel Delivery of Baicalein-Loaded Tetrahedral Framework Nucleic Acids Modulates the Periodontal Inflammatory Microenvironment",
+   "journal": "ACS applied materials & interfaces",
+   "pub_date": "2026-12",
+   "authors": "Huang H, He T, Liu X et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "These tissue effects were associated with increased phosphorylated Nrf2 and decreased phosphorylated NF-κB p65 staining. Thus, Hgel@tFNAs-BA combines ROS-responsive matrix behavior with tFNA-associated baicalein delivery for local treatment of established experimental periodontitis during stimulus withdrawal.",
+   "summary_ar": "دُرست بيئة التهابات دواعم السنان (Periodontitis) والخلل التأكسدي المرتبط بها، حيث تم تطوير هلام مائي مركب (Hgel@tFNAs-BA) لتوصيل البايكالين محلياً. أظهرت النتائج المخبرية على خلايا البلعميات (Macrophages) أن العلاج يقلل تراكم أنواع الأكسجين التفاعلية والعلامات الالتهابية ويزيد من التعبير الجيني المناخي، بينما أظهرت التجربة على الحيوانات انخفاض الارتشاح الالتهابي وتآكل العظام السنخية مع الحفاظ على الكولاجين.",
+   "takeaway_ar": "يقدم هذا الهلام المائي الواعد إمكانية علاجية محلية لالتهابات دواعم السنان عبر تعديل الالتهاب والإجهاد التأكسدي، إلا أن النتائج ما زالت بحاجة لتأكيد سريري بشري قبل الانتقال للممارسة العملية.",
+   "title_ar": "توصيل البايكالين (Baicalein) المحمل على أحماض نووية هيكلية رباعية السطوح بواسطة هلام مائي مستجيب لأنواع الأكسجين التفاعلية (Reactive Oxygen Species-Responsive Hydrogel) لتعديل البيئة الالتهابية اللثوية",
+   "doi": "10.1021/acsami.6c18983",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198606/"
+  },
+  {
+   "pmid": "43196858",
+   "title": "Comparison of artificial intelligence-generated cephalometric measurements across software versions",
+   "journal": "European journal of orthodontics",
+   "pub_date": "2026-12",
+   "authors": "Papievis V, Košys V, Rumšaitė E et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "AI-based cephalometric analysis provides substantial time efficiency; however, agreement is software-dependent. AudaxCeph demonstrated high repeated-measurement consistency and generally good agreement with human-performed measurements, whereas WebCeph showed lower agreement and more clinically significant discrepancies. Observed differences between T1 and T2 should be interpreted in the context of the software versions used at each assessment.…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "مقارنة القياسات رأس القياس الناتجة عن الذكاء الاصطناعي عبر إصدارات البرامج المختلفة",
+   "doi": "10.1093/ejo/cjag084",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43196858/"
+  },
+  {
+   "pmid": "43196349",
+   "title": "Sesquiterpene Zerumbone Inhibits Early Biofilm Formation by Oral Streptococci in Mono- and Multispecies Models",
+   "journal": "BioMed research international",
+   "pub_date": "2026",
+   "authors": "da Silva TM, Pinheiro CDF, de Oliveira AC et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "These findings identify zerumbone as a potent preventive antibiofilm candidate against oral streptococci, particularly S. mutans, and support further studies on its mechanism of action, cytotoxicity, formulation, and performance in clinically relevant oral-biofilm models.",
+   "summary_ar": "قُيِّمت النشاطات المضادة للبكتيريا والغشاء الحيوي (Biofilm) لمركب الزيرومبون (Zerumbone) ضد أنواع المكورات السحائية الفموية (Oral Streptococci) ونموذج الغشاء الحيوي متعدد الأنواع مخبرياً باستخدام اختبارات الحد الأدنى للثبيط (MIC) والبنفسجي الكريستالي (Crystal Violet Assay). أظهر الزيرومبون نشاطاً مضاداً للبكتيريا وتثبيطاً قوياً لتكوين الغشاء الحيوي المبكر —لا سيما ضد (S. mutans) و(S. oralis)— مقارنة بمركب (N-acetylcysteine)، بينما لم يظهر تأثير ملحوظ على الأغشية الحيوية المتكونة مسبقاً.",
+   "takeaway_ar": "يُعد الزيرومبون مرشحاً وقائياً واعداً لمنع تكوين الغشاء الحيوي (Biofilm)، ورغم تفوقه على المركب المرجعي مخبرياً، إلا أن النتائج تظل بحاجة لدراسات إضافية حول السمية الخلية والفعالية السريرية.",
+   "title_ar": "مركب الزيرومبون (Zerumbone) من السيسكويتربين يثبط تكوين الغشاء الحيوي (Biofilm) المبكر بواسطة المكورات السحائية الفموية (Oral Streptococci) في نماذج أحادية ومتعددة الأنواع",
+   "doi": "10.1155/bmri/3202347",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43196349/"
+  },
+  {
+   "pmid": "43196297",
+   "title": "Alterations in metabolism following oral surgery in the rat: A call for nutritional awareness",
+   "journal": "Dental and medical problems",
+   "pub_date": "2026",
+   "authors": "Atzmon Shavit M, Masri D, Sebaoun A et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Palatal graft harvesting resembles minor surgery in other body organs, with a moderate metabolic effect. The most significant finding was a continuous, statistically significant increase in muscle catabolic products. This highlights the need for nutritional awareness following periodontal/oral surgery.",
+   "summary_ar": "هدف البحث إلى دراسة تأثير استجابة الطور الحاد (Acute-phase response) والتمثيل الغذائي الجهازي بعد أخذ طعم سني (Palatal graft harvesting) باستخدام نموذج حيواني لـ 48 فأراً من ذكور (Wistar rats). أظهرت النتائج زيادة مستمرة في مؤشرات تقويض العضلات (Muscle catabolism) وفقدان الوزن بنسبة تصل إلى 13% بحلول اليوم الرابع، إلى جانب تغيرات في مستويات الإلكتروليتات (Electrolytes) والدهون.",
+   "takeaway_ar": "تشير هذه النتائج المستمدة من نموذج حيواني إلى وجود تأثير استقلابي طفيف مع تقويض عضلي بعد جراحة الفم، مما يسلط الضوء على أهمية الوعي الغذائي بعد جراحة اللثة والفم رغم الحاجة لدراسات بشرية لتأكيد ذلك.",
+   "title_ar": "التغيرات في التمثيل الغذائي (Metabolism) بعد جراحة الفم في الفئران: دعوة للوعي الغذائي",
+   "doi": "10.17219/dmp/214688",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43196297/"
+  },
+  {
+   "pmid": "43196016",
+   "title": "Diagnostic accuracy and clinical readiness of deep learning for periodontal bone-loss detection and staging on two-dimensional dental radiographs: A systematic review and meta-analysis",
+   "journal": "Journal of clinical and experimental dentistry",
+   "pub_date": "2026-11",
+   "authors": "Yadalam PK, Ardila CM",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The current body of evidence demonstrates fair to good discriminatory power for AI-based diagnosis of periodontal bone loss. The absence of sufficient external validation and blinding, in addition to insufficient numbers of test patients, preclude any determination of clinical readiness.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "الدقة التشخيصية والجاهزية السريرية للتعلم العميق للكشف عن فقدان عظام دواعم السن وتصنيفه على صور الأشعة السينية للأسنان ثنائية الأبعاد: مراجعة منهجية وتحليل تلوي",
+   "doi": "10.4317/jced.64651",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43196016/"
+  },
+  {
+   "pmid": "43196015",
+   "title": "PerioFM-Calib: A multi-task deep learning framework for high-sensitivity detection of severe radiographic bone loss on periapical radiographs with preliminary uncertainty assessment",
+   "journal": "Journal of clinical and experimental dentistry",
+   "pub_date": "2026-11",
+   "authors": "Yadalam PK, Ardila CM",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: With likelihood ratio positive (LR+) equal to 1.01, a positive result slightly increases posttest odds above the base rate of 20%; consequently, in practice, 757 false positives would be expected for every 1000 screening radiographs. This work represents an initial feasibility study, rather than a deployment-ready algorithm, due to limited training set size, lack of external validation, absence of ablation studies, selection of a…",
+   "summary_ar": "بحث هذا الإطار قدرة نموذج تعلم عميق (EfficientNet-B0) على التنبؤ بفقدان العظم الشعاعي (Radiographic Bone Loss - RBL) باستخدام صور الأشعة السينية الذروية (Periapical Radiographs) لـ 1000 صورة مقسمة للتدريب والاختبار. أظهر النموذج حساسية عالية (High Sensitivity) بلغت 96.0% للكشف عن الحالات الشديدة، لكنه عانى من نوعية (Specificity) منخفضة جداً بلغت 5.3% وانكماش في نطاق التنبؤ، مما يجعله دراسة جدوى أولية وليست خوارزمية جاهزة للاستخدام السريري.",
+   "takeaway_ar": "يمثل النموذج حالياً دراسة جدوى أولية غير جاهزة للتطبيق السريري نظراً لارتفاع معدل الإيجابيات الكاذبة وضعف النوعية، مما يستلزم مزيداً من التطوير والتحقق الخارجي.",
+   "title_ar": "PerioFM-Calib: إطار عمل للتعلم العميق (Deep Learning) متعدد المهام للكشف عالي الحساسية عن فقدان العظم الشعاعي الشديد (Severe Radiographic Bone Loss) على الصور الشعاعية الذروية (Periapical Radiographs) مع تقييم أولي لعدم اليقين (Uncertainty Assessment)",
+   "doi": "10.4317/jced.64735",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43196015/"
+  }
+ ]
+}

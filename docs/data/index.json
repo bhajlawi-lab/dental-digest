@@ -1,6 +1,11 @@
 {
  "dates": [
   {
+   "date": "2026-12-17",
+   "count": 30,
+   "demo": false
+  },
+  {
    "date": "2026-12-16",
    "count": 60,
    "demo": false
