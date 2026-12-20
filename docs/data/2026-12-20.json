@@ -1,0 +1,690 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T13:02+03:00",
+ "ai_summaries": true,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43214969",
+   "title": "Comparison of Diagnostic Accuracy of Artificial Intelligence With That of Conventional Diagnostic Methods for Root Fracture Detection: A Systematic Review and Meta-Analysis",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Patil A, Gharat MG, Talekar S et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "AI demonstrated excellent pooled diagnostic accuracy for root-fracture detection, with CBCT-based deep learning models performing best. However, substantial heterogeneity and risk-of-bias concerns temper confidence, pending larger, prospective, externally validated studies.",
+   "summary_ar": "هدفت هذه المراجعة المنهجية والتحليل التلوي إلى تقييم دقة الذكاء الاصطناعي (Artificial Intelligence) في تشخيص كسور جذور الأسنان (Root Fracture) باستخدام التصوير الشعاعي. شملت الدراسة توليفاً لثلاث عشرة دراسة ومشاركة ثلاث دراسات (تضمنت 576 سِنّاً مكسوراً و576 سِنّاً غير مكسور) في التحليل التلوي، حيث أظهرت النتائج حساسية مجمعة بلغت 0.95 وخصوصية مجمعة بلغت 0.97 مع تباين كبير.",
+   "takeaway_ar": "يُظهر الذكاء الاصطناعي (Artificial Intelligence) دقة تشخيصية ممتازة في اكتشاف كسور الجذور، وخاصة نماذج التعلم العميق (Deep Learning) المعتمدة على التصوير الطبقي المحوري المخروطي (CBCT)، إلا أن وجود تباين ومخاوف بشأن خطر التحيز يتطلب الحذر بانتظار مزيد من الدراسات المستقبلية.",
+   "title_ar": "مقارنة الدقة التشخيصية للذكاء الاصطناعي (Artificial Intelligence) مع الطرق التشخيصية التقليدية للكشف عن كسور جذور الأسنان (Root Fracture): مراجعة منهجية وتحليل تلوي (Meta-Analysis)",
+   "doi": "10.7759/cureus.119859",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214969/"
+  },
+  {
+   "pmid": "43214817",
+   "title": "From photothermal conversion to thermal-dose delivery in periodontitis: Structure-performance relationships, biological effects, and translational barriers",
+   "journal": "Materials today. Bio",
+   "pub_date": "2026-12",
+   "authors": "Dai X, Hou Y, Yang Z et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Human evidence, mainly from indocyanine green (ICG)-assisted phototherapy, supports procedural feasibility more strongly than heat-specific efficacy. We therefore propose translation-gated priorities for thermal-dose reporting, matched controls, pocket-adapted delivery, staged thermal monitoring and feedback when technically feasible, predictable clearance, and simplified manufacturing, shifting periodontal PTT toward reproducible, measurable…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "من التحويل الضوئي الحراري إلى توصيل الجرعة الحرارية (thermal-dose delivery) في التهاب دواعم السن (periodontitis): علاقات البنية بالأداء، والتأثيرات البيولوجية، وعقبات الترجمة السريرية",
+   "doi": "10.1016/j.mtbio.2026.103910",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214817/"
+  },
+  {
+   "pmid": "43214488",
+   "title": "Mechanistic Insights and Clinical Applications of Laser Technology in Modern Dentistry: A Narrative Review",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Pandya DD, Kaur H, Konakalla S et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "While clinical evidence broadly supports these applications, considerable variability in laser parameters across studies limits direct comparability and highlights the need for standardized protocols. Overall, effective laser dentistry depends on selecting appropriate wavelengths and irradiation settings based on a clear understanding of tissue interaction, tailored to each clinical objective.",
+   "summary_ar": "استعرضت هذه الدراسة آليات وتطبيقات تقنية الليزر (Laser Technology) في طب الأسنان الحديث لمعالجة تسوس الأسنان (Dental caries)، وأمراض دواعم السن (Periodontal disease)، وسطان الفم (Oral cancer). اعتمدت المراجعة على تحليل تفاعل الأنسجة مع الليزر عبر آليات ضوئية حرارية وصوتية وكيميائية وحيوية، وأظهرت النتائج فعالية الليزر في تحسين الدقة وتقليل انزعاج المريض في الإجراءات الصلبة والرخوة، رغم وجود تباين في معايير الليزر بين الدراسات.",
+   "takeaway_ar": "يعني هذا للممارسة السريرية أن اختيار الأطوال الموجية وإعدادات التشعيع المناسبة يحسن النتائج في جراحة الأنسجة الرخوة وإدارة الألم، مع ضرورة توحيد البروتوكولات العلاجية نظراً لتفاوت الأدلة المتاحة.",
+   "title_ar": "الرؤى الآلية والبي التطبيقية السريرية لتقنية الليزر في طب الأسنان الحديث: مراجعة سردية (Narrative Review)",
+   "doi": "10.7759/cureus.119865",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214488/"
+  },
+  {
+   "pmid": "43213986",
+   "title": "Diet-Oral Microbiome-Metabolite Interactions in Periodontal Health and Disease: Mechanisms, Evidence and Therapeutic Perspectives",
+   "journal": "International journal of dentistry",
+   "pub_date": "2026-12",
+   "authors": "David K, Nayak SU, Shetty MK et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Collectively, these findings support a transition from a pathogen-centred model of periodontal nutrition towards an ecological, metabolite-centred framework in which diet influences microbial function, metabolite availability and host immunometabolism. Future research should integrate dietary assessment with metagenomics, metabolomics, longitudinal periodontal phenotyping and artificial intelligence (AI) to develop precision nutritional…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "التفاعلات بين النظام الغذائي وميكروبيوم الفم والمستقلبات في صحة ومرض دواعم السن: الآليات والأدلة والمنظورات العلاجية",
+   "doi": "10.1155/ijod/6363153",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213986/"
+  },
+  {
+   "pmid": "43213636",
+   "title": "Investigation of the Impact of the Mediterranean Diet on Periodontal Health Status: A Narrative Review",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2026-04",
+   "authors": "Fytros F, Zisis V, Papadopoulos P et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Current evidence supports a beneficial association between MD adherence and periodontal health, mediated through anti-inflammatory, antioxidant, and microbiome-stabilizing mechanisms. Further standardized longitudinal and interventional studies are needed to confirm causality and refine nutritional strategies for periodontal disease prevention and management.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "تحقيق في تأثير حمية البحر الأبيض المتوسط (Mediterranean Diet) على حالة صحة دواعم السن: مراجعة سردية",
+   "doi": "10.3390/oral6020039",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213636/"
+  },
+  {
+   "pmid": "43213592",
+   "title": "Ferroptosis and Periodontal Tissue Destruction: What We Currently Know",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2026-02",
+   "authors": "Mauriello L, Trapanese G, Pezzella V et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: Ferroptosis represents a crucial mechanism in periodontal tissue destruction through not yet completely understood. Understanding these molecular pathways could be the key to developing new therapeutic strategies for periodontal treatment.",
+   "summary_ar": "استهدفت هذه المراجعة السردية تلخيص دور الاستماتة الحديدية في تدمير الأنسجة اللثوية بناءً على تحليل الدراسات المتاحة. أظهرت النتائج أن تنشيط الاستماتة الحديدية في خلايا الأربطة السنية (periodontal ligament fibroblasts) والخلايا الجذعية والأنسجة اللثوية يرتبط بزيادة الإجهاد التأكسدي (oxidative stress) وتراكم الحديد. كما لوحظ أن إعطاء مثبطات الاستماتة الحديدية مثل الفيروستاتين-1 (Ferrostatin-1) أو مضادات الأكسدة ساهم في تقليل الالتهاب وفقدان العظم السنخي (alveolar bone loss) في النماذج الحيوانية.",
+   "takeaway_ar": "تشير الأدلة المحدودة إلى أن استهداف الاستماتة الحديدية قد يوفر استراتيجيات علاجية جديدة لالتهاب الأنسجة اللثوية (periodontitis)، إلا أن الأمر يتطلب مزيداً من الدراسات السريرية لتأكيد فعاليته وسلامته.",
+   "title_ar": "الاستماتة الحديدية (Ferroptosis) وتدمير الأنسجة اللثوية: ما نعرفه حالياً",
+   "doi": "10.3390/oral6010023",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213592/"
+  },
+  {
+   "pmid": "43213591",
+   "title": "Rheumatoid Arthritis and Periodontitis: Shared Pathogenic Mechanisms and Clinical Implications: A Narrative Review",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2026-04",
+   "authors": "Stoupi M, Telopoulou M, Zisis V et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The relationship between RA and periodontitis appears to be bidirectional and the recognition of this interaction supports closer collaboration between rheumatologists and dental professionals. Future studies are required to clarify causality and determine whether management strategies can influence patient outcomes.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "التهاب المفاصل الروماتويدي (Rheumatoid Arthritis) والتهاب دواعم السن: آليات إمراضية مشتركة وتداعيات سريرية: مراجعة سردية",
+   "doi": "10.3390/oral6020040",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213591/"
+  },
+  {
+   "pmid": "43213568",
+   "title": "Radiotherapy-Related Oral Complications and Management in Head and Neck Cancer Patients: An Updated Literature Review with Clinical Guidelines",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2026-03",
+   "authors": "Al-Kubaisi AA, Khalaf SA, Abbood RS et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "medicine",
+     "label": "طب وأمراض الفم"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "An integrated, collaborative, multidisciplinary approach to managing these patients should be implemented to reduce these toxicities and their impact on patients' vitality and quality of life. This review discusses the main oral complications of radiotherapy in patients with head and neck cancers and summarizes the updated management approaches for these complications.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "المضاعفات الفموية المرتبطة بالعلاج الإشعاعي وإدارتها لدى مرضى سرطان الرأس والرقبة: مراجعة أدبيات محدثة مع إرشادات سريرية",
+   "doi": "10.3390/oral6020032",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213568/"
+  },
+  {
+   "pmid": "43213560",
+   "title": "Clear Aligners and Photobiomodulation: Critical Review of Clinical Evidence",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2026-05",
+   "authors": "Al Matani N, Qutieshat A",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "No high-quality randomized clinical evidence currently supports the clinical effectiveness or routine use of PBM in clear aligner orthodontics. At present, PBM should be regarded as an investigational adjunct rather than an established clinical recommendation, pending larger and better-designed trials with standardised device-specific protocols, objective adherence measures, movement-specific analyses, and longer follow-up for safety and patient…",
+   "summary_ar": "بحثتي هذه المراجعة الأدلة السريرية المتعلقة باستخدام العلاج الضوئي الحيوي (Photobiomodulation - PBM) كعامل مساعد لعلاج التقويم الشفاف. شملت الدراسة تحليلاً نوعياً لثماني دراسات سريرية ذات تصاميم مختلفة ومتجانسة بحد ذاتها، قيّمت كفاءة العلاج والوقت المستغرق. أظهرت النتائج أن التحسّن الملاحظ في مدة العلاج يصعب عزمه إلى العلاج الضوئي الحيوي (PBM) وحده نظراً لترافقه مع تقصير فترات تغيير القوالب والمتابعة الدقيقة.",
+   "takeaway_ar": "يُعد العلاج الضوئي الحيوي (Photobiomodulation - PBM) حالياً وسيلة تجريبية وليست معياراً علاجياً مثبتاً في تقويم الأسنان الشفاف، نظراً لضعف الأدلة وقصرها وعدم وجود تجارب عشوائية محكمة.",
+   "title_ar": "التقويم الشفاف (Clear Aligners) والعلاج الضوئي الحيوي (Photobiomodulation): مراجعة نقدية للأدلة السريرية",
+   "doi": "10.3390/oral6030055",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213560/"
+  },
+  {
+   "pmid": "43213545",
+   "title": "Clinical Evaluation of Adjunctive Nd:YAG or Diode Laser Application for Non-Surgical Periodontal Therapy: A Systematic Review with Meta-Analysis",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2026-05",
+   "authors": "Strappa EM, Gemelli C, Roncati M et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: Within the limitations of the available evidence, adjunctive diode and Nd:YAG laser therapy does not demonstrate consistent statistically significant differences compared to SRP alone in non-surgical periodontal treatment. While a potential adjunctive effect may be observed under specific clinical conditions, particularly in deeper pockets, current evidence is insufficient to support its superiority.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "التقييم السريري لتطبيق ليزر النيوديميوم ياغ (Nd:YAG) أو ليزر الصمام الثنائي (Diode Laser) كعلاج مساعد لمرض دواعم السن غير الجراحي: مراجعة منهجية مع تحليل تلوي",
+   "doi": "10.3390/oral6030061",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213545/"
+  },
+  {
+   "pmid": "43213544",
+   "title": "Dental and Periodontal Alterations Associated with the Use of the Interproximal Reduction Technique: A Systematic Review",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2026-03",
+   "authors": "Lara Espinosa LA, Checa Caratachea XA, González-Aragón Pineda ÁE et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: Based on the available evidence from the last decade, IPR appears to be a clinically safe orthodontic procedure when performed with proper technique, adequate case selection, and appropriate finishing protocols. However, heterogeneity among study designs highlights the need for further well-designed clinical studies to strengthen the evidence base.",
+   "summary_ar": "هدفت هذه المراجعة المنهجية إلى تحديث الأدلة خلال العقد الأخير حول الآثار الأسنانية واللثوية المرتبطة بتقنية تقليل المسافات بين الأسنان (Interproximal Reduction - IPR). شملت الدراسة 12 بحثاً نُشِرَت بين يناير 2015 وليوليو 2025. أظهرت النتائج أن استخدام هذه التقنية بشكل صحيح لا ينتج عنه آثار سلبية، ولا ترتبط بزيادة خطر تسوس الأسنان (Caries)، أو تغيرات في تكوين ميناء الأسنان (Enamel)، أو فقدان الارتباط السريري (Clinical attachment loss)، مع ملاحظة تغيرات مؤقتة في خشونة السطح وزيادة طفيفة في درجة حرارة اللب (Pulp temperature).",
+   "takeaway_ar": "تعد تقنية تقليل المسافات بين الأسنان (IPR) إجراءً آمناً سريرياً عند تطبيقها بتقنية صحيحة واختيار دقيق للحالات مع بروتوكولات التشطيب المناسبة، إلا أن تباين تصاميم الدراسات يستدعي إجراء أبحاث سريرية إضافية لتعزيز قوة الأدلة.",
+   "title_ar": "التغيرات الأسنانية (Dental) واللثوية (Periodontal) المرتبطة باستخدام تقنية تقليل المسافات بين الأسنان (Interproximal Reduction - IPR): مراجعة منهجية (Systematic Review)",
+   "doi": "10.3390/oral6020027",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213544/"
+  },
+  {
+   "pmid": "43213536",
+   "title": "The Microbiome as a Mediator Between Biocompatibility and Inflammation in the Soft Periodontal and Peri-Implant Tissues of the Diabetic Patient: A Systematic Review",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2026-03",
+   "authors": "Chioasca T, Deacu S, Gheorghe E et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The oral microbiome may be involved in inflammatory activity and biocompatibility at the tissue-implant interface in diabetic patients. A better understanding of host-microbe-material interactions may support risk assessment and help inform future personalized management strategies, such as targeted antimicrobial approaches, probiotic modulation, and biomaterial surface optimization, although these implications should be interpreted cautiously…",
+   "summary_ar": "هدفت هذه المراجعة المنهجية لتقييم العلاقة بين مجتمعات الفم الميكروبية (Oral microbiome) والتوافق الحيوي للمواد الحيوية والتغيرات الالتهابية لدى مرضى السكري المعتمدين على الإنسولين. شملت الدراسة 25 بحثاً استُرجعت من قواعد بيانات (PubMed) و(Scopus)، وأظهرت النتائج أن مجموعات مرضى السكري تتميز بتغيرات ميكروبية تتضمن ارتفاع أنواع البكتيريا المسببة لأمراض اللثة (Periopathogenic species)، وانخفاض التنوع الميكروبي، وزيادة التسلل الالتهابي وتعبير السيتوكينات (Cytokines)، مما يشير إلى ارتباط التموضع الميكروبي المرتبط بالسكري بزيادة التغيرات الالتهابية حول الغرسات (Peri-implant inflammation).",
+   "takeaway_ar": "قد يشارك المجتمع الميكروبي الفموي في النشاط الالتهابي والتوافق الحيوي عند واجهة النسيج والزرعة لدى مرضى السكري، ولكن يجب تفسير هذه الدلالات بحذر نظراً للطبيعة الرصديّة والمتجانسة للأدلة المتاحة.",
+   "title_ar": "المجتمع الميكروبي (Microbiome) كوسيط بين التوافق الحيوي (Biocompatibility) والالتهاب في الأنسجة اللثوية وحول الزرع (Peri-implant) لدى مرضى السكري: مراجعة منهجية",
+   "doi": "10.3390/oral6020036",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213536/"
+  },
+  {
+   "pmid": "43213514",
+   "title": "Infective Endocarditis, Antibiotic Resistance and Dentistry: Clinical and Medico-Legal Aspects",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2026-02",
+   "authors": "Sciarra FM, Caivano G, Di Vita E et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Dentistry plays a strategic preventive role in IE and AMR primarily through periodontal inflammation control, asepsis, and prudent antibiotic use. From a medico-legal standpoint, professional liability should be assessed on a process-based standard (risk assessment, adherence to updated guidelines, causal local treatment, informed consent, and traceable follow-up) rather than on outcome-driven hindsight.",
+   "summary_ar": "استهدفت هذه المراجعة السردية تحليل الأدبيات الحديثة حول دور إجراءات طب الأسنان مقارنة بالالتهابات الفموية اليومية في خطر الإصابة بالتهاب الشغاف الإنتاني ومقاومة المضادات الحيوية (Antimicrobial Resistance). أظهرت النتائج أن تجرثم الدم (Bacteremia) الناجم عن الأنشطة اليومية والتهاب دواعم السن (Periodontal Disease) قد يكون أكثر شيوعاً من الإجراءات الأسنان، مما يجعل الوقاية تعتمد على السيطرة على الالتهابات وتقييد الوقاية بالمضادات الحيوية (Antibiotic Prophylaxis) للحالات عالية Risiko فقط وفقاً للإرشادات المحدثة.",
+   "takeaway_ar": "تشير الدراسة إلى ضرورة التركيز على علاج اللثة والالتزام بالإرشادات لتجنب الاستخدام المفرط للمضادات الحيوية، مع ضرورة تقييم المسؤولية المهنية بناءً على المعايير المتبعة وليس على النتائج وحدها، مع الأخذ في الاعتبار طبيعة الدراسة كعرض سردي.",
+   "title_ar": "التهاب الشغاف الإنتاني (Infective Endocarditis)، مقاومة المضادات الحيوية (Antibiotic Resistance)، وطب الأسنان: الجوانب السريرية والطبية القانونية",
+   "doi": "10.3390/oral6010020",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213514/"
+  },
+  {
+   "pmid": "43213481",
+   "title": "Impact of Oral and Gut Microbiota Dysbiosis in Patients with Multiple Myeloma and Hematological Malignancies: A Narrative Review",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2025-12",
+   "authors": "Belmonte A, Leanza Y, Polizzi A et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "general",
+     "label": "عام"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Understanding these complex interactions could lead to novel diagnostic and therapeutic approaches, ultimately improving patient outcomes. This review aims to provide clinicians and researchers with a comprehensive overview of current knowledge and future perspectives on the role of oral and gut microbiota in the context of hematological malignancies.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "تأثير خلل التنسج الميكروبي (dysbiosis) في الفم والأمعاء لدى مرضى الورم النخاعي المتعدد (Multiple Myeloma) والأورام الخبيثة الدموية: مراجعة سردية",
+   "doi": "10.3390/oral5040101",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213481/"
+  },
+  {
+   "pmid": "43216854",
+   "title": "Dental rehabilitation following microvascular mandibular reconstruction using vascularized free bone flaps: a retrospective study",
+   "journal": "International journal of oral and maxillofacial surgery",
+   "pub_date": "2026-12",
+   "authors": "Wang CW, Gao M, Yu Y et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "prosth",
+     "label": "تعويضات"
+    },
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In conclusion, dental rehabilitation outcomes are associated with lesion pathology, flap type, and intraoral conditions. Both implant-retained dentures and removable dentures can achieve good outcomes when used within their respective clinical indications.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "التعويضات السنية بعد إعادة بناء الفك السفلي بالتروية المجهرية باستخدام السدائل العظمية الحرة المُروىَّة بالدم: دراسة استرجاعية",
+   "doi": "10.1016/j.ijom.2026.12.007",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216854/"
+  },
+  {
+   "pmid": "43216254",
+   "title": "Intraoral Radiography Provides Higher Inter-Rater Agreement Than Regional Skull Radiography for the Assessment of Periodontal, Endodontic, and Anatomic Findings in Dogs",
+   "journal": "Journal of veterinary dentistry",
+   "pub_date": "2026-12",
+   "authors": "Hunecke J, Meyer-Lindenberg A, Mayer C",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "However, IOR provides greater diagnostic precision and reproducibility. Although RSR may serve as a temporary alternative to obtain a minimum amount of information, it cannot replace IOR as the established diagnostic standard in veterinary dentistry.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "التصوير الشعاعي داخل الفم يوفر توافقاً أعلى بين المقيمين مقارنة بالتصوير الشعاعي الإقليمي للجمجمة لتقييم النتائج حول دواعم السن، واللب، والتشريح في الكلاب",
+   "doi": "10.1177/08987564261510934",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216254/"
+  },
+  {
+   "pmid": "43215683",
+   "title": "Abstract Supplement: Public Health",
+   "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+   "pub_date": "2026-12",
+   "authors": "Okereke PU, Okereke W, Umeh CV et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Our findings establish poor oral health as a primary MRF. We propose a \"Double-Hit\" model where systemic inflammation and sensory deprivation act as the drivers. These results mandate a paradigm shift toward \"Oral-Neurology\" integration, positioning dental intervention as a frontline strategy in the global dementia prevention framework.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "ملحق الملخصات: الصحة العامة",
+   "doi": "10.1002/alz71970_004347",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43215683/"
+  },
+  {
+   "pmid": "43215096",
+   "title": "Finite element analysis of sandwich-structured dental implants Based on honeycomb porous core design",
+   "journal": "Computer methods in biomechanics and biomedical engineering",
+   "pub_date": "2026-12",
+   "authors": "Zhang J, Li Y, Hu F et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The solid control showed 2529 µε cancellous octahedral shear strain, within Frost's favorable remodeling range (1500-3000 µε); the 62% hexagonal core reached 3009 µε, approaching overload. The hexagonal core performed best overall.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "تحليل العناصر المحدودة (finite element analysis) لزرعات الأسنان ذات الهيكل السدوي بناءً على تصميم النلب المسامي قرص العسل",
+   "doi": "10.1080/10255842.2026.2778698",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43215096/"
+  },
+  {
+   "pmid": "43215081",
+   "title": "Increased gingival aldose reductase and MMP-3 expression, oxidative stress, and altered alveolar bone microarchitecture in type 2 diabetic mice without induced periodontitis",
+   "journal": "Journal of diabetes investigation",
+   "pub_date": "2026-12",
+   "authors": "Hayashi A, Kojima K, Kondo S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "db/db mice exhibited periodontal molecular and structural alterations characterized by increased AR and MMP-3 expression, mild inflammatory changes, increased oxidative stress, and altered alveolar bone microarchitecture in the absence of experimentally induced periodontitis. The inhibitory effects of fidarestat in vitro suggest that AR-related pathways may contribute to these diabetes-associated periodontal alterations.",
+   "summary_ar": "هدفت الدراسة إلى بحث ما إذا كان مرض السكري يرتبط بتغيرات جزيئية وهيكلية في أنسجة دواعم السن (periodontal tissues) في غياب التهاب دواعم السن المستحث، وذلك عبر تحليل أنسجة اللثة (gingival tissues) لفئران (db/db mice) وخلايا ليفية لثوية بشرية (human gingival fibroblasts) تحت ظروف سكر مرتفع مع استخدام مثبط إنزيم ألدوز ريداكتيز (AR inhibitor). أظهرت النتائج زيادة في تعبير بروتين (MMP-3) والإجهاد التأكسدي وتغيرات في البنية الدقيقة لعظم السنخ لدى الفئران المصابة بالسكري، بينما أدى تثبيط إنزيم ألدوز ريداكتيز في المختبر إلى تقليل هذه التغيرات المرتبطة بارض السكر.",
+   "takeaway_ar": "تشير هذه النتائج المخبرية إلى أن مسارات إنزيم ألدوز ريداكتيز قد تسهم في التغيرات المرضية في دواعم السن المرتبطة بالسكري، مما يتطلب المزيد من الدراسات السريرية لتأكيد هذه الآثار.",
+   "title_ar": "زيادة تعبير إنزيم ألدوز ريداكتيز (aldose reductase) وميلوبروكسيداز أو MMP-3، والإجهاد التأكسدي (oxidative stress)، وتغير البنية الدقيقة لعظم السنخ (alveolar bone microarchitecture) في فئران المصابة بالسكري من النوع الثاني دون التهاب دواعم السن المستحث",
+   "doi": "10.1111/jdi.70508",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43215081/"
+  },
+  {
+   "pmid": "43214924",
+   "title": "Agreement Between Pre- and Post-extraction Cone-Beam Computed Tomography Linear Measurements of Socket Walls for Immediate Implant Planning: An In Vitro Pilot Study",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Baaklini N, Cordahi J, Zisis V et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In this in vitro pilot study, pre-extraction CBCT measurements of socket-wall thickness and crestal bone level showed close agreement with post-extraction measurements of the same sites. Because the comparator was CBCT itself, absolute accuracy could not be established. These preliminary findings may support presurgical CBCT assessment for immediate implant planning but require confirmation in adequately powered studies with an independent…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "التوافق بين القياسات الخطية بالتصوير المقطعي المحوسب المخي (Cone-Beam Computed Tomography) قبل وبعد قلع الأسنان لجدران الساخن لتخطيط الزرع الفوري: دراسة تجريبية مخبرية",
+   "doi": "10.7759/cureus.119893",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214924/"
+  },
+  {
+   "pmid": "43214798",
+   "title": "Site-specific effects of single-dose LPS injection on alveolar bone loss and survival in a rat periodontitis model: An exploratory study",
+   "journal": "Journal of oral biology and craniofacial research",
+   "pub_date": "2026-12",
+   "authors": "Idrus E, Sastradipura DFS, Nathania L et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Under these exploratory single-dose conditions, alveolar bone outcomes and survival varied markedly by anatomical site and LPS dose. While these preliminary findings underscore the importance of anatomical site in model design, larger studies with formal paired analyses and direct systemic assessments are needed before standardized protocols can be recommended.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "التأثيرات الخاصة بالموقع لحقن عديد السكاريد الشحمي (LPS) بجرعة واحدة على فقدان العظم السنخي والبقاء في نموذج التهاب دواعم السن في الفئران: دراسة استكشافية",
+   "doi": "10.1016/j.jobcr.2026.101593",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214798/"
+  },
+  {
+   "pmid": "43214562",
+   "title": "CORRECTION: Design and Characterization of a Biodegradable Double-Layer Scaffold Aimed at Periodontal Tissue-Engineering Applications",
+   "journal": "Journal of tissue engineering and regenerative medicine",
+   "pub_date": "2026-12",
+   "authors": "",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "[This corrects the article DOI: 10.1002/term.1816.].",
+   "summary_ar": "يمثل هذا النص تصحيحاً لمقالة منشورة مسبقاً تتعلق بتصميم وتوصيف سقالة قابلة للتحلل الحيوي ذات طبقتين لتطبيقات هندسة أنسجة دواعم السن. لم يتضمن الملخص تفاصيل إضافية حول المنهج العلمي أو العينة أو النتائج العددية.",
+   "takeaway_ar": "يُرجى الرجوع إلى المقالة الأصلية المصححة للاطلاع على التفاصيل الدقيقة، مع ضرورة الحذر في تطبيق نتائج الدراسات المخبرية على الممارسة السريرية دون أدلة سريرية كافية.",
+   "title_ar": "تصحيح: تصميم وتوصيف سقالة قابلة للتحلل الحيوي ذات طبقتين (Biodegradable Double-Layer Scaffold) تهدف لتطبيقات هندسة أنسجة دواعم السن (Periodontal Tissue-Engineering)",
+   "doi": "10.1155/term/9781624",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214562/"
+  },
+  {
+   "pmid": "43214493",
+   "title": "Effect of different restorative systems and materials on survival of endodontically treated anterior and posterior teeth: a systematic review",
+   "journal": "Biomaterial investigations in dentistry",
+   "pub_date": "2026-12",
+   "authors": "Nianios A, Tournavitis A, Theocharidou A et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Both direct and indirect restorative systems can be used for the restoration of anterior ETT. However, the findings of this study suggest higher survival rates for posterior ETT restored with posts and crowns than for direct restorations without posts.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "تأثير الأنظمة والمواد الترميمية المختلفة على بقاء الأسنان الأمامية والخلفية المعالجة لبياً: مراجعة منهجية",
+   "doi": "10.2340/biid.v13.47344",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214493/"
+  },
+  {
+   "pmid": "43214244",
+   "title": "Perceptions, Challenges, and Awareness of Bodybuilders About Oral Health: A Cross-Sectional Study of a Jordanian Population",
+   "journal": "International journal of dentistry",
+   "pub_date": "2026-12",
+   "authors": "Alnawasreh A, Besbes A",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Jordanian bodybuilders may face oral health problems in relation with their dietary and lifestyle practices. Preventive awareness and regular dental visits are highly recommended.",
+   "summary_ar": "هدفت هذه الدراسة إلى تقييم تصورات وتحديات صحة الفم المرتبطة بالتمارين والنظام الغذائي وعادات نمط الحياة لدى لاعبي بناء الأجسام (Bodybuilders) في الأردن. شملت الدراسة استبياناً تم توزيع مراكزه في ثلاثة أقاليم أردنية وبلغ عدد المشاركين فيه 385 فرداً بالغاً. أظهرت النتائج أن معظم المشاركين يتبعون حميات غذائية عالية البروتين ويستخدمون المكملات الغذائية، بينما بلغت نسبة من يعانون من تسوس الأسنان (Dental caries) المشخص من قبل طبيب الأسنان 39.4% ومشاكل دواعم السن (Periodontal problems) 31%.",
+   "takeaway_ar": "قد يواجه لاعبو بناء الأجسام مشاكل في صحة الفم مرتبطة بنظامهم الغذائي ونمط حياتهم، مما يبرز أهمية رفع الوعي الوقائي والانتظام في زيارات عيادة الأسنان، مع ضرورة الحذر نظراً لاعتماد الدراسة على بيانات الاستبيان الذاتي.",
+   "title_ar": "التصورات، والتحديات، والوعي بصحة الفم لدى لاعبي بناء الأجسام (Bodybuilders): دراسة مقطعية (Cross-Sectional Study) لعينة في الأردن",
+   "doi": "10.1155/ijod/3033330",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43214244/"
+  },
+  {
+   "pmid": "43213722",
+   "title": "Safety and efficacy of photothermal surgical laser disinfection in periodontal therapy in vitro",
+   "journal": "Frontiers in cellular and infection microbiology",
+   "pub_date": "2026-12",
+   "authors": "Pan C, Kiran A, Amin M et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This in vitro study noted laser photodisinfection was safe and effective against common periodontal pathogens. Future studies should examine dysbiotic polymicrobial biofilms in both planktonic and biofilm formats. While the parameters noted a safe range of operation, further studies on balance of degree of disinfection versus cellular damage in adjacent tissues should be further investigated in controlled human studies. It is prudent to…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "سلامة وفعالية تطهير الجراحة الضوئية الحرارية بالليزر في علاج دواعم السن مخبرياً (in vitro)",
+   "doi": "10.3389/fcimb.2026.1915199",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213722/"
+  },
+  {
+   "pmid": "43213696",
+   "title": "Expression of miR141-3p, 146a-5p, and 148-3p in Periodontal Disease",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2026-02",
+   "authors": "Arámbula Meraz E, Ross Orozco A, Ramírez Álvarez M et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: The findings demonstrate altered expression of miR-146a-5p and coordinated regulation of miR-141-3p, miR-146a-5p, and miR-148b-3p in periodontal disease. These results support the concept that miRNAs act within regulatory networks rather than as isolated markers and contribute to a more nuanced understanding of miRNA-mediated regulation in periodontal inflammation.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.3390/oral6010024",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213696/"
+  },
+  {
+   "pmid": "43213676",
+   "title": "A Co-Design Approach to Developing a Hydrogel-Based Diagnostic Tool for Periodontal Disease: Perspectives from Healthcare Professionals",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2025-11",
+   "authors": "Mensah A, McMullan L, Maguire L et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The co-design process revealed that there is a need for the novel biofluid sampling device. Suggestions from the participants helped improve an early internal Target Product Profile and bring the device closer to clinical requirements and expectations.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.3390/oral5040095",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213676/"
+  },
+  {
+   "pmid": "43213673",
+   "title": "Assessing How CBCT Image Quality Influences Diagnostic Evaluability of Periodontal Bone: Establishing Human Baselines for AI Training (In Vitro Study)",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2026-03",
+   "authors": "Moncher M, Zimprich V, von See J et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "These findings demonstrate that image quality is a critical determinant of measurement reliability and examiner-dependent interpretation. From both a clinical and AI-development perspective, maintaining adequate CBCT resolution may contribute to more consistent measurement behavior and more reliable training datasets.",
+   "summary_ar": "هدفت الدراسة إلى تقييم تأثير تدهور جودة صور التصوير الطبقي المحوسب مخروطي الحزم (CBCT) على دقة وموثوقية قياسات مستوى عظام دواعم السن (Periodontal bone). استُخدمت مجموعة بيانات مجهولة الهوية شملت سناً سليماً وسناً يعاني من فقدان عظمي، حيث خضعت الصور لتدهور منهجي عبر تكبير حجم البكسل الحجمي (Voxel) ومحاكاة التغبيش؛ وقام ستة أطباء أسنان بإجراء قياسات خطية مستقلة. أظهرت النتائج أن تدهور جودة الصور أدى إلى فروق ذات دلالة إحصائية في قياسات مستوى العظم، وانخفاض ملحوظ في الموثوقية بين الفاحصين (Inter-examiner reliability) مع التكبير الواضح وخاصة في الأسنان المصابة.",
+   "takeaway_ar": "تُظهر هذه الدراسة المخبرية أن الحفاظ على دقة صور التصوير الطبقي المحوسب مخروطي الحزم (CBCT) يُمثل محفزاً أساسياً لموثوقية القياسات ودقتها، مما يبرز الحاجة لمعايير جودة موحدة للصور عند استخدامها سريرياً أو لتدريب أنظمة الذكاء الاصطناعي.",
+   "title_ar": "تقييم تأثير جودة صور التصوير الطبقي المحوسب مخروطي الحزم (Cone-beam computed tomography - CBCT) على قابلية تقييم التشخيص لعظام دواعم السن: وضع خطوط أساس بشرية لتدريب الذكاء الاصطناعي (دراسة مخبرية)",
+   "doi": "10.3390/oral6020035",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213673/"
+  },
+  {
+   "pmid": "43213665",
+   "title": "Two-Year Outcomes of Tissue-Level and Bone-Level Two-Piece Zirconia Implants: A Case Series",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2025-12",
+   "authors": "Žarković Gjurin S, Povšič K, Kobe T et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: Over a short observation period, two-piece zirconia implants with tissue-level platforms appeared to demonstrate superior marginal tissue stability. Further, larger-scale controlled studies are required to confirm these preliminary observations.",
+   "summary_ar": "هدف البحث إلى تقييم ثبات وتغيرات العظم المحيط بغرسات الزركونيا ذات القطعتين بمستويات عظمية (BL) ونسيجية (TL) لدى 13 غرسة وضعت لـ 11 مريضاً. أظهرت النتائج ثباتاً عالياً للغرسات في المجموعتين مع قيم معامل ثبات الغرسة (ISQ)، بينما كان الفقد في العظم المحيط (MBL) بعد عامين أكبر حول غرسات مستوى العظم (بمتوسط 0.46 مم) مقارنة بغرسات مستوى الأنسجة (بمتوسط 0.2 مم).",
+   "takeaway_ar": "تشير الملاحظات الأولية إلى تفوق محتمل لمستوى الأنسجة في الاستقرار النسجي، ولكن يلزم إجراء دراسات واسعة النطاق لتأكيد ذلك.",
+   "title_ar": "النتائج لمدة عامين لغرسات الزركونيا (Zirconia Implants) ذات القطعتين على مستوى العظم وعلى مستوى الأنسجة: سلسلة حالات",
+   "doi": "10.3390/oral6010001",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213665/"
+  },
+  {
+   "pmid": "43213664",
+   "title": "Oral Health, Periodontal Status, and Cognitive Function in Middle-Aged and Older Adults: A Cross-Sectional Analytical Pilot Study",
+   "journal": "Oral (Basel, Switzerland)",
+   "pub_date": "2026-01",
+   "authors": "Cruz-Fierro N, de la Garza-Ramos MA, Sáenz-Rangel S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Age and frailty indicators, rather than bacterial presence alone, were associated with reduced cognitive performance in this pilot sample. Although no microbiological differences were observed, the findings highlight the need for larger analytical studies incorporating quantitative bacterial load and additional confounders to better understand the oral-systemic-cognitive interactions.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.3390/oral6010009",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213664/"
+  }
+ ]
+}
