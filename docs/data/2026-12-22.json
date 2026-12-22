@@ -1,0 +1,702 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T14:20+03:00",
+ "ai_summaries": true,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43224326",
+   "title": "The effect of asthma and its medication on dental caries in children: a systematic review and meta-analysis",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Tefera AT, Moges AM, Abate BJ et al.",
+   "study_type": "تحليل تجميعي",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Asthma medication use was associated with dental caries, although the findings should be interpreted cautiously given the variability among the studies included. These findings highlight the importance of considering oral health in patients receiving long-term asthma treatment and support appropriate preventive dental care alongside asthma management.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-10078-y",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224326/"
+  },
+  {
+   "pmid": "43224307",
+   "title": "Impact of consanguinity on dental and craniofacial genetic disorders: a systematic review",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Lawate SS, Kulloli A, Shetty S et al.",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "general",
+     "label": "عام"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "There is evidence that consanguinity are frequently associated with dental and craniofacial anomalies, but the evidence varies in strength among populations. Evidence relating specifically to endogamy was limited. These findings emphasize the importance of early diagnosis, genetic counselling and public health interventions in high-risk groups, and highlight the need for standardized genetically informed future research.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-10041-x",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224307/"
+  },
+  {
+   "pmid": "43224300",
+   "title": "The association of periodontitis, maternal obesity with adverse pregnancy outcomes: a systematic review",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Hassan A, Khurram J, Rahim A et al.",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This review suggests that periodontitis, particularly when combined with maternal obesity, may increase the risk of adverse pregnancy outcomes. The findings suggest that oral health assessment and weight management may be important considerations during prenatal care; however, further prospective studies are required before definitive clinical recommendations can be made.",
+   "summary_ar": "دَرست هذه المراجعة المنهجية، التي شملت 6 دراسات رصدية، العلاقة بين التهاب الأنسجة الداعمة وسمنة الأمهات ونتائج الحمل السلبية. أظهرت غالبية الدراسات ارتباطاً بين التهاب الأنسجة الداعمة ومضاعفات الحمل مثل الولادة المبكرة (Preterm birth)، وانخفاض وزن النيّر (Low birth weight)، ومقدمات التفسم الحملي (Preeclampsia)، مع وجود مؤشرات على تأثير مجتمع يضاعف هذه المخاطر.",
+   "takeaway_ar": "تشير النتائج إلى أن تقييم صحة الفم وإدارة الوزن قد يكونان مهمين أثناء الرعاية قبل الولادة لتقليل مخاطر الحمل، إلا أن هناك حاجة لمزيد من الدراسات المستقبلية قبل تقديم توصيات سريرية حاسمة.",
+   "title_ar": "ارتباط التهاب الأنسجة الداعمة للأسنان (Periodontitis) وسمنة الأمهات (Maternal obesity) بنتائج الحمل السلبية: مراجعة منهجية",
+   "doi": "10.1186/s12903-026-09778-2",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224300/"
+  },
+  {
+   "pmid": "43224598",
+   "title": "Enamel Remineralization and Discoloration Using Different Silver Fluoride Therapies in Primary Teeth With and Without Potassium Iodide",
+   "journal": "Journal of dentistry for children (Chicago, Ill.)",
+   "pub_date": "2026-09",
+   "authors": "Machado JDR, Ribeiro JF, Maske TT et al.",
+   "study_type": "تجربة عشوائية مضبوطة",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The additional step of KI application after silver fluoride solutions is unnecessary, as it does not reduce the enamel discoloration. The direct extrapolation to clinical practice should be made with caution.",
+   "summary_ar": "هدفت هذه الدراسة المختبرية المقارنة إلى تقييم قدرة إعادة المعدنة والتغير اللوني للآفات النخرية الأولية في الأسنان اللبنية باستخدام نوعين من محاليل فلوريد الفضة (AgF)، وهما فلوريد الفضة الأمونياكي (Silver Diammine Fluoride - SDF) وفلوريد الفضة (AgF)، مع أو بدون تطبيق يوديد البوتاسيوم (KI) على ثلاثين عينة من مينا الأسنان. أظهرت النتائج زيادة معنوية في صلابة السطح الدقيقة (Surface Microhardness - SMH) لجميع المجموعات المعالجة مقارنة بالمجموعة الضابطة، بينما لم يُظهر استخدام يوديد البوتاسيوم أي تقليل في التغير اللوني.",
+   "takeaway_ar": "يُعد فلوريد الفضة فعالاً مثل فلوريد الفضة الأمونياكي في إعادة معدنة المينا مع عدم جدوى إضافة يوديد البوتاسيوم لتقليل التغير اللوني، مع ضرورة توخي الحذر عند تطبيق هذه النتائج مخبرياً في الممارسة السريرية المباشرة.",
+   "title_ar": "إعادة معدنة المينا (Enamel Remineralization) والتغير اللوني باستخدام علاجات مختلفة من فلوريد الفضة (Silver Fluoride) في الأسنان اللبنية (Primary Teeth) مع وبدون يوديد البوتاسيوم (Potassium Iodide)",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224598/"
+  },
+  {
+   "pmid": "43224322",
+   "title": "A family-school-community-hospital closed-loop intervention for childhood caries management: a cluster-randomized controlled trial",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Zhang L, Hong W, Liu L et al.",
+   "study_type": "تجربة عشوائية مضبوطة",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The FSCH intervention was associated with substantially greater dental service utilization over 12 months, together with improvements in selected behavioral, parental, and clinical outcomes. The reduction in decayed teeth accompanied by an increase in filled teeth, without a significant change in the combined caries-experience count, suggests improved management of existing caries rather than prevention of new disease.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-09991-z",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224322/"
+  },
+  {
+   "pmid": "43225866",
+   "title": "Chlorhexidine and the oral microbiome: a critical contextual review of clinical relevance, systemic implications and evidentiary gaps",
+   "journal": "Journal of oral microbiology",
+   "pub_date": "2026-12",
+   "authors": "Àlvarez-Juste G, Arredondo A, León R et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Overall, evidence supports short-term, exposure-dependent perturbation more consistently than established long-term ecological or systemic harm. These findings support proportionate, indication-driven, short-term use of chlorhexidine as an adjunct to mechanical biofilm control, with interpretation guided by oral niche, reversibility and clinical relevance.",
+   "summary_ar": "استهدفت هذه المراجعة النقدية تقييم الأدلة المتعلقة بتأثير مطهر كلورهيكسيدين (Chlorhexidine) على المجتمع الميكروبي الفموي (oral microbiome) وظائف النترات-النتريت-أكسيد النيتريك (nitrate-nitrite-nitric oxide physiology). اعتمدت الدراسة على مراجعة سردية نقدية لتحليل تصميم الدراسات، والمكان التشريحي بالفم، وأنواع النتائج. أظهرت النتائج أن الكلورهيكسيدين يسبب تغيرات قصيرة الأمد في التركيب الميكروبي والنشاط الاختزالي للنترات، بينما تظل الأدلة على حدوث خلل مزمن في التوازن البكتيري (dysbiosis) أو أضرار جهازية طويلة الأمد محدودة.",
+   "takeaway_ar": "يدعم هذا التقييم الاستخدام قصير الأمد والموجه للكلورهيكسيدين (Chlorhexidine) كمساعد للتحكم الميكانيكي في اللويحة البكتيرية، مع ضرورة الحذر نظراً لأن معظم المخاوف المحتملة مبنية على نتائج بديلة أو دراسات قصيرة الأمد.",
+   "title_ar": "كلورهيكسيدين (Chlorhexidine) والمجتمع الميكروبي الفموي (oral microbiome): مراجعة نقدية للسياق تتعلق بالأهمية السريرية، والتداعيات الجهازية، والفجوات الإلزامية",
+   "doi": "10.1080/20002297.2026.2775216",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225866/"
+  },
+  {
+   "pmid": "43225639",
+   "title": "Hydrogen sulfide-active biointerfaces: Gasotransmitter-releasing coatings for vascular and bone-contacting implants",
+   "journal": "Materials today. Bio",
+   "pub_date": "2026-12",
+   "authors": "Park S, Kwon EJ, Cha BS et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The reviewed evidence is predominantly from in vitro and small-animal studies. Progress requires deployment and sterilization validation, local exposure assessment, long-term safety evaluation, and matched comparisons with established clinical interfaces.",
+   "summary_ar": "استعرضت هذه الدراسة المرجعية تطوير طلاءات ومواد حيوية تطلق غاز كبريتيد الهيدروجين (Hydrogen sulfide) عند الحدود الفاصلة بين الأنسجة والمادة في الغرسات الوعوعية والعظمية والسنية. تناولت الدراسة كيمياء المواد المانحة، واستراتيجيات التثبيت، والإطلاق المتحكم به، وتطبيقاتها في مكافحة الالتهاب والتكلس وتكوين الأغشية الحيوية البكتيرية (Bacterial biofilms). وأشارت النتائج إلى أن معظم الأدلة الحالية مستمدة من دراسات مخبرية وعلى الحيوانات الصغيرة، مما يتطلب المزيد من التحقق السريري.",
+   "takeaway_ar": "توفر الطلاءات المطلقة لكبريتيد الهيدروجين (Hydrogen sulfide) إمكانات واعدة لتحسين دمج الغرسات وتقليل المضاعفات، لكن الأدلة الحالية تقتصر على الدراسات المخبرية والحيوانية ولا توجد بعد تطبيقات سريرية مؤكدة.",
+   "title_ar": "الواجهات الحيوية النشطة لكبريتيد الهيدروجين (Hydrogen sulfide): الطلاءات المطلقة لناقلات الغاز (Gasotransmitter-releasing coatings) للأوعية الدموية والغرسات (Implants) المتصلة بالعظام",
+   "doi": "10.1016/j.mtbio.2026.103906",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225639/"
+  },
+  {
+   "pmid": "43225557",
+   "title": "Molecular mimicry as a potential link between periodontal and neurodegenerative disease",
+   "journal": "Frontiers in cellular and infection microbiology",
+   "pub_date": "2026-11",
+   "authors": "Leanza Y, Belmonte A, Polizzi A et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In this review, we summarize the current evidence on the immunological basis of molecular mimicry, examine the characteristics of periodontal pathogens that may support this mechanism, and discuss its possible role in the oral microbiome-brain axis and neuroinflammatory processes. We also highlight the major limitations of the available evidence and identify key research priorities needed to clarify whether molecular mimicry represents a…",
+   "summary_ar": "استعرضت هذه الدراسة المراجعة الأدلة الحالية حول احتمالية دور التشابه الجزيئي (Molecular mimicry) كآلية بيولوجية تربط بين الالتهابات المزمنة لدواعم السن والأمراض العصبية التنكسية مثل ألزهايمر (Alzheimer's disease) وباركنسون (Parkinson's disease). ناقشت الدراسة خصائص مسببات الأمراض الفموية وخاصة بكتيريا (Porphyromonas gingivalis) وعوامل ضراوتها في إحداث تفاعلات مناعية متصالبة. وأشارت النتائج إلى أن هذه العوامل قد تساهم في الالتهابات العصبية عبر محور الميكروبيوم الفموي والدماغي، مع التأكيد على وجود قيود منهجية تستدعي المزيد من البحث.",
+   "takeaway_ar": "على الرغم من وجود ارتباط محتمل بين التهاب دواعم السن (Periodontitis) والأمراض العصبية التنكسية عبر التشابه الجزيئي (Molecular mimicry)، إلا أن الأدلة الحالية لا تزال بحاجة لمزيد من التحقق ولا يمكن الاعتماد عليها لتغيير الممارسة السريرية المباشرة.",
+   "title_ar": "التشابه الجزيئي (Molecular mimicry) كصلة محتملة بين أمراض دواعم السن (Periodontitis) والأمراض العصبية التنكسية (Neurodegenerative disease)",
+   "doi": "10.3389/fcimb.2026.1942952",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225557/"
+  },
+  {
+   "pmid": "43224944",
+   "title": "Impact of Hydroxyapatite Incorporation on the Adhesive, Physicochemical, and Biological Properties of Orthodontic Materials: A Systematic Review",
+   "journal": "Journal of esthetic and restorative dentistry : official publication of the American Academy of Esthetic Dentistry ... [et al.]",
+   "pub_date": "2026-12",
+   "authors": "Nogueira IAD, Cunha HDS, Fontenele ALD et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "HAp incorporation showed formulation- and concentration-dependent effects on bonding performance, without establishing a consistent dose-response relationship or an optimal concentration. Potential biological benefits were also reported under laboratory conditions. Contributions of individual components in multicomponent formulations remain uncertain. Methodological heterogeneity, risk-of-bias concerns, and the absence of clinical studies…",
+   "summary_ar": "هدفت هذه المراجعة المنهجية لتقييم تأثير إضافة الهيدروكسي أباتيت إلى مواد ربط تقويم الأسنان (Orthodontic bonding resins) والبادئات اللاصقة على قوة الرابطة (Bond strength) والنشاط المضاد للبكتيريا وإعادة التمعدن (Remineralization). شملت الدراسة 23 بحثاً مخبرياً مقارنةً بمجموعات ضابطة خالية من الهيدروكسي أباتيت، وأظهرت النتائج أن التراكيز المنخفضة (حوالي 1-2 وزن%) حافظت على قوة الرابطة أو زادتها بينما أدت التراكيز العالية لانخفاضها، مع وجود فوائد بيولوجية محتملة ونتائج أولية لإعادة التمعدن.",
+   "takeaway_ar": "يُظهر استخدام الهيدروكسي أباتيت تأثيراً يعتمد على التركيز في مواد التقويم مخبرياً، ولكن نظراً لغياب الدراسات السريرية والقصور المنهجي، لا يمكن الجزم بفعاليته الاكلينيكية حالياً.",
+   "title_ar": "تأثير دمج الهيدروكسي أباتيت (Hydroxyapatite) على خصائص مواد تقويم الأسنان اللاصقة والفيزيوكيميائية والبيولوجية: مراجعة منهجية",
+   "doi": "10.1111/jerd.70308",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224944/"
+  },
+  {
+   "pmid": "43224321",
+   "title": "Early-life tobacco exposure and self-reported periodontal disease in adulthood: an observational and Mendelian randomization study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Zhao C, Wei J, Cang Q et al.",
+   "study_type": "دراسة رصدية",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Maternal smoking during pregnancy and earlier smoking initiation were associated with higher odds of self-reported PD. Immune-related processes may be involved in these associations. These findings support the consideration of smoking-related prevention efforts for PD from the very early stages of life.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-10030-0",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224321/"
+  },
+  {
+   "pmid": "43225904",
+   "title": "Investigating a novel antimicrobial technology that inhibits biofilm formation in models of periodontal dysbiosis",
+   "journal": "Journal of oral microbiology",
+   "pub_date": "2026-12",
+   "authors": "Abduljalil H, Butcher MC, Cooper JF et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Remora also reduced biomass and altered the bacterial composition of saliva-derived ex vivo biofilms, including relative enrichment of lactobacilli. Conclusions: These findings extend the known activity of Remora to periodontal bacteria and support further investigation of its potential to limit biofilm development or reformation following mechanical disruption.",
+   "summary_ar": "دُراسة تأثير مركب ريمورا (Remora)، وهو من مركبات ثنائي هيدوروبيرول-2-ون (DHP)، على البكتيريا والفطريات المرتبطة بأمراض اللثة (Periodontitis). اختبر البحث قدرة المادة على تثبيط نمو البلانكتون (Planktonic growth)، وتقليل تكوين البیوفيلم (Biofilm) الأحادية والمتعددة الأنواع في اللعاب والنماذج المخبرية. أظهرت النتائج أن المركب نجح في تقليل الكتلة الحيوية للبكتيريا والفطريات وحويصلاتها وتثبيط نموها، بينما كانت الاستجابة أقل في البیوفيلم المتشكل مسبقاً.",
+   "takeaway_ar": "قد يُظهر مركب ريمورا مستقبلاً إمكانات في الحد من تكوين البیوفيلم أو إعادة تشكيله بعد التنظيف الميكانيكي، ورغم ذلك تظل الحاجة قائمة لمزيد من الأبحاث السريرية لتأكيد هذه النتائج.",
+   "title_ar": "التحقيق في تقنية مضادة للميكروبات جديدة تثبط تكوين البیوفيلم (Biofilm) في نماذج اضطراب التكافل اللثوي (Periodontal Dysbiosis)",
+   "doi": "10.1080/20002297.2026.2779943",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225904/"
+  },
+  {
+   "pmid": "43225785",
+   "title": "Marginal Bone Loss Around Platform-Switching and Platform-Matching Implants in Anterior and Posterior Sites: A Retrospective Study",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Kanitkar A, B G, Roy AK et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In this retrospective sample, platform-switching implants were associated with lower 12-month MBL than platform-matching implants. The association was observed in both anterior and posterior sites, with no evidence of a statistically significant interaction between implant configuration and site location. These findings do not establish a causal relationship. Prospective studies with longer follow-up are needed to determine the clinical…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.7759/cureus.120048",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225785/"
+  },
+  {
+   "pmid": "43225652",
+   "title": "Mitochondria-targeted nanoparticle-loaded microneedles alleviate orthodontically induced inflammatory root resorption accompanied by suppression of GLS2-associated ferroptosis",
+   "journal": "Materials today. Bio",
+   "pub_date": "2026-12",
+   "authors": "He W, Tan M, Huang S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Local administration of PTE-NPs@MNs attenuated pressure-side root resorption in mice, accompanied by reduced GLS2 expression and ferroptosis-associated changes. Together, these findings support a contribution of GLS2-associated ferroptosis to cementoblast injury during OIIRR and suggest PTE-NPs@MNs as a potential local delivery strategy for alleviating orthodontically induced root resorption.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1016/j.mtbio.2026.103931",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225652/"
+  },
+  {
+   "pmid": "43225437",
+   "title": "Periodontal status and systemic interleukin-6 levels in stroke patients: A cross-sectional study",
+   "journal": "World journal of experimental medicine",
+   "pub_date": "2026-12",
+   "authors": "Ibrahim HA, Kharul Nizam NNQ, Rajaratinam H et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Poorer periodontal status was observed among participants with stroke, but serum IL-6 was not associated with periodontal status. Larger age- and comorbidity-matched studies with standardised biomarker sampling are required to determine whether these associations are independent of confounding factors.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.5493/wjem.126679",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225437/"
+  },
+  {
+   "pmid": "43225001",
+   "title": "Oral Health In Cirrhosis of the Liver: ORACLE Study",
+   "journal": "The American journal of gastroenterology",
+   "pub_date": "2026-12",
+   "authors": "Khraibut S, Mojarad A, Lauridsen MM et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Advanced periodontitis was common among outpatients with cirrhosis. Uptake of complimentary initial care was high, but financial and logistical barriers limited further treatment. Integrating affordable dental services into comprehensive cirrhosis care could improve patient outcomes.",
+   "summary_ar": "قامت هذه الدراسة بتقييم عبء أمراض اللثة (Periodontal disease) واستخدام الرعاية السنية والعوائق لدى 126 مريضاً خارجياً يعانون من تشمع الكبد (Cirrhosis) من خلال استبيان وفحوصات وقائية مجانية. أظهرت النتائج أن نسبة كبيرة من المرضى يعانون من التهاب اللثة المتقدم (Advanced periodontitis) المرتبط بتشمع الكبد الكحولي ونقص ألبومين الدم (Hypoalbuminemia)، حيث شكلت العوائق المالية واللوجستية عائقاً رئيسياً أمام إكمال العلاج، بينما انخفضت نسب دخول المستشفى بعد تلقي العناية السنية.",
+   "takeaway_ar": "تشير الدراسة إلى أن أمراض اللثة شائعة لدى مرضى تشمع الكبد (Cirrhosis) وأن إزالة العوائق المالية تحسن الإقبال على العلاج، ورغم ملاحظة انخفاض في الاستشفاء فإن دمج الرعاية السنية يتطلب تأكيداً بمزيد من الدراسات لتقييم التأثير السريري بدقة.",
+   "title_ar": "صحة الفم في حالات تشمع الكبد (Cirrhosis of the Liver): دراسة (ORACLE)",
+   "doi": "10.14309/ajg.0000000000004289",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43225001/"
+  },
+  {
+   "pmid": "43224863",
+   "title": "Nav1.7 (SCN9A) Expression and IL-6, TNF-α, and IL-1β Profiling in Inferior Alveolar Nerve Block Failure: A Prospective Observational Study in Symptomatic Irreversible Pulpitis",
+   "journal": "International endodontic journal",
+   "pub_date": "2026-12",
+   "authors": "Aggarwal V, Singla M, Gupta A et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Higher pulpal SCN9A expression was independently associated with IANB failure in SIP and may be a candidate biomarker for multi-marker models of anaesthetic resistance. Its modest discrimination indicates that failure is multifactorial; studies with preoperative biomarker assessment and functional Nav1.7 measurements are warranted.",
+   "summary_ar": "هدفت هذه الدراسة الرصدية المستقبلية التي شملت 144 بالغاً يعانون من التهاب اللب غير العكوس العرضي (Symptomatic Irreversible Pulpitis) في أضراس الفك السفلي إلى مقارنة تعبير (SCN9A mRNA) وتركيزات بروتينات (IL-6, TNF-α, IL-1β) في اللب بين حالات فشل ونجاح إحصار العصب السنخي السفلي (Inferior Alveolar Nerve Block). أظهرت النتائج أن معدل الفشل بلغ 64.6%، حيث كان تعبير (SCN9A) وتركيز (IL-6) أعلى بشكل ملحوظ في مجموعة الفشل، بينما لم تختلف (TNF-α) و(IL-1β) بين المجموعات، وكان (SCN9A) هو المؤشر الحيوي الوحيد المرتبط بشكل مستقل بفشل التخدير.",
+   "takeaway_ar": "يشير ارتفاع تعبير (SCN9A) إلى ارتباطه بفشل التخدير في حالات التهاب اللب غير العكوس، ولكن القدرة التمييزية الضعيفة تدل على أن الفشل متعدد العوامل، لذا يجب توخي الحذر سريرياً بانتظار مزيد من الدراسات.",
+   "title_ar": "التعبير عن قنوات الصوديوم (Nav1.7 - SCN9A) ومستويات السيتوكينات الالتهابية (IL-6, TNF-α, IL-1β) في حالات فشل إحصار العصب السنخي السفلي (Inferior Alveolar Nerve Block): دراسة رصدية مستقبلية في حالات التهاب اللب غير العكوس العرضي (Symptomatic Irreversible Pulpitis)",
+   "doi": "10.1111/iej.70335",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224863/"
+  },
+  {
+   "pmid": "43224600",
+   "title": "Effect of Light Curing on Microhardness, Silver Ion Penetration and Tubular Sealability of Demineralized Dentin Treated with Silver Diammine Fluoride",
+   "journal": "Journal of dentistry for children (Chicago, Ill.)",
+   "pub_date": "2026-09",
+   "authors": "Choochaisaengrat S, Ghabrah R, Giordano Ii R et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: Application of SDF enhanced the microhardness of demineralized dentin. However, no statistically significant differences were observed between treatments using SDF alone and those combining SDF with 20 seconds of LC (SDF/LC) in terms of microhardness or silver penetration depth.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224600/"
+  },
+  {
+   "pmid": "43224597",
+   "title": "Minimally Invasive Interventions for Incipient Enamel Caries Under Remineralizing Conditions: An In Vitro Study",
+   "journal": "Journal of dentistry for children (Chicago, Ill.)",
+   "pub_date": "2026-09",
+   "authors": "Wilson A, Alrayyes S, Kratunova E et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: Under controlled remineralizing conditions, FV and RI were more effective than SDF in restoring in-depth enamel microhardness of incipient lesions. These findings should be interpreted within the limitations of an in vitro model.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224597/"
+  },
+  {
+   "pmid": "43224596",
+   "title": "Impact of Oral Health Problems on Children???s Self-Perceived Beauty",
+   "journal": "Journal of dentistry for children (Chicago, Ill.)",
+   "pub_date": "2026-09",
+   "authors": "Silva MTC, Silva-Freire LC, Bittencourt JM et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Female sex (percentile rank [PR]=1.460; 95% confidence interval [CI]: 1.085-1.963), being 10 years old (PR=1.546; 95% CI: 1.169-2.044) and having dental caries (PR=1.490; 95% CI: 1.125-1.972) were associated with the outcome. Conclusion: Female students, those 10 years of age and those with dental caries were more likely to exhibit a negative self-perception of beauty regarding their teeth or mouth.",
+   "summary_ar": "هدفت هذه الدراسة المقطعية (Cross-sectional study) إلى تقييم تأثير المشكلات الفموية على الإدراك الذاتي للجمال لدى 388 طفلاً تتراوح أعمارهم بين 8 و10 سنوات في البرازيل، حيث تم فحص التسوس (Dental caries) والصدمات والسوء الإطباق (Malocclusion)، واستخدم استبيان إدراك الطفل (Child Perceptions Questionnaire). أظهرت النتائج أن 33.8% من الأطفال لديهم إدراك سلبي للجمال، وقد ارتبط ذلك بشكل ملحوظ بالإناث، وعمر 10 سنوات، ووجود تسوس الأسنان.",
+   "takeaway_ar": "تشير النتائج إلى أن تسوس الأسنان قد يرتبط بإدراك سلبي للجمال لدى بعض الأطفال الأكبر سنّاً والإناث، مع ضرورة توخي الحذر في التعميم نظراً لطبيعة الدراسة المقطعية.",
+   "title_ar": "تأثير المشكلات الصحية الفموية (Oral Health Problems) على الإدراك الذاتي للجمال لدى الأطفال",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224596/"
+  },
+  {
+   "pmid": "43224594",
+   "title": "Toothbrushing Habits After Dental Rehabilitation Under General Anesthesia in Children With Severe Early Childhood Caries: A Pilot Study",
+   "journal": "Journal of dentistry for children (Chicago, Ill.)",
+   "pub_date": "2026-09",
+   "authors": "Lee R, Kratunova E, Lamberghini F et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Most caregivers reported benefits, few concerns and satisfaction with the diary, and 86% indicated they would \"probably\" or \"definitely\" recommend it. Conclusion: Caregiver-reported toothbrushing habits and perceived oral hygiene improved over a 2-week period, and a simple toothbrushing diary was feasible and acceptable in this setting.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224594/"
+  },
+  {
+   "pmid": "43224591",
+   "title": "Effect of Glycerin on Polymerization and Microleakage of Fissure Sealants: An In Vitro Study",
+   "journal": "Journal of dentistry for children (Chicago, Ill.)",
+   "pub_date": "2026-09",
+   "authors": "Khoury A, Metanes D, Brosh T et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Degree of conversion values were numerically higher in the experimental groups, but differences were not statistically significant (P=0.088). Conclusions: Glycerin application before final light curing increased sealant surface microhardness without significantly affecting microleakage under the conditions of this in vitro study.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224591/"
+  },
+  {
+   "pmid": "43224347",
+   "title": "Prospective randomized double-blind clinical trial evaluating the performance of additively manufactured tooth-supported single crowns in the posterior jaw over 5 years: study protocol",
+   "journal": "BMC oral health",
+   "pub_date": "2026-12",
+   "authors": "Rabel K, Spies BC, Lüchtenborg J et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "prosth",
+     "label": "تعويضات"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "With this information gained, fabrication processes can prospectively be selected based on scientific evidence ensuring the safe clinical application of the different manufacturing processes for the benefit of the patients. The trial was registered in the German Clinical Trials Register (DRKS) on 6 March 2025 under the registration number DRKS00035714 ( https://drks.de/search/de/trial/DRKS00035714 ).",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-10828-y",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224347/"
+  },
+  {
+   "pmid": "43224339",
+   "title": "Knowledge, attitudes, and referral behavior of pediatric dentists regarding the early diagnosis of orthodontic anomalies: a cross-sectional survey",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Özyürek H, Yelmer ZA, Özyürek T",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The pediatric dentists participating in this survey answered most knowledge items correctly but showed specific gaps concerning the timing of early evaluation and intervention, alongside strongly positive attitudes. A gap between attitudes and preventive practice and a perception of inadequate undergraduate education were also evident. These findings from a convenience sample should be generalized with caution. Strengthening education and…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-10020-2",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224339/"
+  },
+  {
+   "pmid": "43224334",
+   "title": "History of malaria and tooth loss in a malaria-endemic population of the Brazilian Amazon: a cross-sectional study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Bastos RS, de Moraes Souza T, Carvalho LC et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In this malaria-endemic population, a history of malaria was associated with greater tooth loss severity. Although age remained the strongest determinant, malaria history may represent an indicator of increased risk for poor long-term oral health outcomes in endemic populations. These findings highlight the importance of integrating oral health into broader public health strategies in malaria-endemic settings.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-09582-y",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224334/"
+  },
+  {
+   "pmid": "43224330",
+   "title": "Bonding performance of PEEK- and PEKK-based CAD-CAM polymers to a light-cured composite resin under different surface treatments and artificial aging conditions",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Lin ZC, Chen DD, Chen LN et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Plasma treatment alone markedly improved surface wettability but did not yield optimal bond strength or durability. In contrast, plasma treatment followed by primer application, particularly for PK and ZR, provided superior and more stable bond strength after artificial aging. This protocol appears to be a more reliable surface conditioning strategy for bonding CAD-CAM PAEK materials with light-cured orthodontic composite resins.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-10066-2",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224330/"
+  },
+  {
+   "pmid": "43224329",
+   "title": "The association between the histological extent of pulpal inflammation and periapical radiographic findings in teeth with symptomatic irreversible pulpitis",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Kaewsuwanna K, Chaisuparat R, Yodsanga S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The clinical diagnosis of symptomatic irreversible pulpitis was consistent with histological features indicative of irreversible pulpal inflammation of various types and extents. Periapical radiographic changes were associated with radicular extension of pulpal inflammation and may serve as an adjunctive indicator of inflammation extending into the root canal.",
+   "summary_ar": "هدفت هذه الدراسة إلى تقييم التغيرات المرضية داخل اللب والتحقق من ارتباط مدى الالتهاب اللبي نسيجياً بنتائج الأشعة الذروية قبل الجراحة. شملت العينة 30 ضرساً دائماً (3 ذات لب طبيعي و27 مصابة بالتهاب اللب العكسي الأعراضي)، حيث خضعت للتحليل النسيجي بعد الخلع وتم تقييمها بواسطة مراجعين أعمى. أظهرت النتائج أن الالتهاب امتد إلى قناة الجذر (root canal) في 52% من الأسنان، مع وجود ارتباط دائم إحصائياً بين هذا الامتداد الجذري ووجود تغيرات شعاعية ذروية.",
+   "takeaway_ar": "تُشير النتائج إلى أن التغيرات الشعاعية الذروية قد تكون مؤشراً مساعداً على امتداد التهاب اللب إلى قناة الجذر، مع ضرورة توخي الحذر في التعميم نظراً لصغر حجم العينة (30 سناً).",
+   "title_ar": "الارتباط بين مدى الالتهاب النسيجي اللبي (histological extent of pulpal inflammation) ونتائج التصوير الشعاعي ذروي السن (periapical radiographic findings) في الأسنان المصابة التهاب اللب العكسي الأعراضي (symptomatic irreversible pulpitis)",
+   "doi": "10.1186/s12903-026-09822-1",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224329/"
+  },
+  {
+   "pmid": "43224318",
+   "title": "Improving image quality of CBCT in the presence of metallic objects outside the field of view: effects of different materials and exposure parameters - an experimental study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Moshfeghi M, Ghazizadeh Ahsaie M, Jamalzadeh N et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Metallic exomass materials did not significantly affect mean gray-level intensity but significantly increased artifact severity. Titanium implants produced the greatest artifacts, whereas amalgam build-up produced the least. Within the limitations of this study, increasing kVp and mA may help reduce artifact severity and improve image quality when metallic objects are present outside the FOV.",
+   "summary_ar": "هذه دراسة مخبرية تجريبية تقيم تأثيرات بارامترات الاستحواذ (جهد والتيار الأنبوبي) على القطع الأثرية (artifacts) الناتجة عن مواد معدنية مختلفة تقع خارج حقل الرؤية (field of view - FOV) في جهاز التصوير الطبقي المحوري المخروطي (CBCT). أُجريت الدراسة باستخدام فك سفلي بشري جاف مع جيلاتين باليستي، وتقييم مواد مثل غرسات التيتانيوم (titanium implants)، وأوتاد الكوبالت والكروم (Co-Cr posts)، وحشوات الملغم (amalgam restorations) عبر 960 قياساً. أظهرت النتائج أن زيادة جهد الأنبوب (kVp) وتياره (mA) قللت بشكل ملحوظ من حدة القطع الأثرية (artifacts)، حيث سببت غرسات التيتانيوم أكبر قدر منها بينما لم تختلف حشوات الملغم عن المجموعة الضابطة.",
+   "takeaway_ar": "تشير الدراسة إلى أن زيادة جهد وتيار جهاز التصوير (CBCT) قد تساعد في تقليل حدة القطع الأثرية (artifacts) وتحسين جودة الصور عند وجود أجسام معدنية خارج حقل الرؤية (FOV)، مع ضرورة أخذ حدود الدراسة المخبرية في الاعتبار قبل التعميم السريري.",
+   "title_ar": "تحسين جودة صور التصوير الطبقي المحوري المخروطي للأنانيب (CBCT) في وجود أجسام معدنية خارج حقل الرؤية: تأثيرات المواد المختلفة وبارامترات التعرض - دراسة تجريبية",
+   "doi": "10.1186/s12903-026-09927-7",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224318/"
+  },
+  {
+   "pmid": "43224314",
+   "title": "Radiographic assessment of periapical healing following fractured instrument removal: a retrospective cohort study with one-year follow-up using the periapical index and the probability index",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Tosun S, Çulha E",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Within the limitations of this retrospective data, favorable periapical healing outcomes may be expected following FI removal. Healing dynamics appear to be substantially related to the technical quality of the root canal filling and proper obturation length. Furthermore, the substantial agreement between the PAI and PRI scoring systems indicates that both indices could potentially provide a consistent framework for monitoring radiographic…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "التقييم الشعاعي للشفاء حول الذروة (periapical healing) بعد إزالة الأداة المكسورة: دراسة أقران استرجاعية مع متابعة لمدة عام باستخدام مؤشر ذروة السن (periapical index) ومؤشر الاحتمالية",
+   "doi": "10.1186/s12903-026-10106-x",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224314/"
+  },
+  {
+   "pmid": "43224312",
+   "title": "Could AI chatbots mislead orthodontic patients? An assessment from the perspectives of accuracy, risk, and ethics",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Katırcıoğlu A, Koyuncu A, Akdaş EK et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "ChatGPT, Gemini, and Copilot produce similar and highly accurate responses in orthodontic patient consultation. However, the fact that potential clinical risks have not been completely eliminated and the variability in ethical guidelines highlight the need for these systems to be used as a support tool under physician supervision, rather than as independent clinical decision-making tools. Patient safety, ethical frameworks, and user behavior…",
+   "summary_ar": "هدف البحث إلى تقييم مقارن لأداء ثلاثة نماذج لغوية كبيرة (Large Language Models)، وهي: تشات جي بي تي (ChatGPT)، وجيميني (Gemini)، وكوبايلوت (Copilot)، في استشارات تقويم الأسنان بناءً على 100 سؤال من المرضى. أُجري تقييم للردود بواسطة ثلاثة أخصائيي تقويم أسنان (orthodontists) معتمدين على سلم ليكيرت (Likert scale) الخماسي. أظهرت النتائج عدم وجود فروق ذات دلالة إحصائية بين النماذج في الدقة والمخاطر والأخلاقيات، حيث سجلت جميعها دقة عالية ومخاطر سريرية منخفضة نسبياً.",
+   "takeaway_ar": "تقدم نماذج الذكاء الاصطناعي إجابات دقيقة ومفيدة لاستشارات تقويم الأسنان، ولكن يجب استخدامها كأداة دعم تحت إشراف الطبيب وليست كبديل سريري مستقل نظراً لوجود بعض المخاطر المحتملة.",
+   "title_ar": "هل يمكن لروبوتات المحادثة المدعومة بالذكاء الاصطناعي (AI chatbots) تضليل مرضى تقويم الأسنان (orthodontic patients)؟ تقييم من منظور الدقة والمخاطر والأخلاقيات",
+   "doi": "10.1186/s12903-026-09894-z",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224312/"
+  },
+  {
+   "pmid": "43224304",
+   "title": "Fracture resistance and failure modes of post and core systems in endodontically treated teeth with severely enlarged root canals: an in vitro study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Bahrami Maleki H, Ahmadyan N, Bazooband M",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The tested systems differed in fracture resistance and failure mode distribution. The custom CAD/CAM zirconia post-and-core group had the highest observed median fracture resistance; however, it was not statistically different from either the cast Ni-Cr or cast NPG post-and-core group. The prefabricated glass fiber post group had significantly lower fracture resistance than the custom CAD/CAM zirconia and cast Ni-Cr post-and-core groups but…",
+   "summary_ar": "قامت هذه الدراسة المخبرية (in vitro study) بمقارنة مقاومة الكسر وأنماط الفشل لأسنان الضواحك العلوية الثانية المعالجة لبياً ذات القنوات المتسعة، والتي تم ترميمها باستخدام أوتاد وقلوب مصنوعة بتقنية التصنيع بمساعدة الحاسوب من الزركونيا (custom CAD/CAM zirconia)، أو سبائك النيكل-كروم المسبوكة (cast Ni-Cr)، أو سبائك نحاسية مسبوكة (NPG)، أو أوتاد الألياف الزجاجية الجاهزة (prefabricated glass fiber post) مع قلب من الراتنج المركب (composite core). أُخضعت العينات للدورة الحرارية (thermocycled) والتحميل الميكانيكي الديملي (cyclic mechanical loading) لتُظهر النتائج فروقاً معنوية في مقاومة الكسر، حيث سجلت مجموعة الزركونيا أعلى قيمة وسجلت مجموعة الألياف الزجاجية أقل قيمة مقاومة للكسر مع إظهارها لأعلى نسبة من حالات الفشل الملائمة (favorable failures).",
+   "takeaway_ar": "تشير النتائج المخبرية إلى وجود تباين في مقاومة الكسر وأنماط الفشل بين الأنظمة المختبرية، حيث أظهرت أوتاد الألياف الزجاجية فشلاً أكثر ملاءمة رغم انخفاض مقاومتها للكسر، مع ضرورة الحذر في تعميم هذه النتائج سريرياً نظراً لطبيعة الدراسة المخبرية.",
+   "title_ar": "مقاومة الكسر وأنماط الفشل لأنظمة الأوتاد والقلب (post and core systems) في الأسنان المعالجة لبياً ذات القنوات الجذرية المتسعة بشكل حاد: دراسة مخبرية (in vitro study)",
+   "doi": "10.1186/s12903-026-09980-2",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224304/"
+  }
+ ]
+}
