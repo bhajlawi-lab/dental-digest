@@ -1,0 +1,714 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T14:23+03:00",
+ "ai_summaries": true,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43226223",
+   "title": "Short-term effects on relapse, periodontal parameters, and failure rate of mandibular fixed retainers (Ortho FlexTech, Flattened Multistrand, and Multistrand): a randomized clinical trial",
+   "journal": "European journal of orthodontics",
+   "pub_date": "2026-12",
+   "authors": "Omidkhoda M, Hosseini Z, Shahabi M et al.",
+   "study_type": "تجربة عشوائية مضبوطة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Over 6 months, no significant differences were detected among the three retainers in mandibular anterior relapse, OHI-S, PPD, or CAL. However, in an exploratory analysis, BOP was higher in the Flattened Multistrand group than in the Multistrand group at 6 months. Given the small sample size, few relapse events, absence of retainer failures, and short follow-up, these findings should be considered preliminary.",
+   "summary_ar": "قارنت هذه التجربة السريرية العشوائية ذات المجموعات المتوازية (Parallel-group randomized clinical trial) ثلاثة أنواع من أجهزة التثبيت الثابتة الفكية السفلية (Mandibular fixed retainers) شملت 35 مريضاً خلال فترة متابعة مدتها 6 أشهر. ركزت الدراسة على تقييم التغيرات في مؤشر عدم المنتظمة لـ ليتل (Little's Irregularity Index)، والمعايير حول السنية (Periodontal parameters)، ومعدل فشل المثبتات (Retainer failure). أظهرت النتائج عدم وجود فروق ذات دلالة إحصائية بين الأنواع الثلاثة في الانتكاس (Relapse) أو مؤشر النظافة الفموية المبسط (OHI-S) أو عمق الجيب حول السن (PPD)، بينما وُجد نزيف عند السبر (BOP) أعلى لدى مجموعة المثبت المفلطح متعدد الخيوط (Flattened Multistrand) مقارنة بمثبت متعدد الخيوط (Multistrand) عند 6 أشهر.",
+   "takeaway_ar": "لا توجد فروق ذات دلالة تُذكر بين أنواع المثبتات الثلاثة في الانتكاس أو الصحة حول السنية على المدى القصير، ولكن يجب التعامل بحذر مع هذه النتائج الاستكشافية نظراً لصغر حجم العينة وقصر فترة المتابعة.",
+   "title_ar": "التأثيرات قصيرة الأمد على الانتكاس (Relapse)، والمعايير حول السنية (Periodontal parameters)، ومعدل الفشل (Failure rate) لأجهزة التثبيت الثابتة السفلية (Mandibular fixed retainers): تجربة سريرية عشوائية (Randomized clinical trial)",
+   "doi": "10.1093/ejo/cjag091",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43226223/"
+  },
+  {
+   "pmid": "43227749",
+   "title": "Oral microbial diversity in schizophrenia: A systematic review and provenance-stratified exploratory meta-analysis",
+   "journal": "Archives of oral biology",
+   "pub_date": "2026-12",
+   "authors": "Messina R, Messina A",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Available evidence does not establish a reproducible difference in oral bacterial alpha diversity or a schizophrenia-specific microbial signature. Uncontrolled oral-health and clinical factors, heterogeneous sampling and limited directly reported data constrain interpretation. Periodontal ecology is one possible explanation requiring prospective validation with paired periodontal assessment and microbial sampling. Standardised dental assessments…",
+   "summary_ar": "هدفت هذه المراجعة المنهجية والتحليل التلقيي إلى تقييم أدلة التنوع البكتيريي الفموي في حالات الفصام (Schizophrenia) وارتباطاتها السريرية، حيث شمل التحليل الكمي خمسة مجاميع تضم 309 مرضى و263 شاهداً. أظهرت النتائج أن الأدلة الحالية غير حاسمة بشأن وجود فرق قابل للتكرار في التنوع الحيوي (Alpha diversity) أو بصمة ميكروبية خاصة بالفصام (Schizophrenia)، مع وجود درجة يقين منخفضة جداً للنتائج الكمية بسبب العوامل المربكة المتمثلة في صحة الفم وتباين عينات اللعاب (Saliva) أو العينات الأخرى.",
+   "takeaway_ar": "لا توجد حتى الآن أدلة كافية لدعم استخدام المؤشرات الحيوية الميكروبية (Microbial biomarkers) سريرياً في تقييم الفصام (Schizophrenia)، مما يبرز الحاجة لدراسات مستقبلية موحدة ومقترنة بتقييمات دقيقة لصحة اللثة (Periodontal health).",
+   "title_ar": "التنوع الميكروبي الفموي في الفصام (Schizophrenia): مراجعة منهجية وتحليل تلقيي استكشافي مستند إلى المصدر",
+   "doi": "10.1016/j.archoralbio.2026.106839",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43227749/"
+  },
+  {
+   "pmid": "43230334",
+   "title": "Evaluation of periodontal status and bone dimensional changes following Er:YAG corticotomy in rapid canine retraction (A randomized clinical trial)",
+   "journal": "Journal of orthodontic science",
+   "pub_date": "2026-11",
+   "authors": "Ahmed OE, Hasaneen BB, Habba DA et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Er:YAG laser-assisted corticotomy may help to maintain LBT and reduce RR during canine retraction, compared with conventional orthodontic treatment.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.4103/jos.jos_170_25",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230334/"
+  },
+  {
+   "pmid": "43230330",
+   "title": "Orthopedic correction of palatally inclined premaxilla in children with bilateral cleft lip and palate: A randomized clinical trial",
+   "journal": "Journal of orthodontic science",
+   "pub_date": "2026-11",
+   "authors": "Shatla ME, Elghoul DH, Abbas IT et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Both appliances effectively facilitated the orthopedic repositioning of the premaxilla in BCLP patients. These devices provide concurrent anteroposterior and transverse correction, thereby streamlining the clinical workflow and reducing the therapeutic burden through the utilization of a single multifunctional appliance.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.4103/jos.jos_65_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230330/"
+  },
+  {
+   "pmid": "43230328",
+   "title": "Comparison of force decay in orthodontic nickel-titanium closed coil springs exposed to non-herbal and herbal alcohol-free mouthrinses: An in vitro study",
+   "journal": "Journal of orthodontic science",
+   "pub_date": "2026-11",
+   "authors": "Sisfianti L, Habar EH, Paramma ZI et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Within the limitations of this in vitro model, Pepsodent Daun Sirih® demonstrated superior force retention compared with Listerine® Zero over 21 days. Herbal alcohol-free mouthrinses may help preserve orthodontic NiTi spring forces; in vivo investigation is warranted before clinical recommendations are formulated.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.4103/jos.jos_60_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230328/"
+  },
+  {
+   "pmid": "43230325",
+   "title": "Status of knowledge, attitude, and practice of orthodontists toward cone-beam computed tomography in Saudi Arabia",
+   "journal": "Journal of orthodontic science",
+   "pub_date": "2026-11",
+   "authors": "Alkadhi RM, Alfuriji SN, Alburidy FA et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Orthodontists in Saudi Arabia demonstrated good-to-fair knowledge of CBCT and a positive attitude toward its use. Their knowledge level exceeds that reported in previous studies. Thus, relevant authorities are recommended to disseminate updated regulatory guidelines to orthodontists to ensure they remain informed.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.4103/jos.jos_56_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230325/"
+  },
+  {
+   "pmid": "43230315",
+   "title": "Role of the orthodontist in orthognathic surgery: Trending study retrospective ten years cases analysis in Nineveh province",
+   "journal": "Journal of orthodontic science",
+   "pub_date": "2026-11",
+   "authors": "Tawfek ZS, Hasan YMS, Sedeeq MG et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This study indicates that patients with dento-skeletal Class III accounted for the largest percentage (64%) in the study group. There was an increase in the number of patients seeking treatment from 2009 to 2022.",
+   "summary_ar": "هدفت الدراسة إلى تحليل السجلات الطبية لأسنان المرضى لتقييم مدى انتشار التناقضات السنّية الهيكلية (Dento-skeletal discrepancies) وعلاقتها بالخصائص الديموغرافية. أُجري تحليل استرجاعي لـ 678 سجلاً لمرضى جراحة الفكين خلال فترة عشر سنوات، وأظهرت النتائج أن الفئة العمرية من 18 إلى 27 عاماً كانت الأكثر تمثيلاً، وأن سوء التباين الهيكلي من الصنف الثالث (Class III) كان الأكثر شيوعاً بنسبة 64%، مع تفضيل الأسباب التجميلية على الوظيفية.",
+   "takeaway_ar": "تُظهر هذه الدراسة الاسترجاعية سيطرة حالات الصنف الثالث (Class III) بين المرضى المتقدمين للعلاج، مما يساعد أطباء الأسنان في فهم التركيبة الديموغرافية ونمط الطلب العلاجي، مع ضرورة الأخذ في الاعتبار حدود الدراسة الاسترجاعية التي أُجريت في مركز واحد.",
+   "title_ar": "دور أخصائي تقويم الأسنان (Orthodontist) في جراحة الفكين (Orthognathic surgery): دراسة تحليلية استرجاعية لعشر سنوات لحالات في محافظة نينوى",
+   "doi": "10.4103/jos.jos_127_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230315/"
+  },
+  {
+   "pmid": "43230311",
+   "title": "Three-dimensional finite element analysis of pulpal stress during mandibular en-masse distalization",
+   "journal": "Journal of orthodontic science",
+   "pub_date": "2026-11",
+   "authors": "Amin V, Cordiero G, Umar D et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Pulpal stress during mandibular distalization with buccal shelf screws increased with force magnitude. Moderate and controlled force application may reduce unnecessary stress transmission to the dental pulp though supporting effective mandibular arch distalization.",
+   "summary_ar": "هدفت الدراسة إلى تقييم توزيع إجهاد اللب في الأسنان السفلية أثناء تحريكها ككتلة واحدة نحو الخلف باستخدام مسامير الرف الشدقي (buccal shelf screws) بمستويات قوة مختلفة. تم بناء نموذج عناصر محددة ثلاثي الأبعاد من بيانات التصوير المقطعي المحوسب (computed tomography)، وتطبيق قوى تتراوح بين 250 و450 غراماً. أظهرت النتائج أن إجهاد اللب يزداد تدريجياً مع زيادة مقدار القوة، حيث سجلت الأسنان الأمامية وحجرة اللب (pulp chamber) قيم إجهاد أعلى مقارنة بالأسنان الخلفية واللب الجذري (radicular pulp).",
+   "takeaway_ar": "قد يساعد استخدام قوى معتدلة ومتحكم بها في تقليل انتقال الإجهاد غير الضروري إلى لب الأسنان (dental pulp) أثناء تحريك القوس السفلي، مع ضرورة الحذر نظراً لأن النتائج مستمدة من نموذج حاسوبي افتراضي.",
+   "title_ar": "تحليل العناصر المحددة ثلاثية الأبعاد (3-dimensional finite element analysis) لإجهاد اللب (pulpal stress) أثناء تحريك الأسنان السفلية ككتلة واحدة نحو الخلف (en-masse distalization)",
+   "doi": "10.4103/jos.jos_101_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230311/"
+  },
+  {
+   "pmid": "43230309",
+   "title": "Bioactive modification of orthodontic adhesives with arginine: Effects on bacterial proliferation and mechanical properties",
+   "journal": "Journal of orthodontic science",
+   "pub_date": "2026-11",
+   "authors": "Difa SA, Hafira S, Damayanti AT et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The addition of 4% arginine to both GIC and RMGIC as orthodontic adhesives may have a potential inhibitory effect on S. mutans without affecting the hardness properties of the materials.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.4103/jos.jos_59_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230309/"
+  },
+  {
+   "pmid": "43230308",
+   "title": "Streptococcus mutans count on permanent maxillary first molars in patients with removable orthodontic appliance: An in vivo study",
+   "journal": "Journal of orthodontic science",
+   "pub_date": "2026-11",
+   "authors": "Al-E'nizy JA, Marie AK, Al-Shammari ASK et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "ROAs significantly elevate S. mutans counts on first molars, which increase the need for preventive strategies to minimize caries risk during treatment.",
+   "summary_ar": "دُرس تأثير استخدام أجهزة تقويم الأسنان المتحركة (Removable orthodontic appliances) على استعمار بكتيريا (Streptococcus mutans) لدى 30 طفلاً تتراوح أعمارهم بين 7 و14 عاماً. جُمعت عينات اللويحة الجرثومية (Plaque) من الأرحاء الأولى العلوية قبل وبعد شهر واحد من استخدام التقويم وزرعت مخبرياً لحساب الوحدات المكونة للمستعمرات (Colony-forming units). أظهرت النتائج زيادة ملحوظة ودالة ستاتيكياً في أعداد البكتيريا بعد شهر من استخدام الأجهزة، والتي ارتبطت بزيادة تناول السكريات وانخفاض تنظيف الأسنان.",
+   "takeaway_ar": "يشير ارتفاع أعداد بكتيريا (Streptococcus mutans) بعد استخدام تقويم الأسنان المتحرك إلى ضرورة تطبيق استراتيجيات وقائية لتقليل خطر تسوس الأسنان أثناء العلاج، مع ضرورة الحذر نظراً لصغر حجم عينة الدراسة.",
+   "title_ar": "عدد بكتيريا المكورات العقدية الطفيلية (Streptococcus mutans) على الأرحاء الأولى العلوية الدائمة لدى المرضى الذين يستخدمون جهاز تقويم أسنان متحرك (Removable orthodontic appliance): دراسة في الجسم الحي (In vivo)",
+   "doi": "10.4103/jos.jos_94_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230308/"
+  },
+  {
+   "pmid": "43230298",
+   "title": "Structure-activity relationship analysis of the Streptococcus sanguinis quorum-sensing pheromone identifies potent modulators of the competence regulon",
+   "journal": "RSC chemical biology",
+   "pub_date": "2026-12",
+   "authors": "Basnet A, Tal-Gan Y",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "sanguinis CSP:ComD signaling and establish a foundation for the rational design of CSP-based modulators to investigate and potentially enhance beneficial S. sanguinis phenotypes, supporting its future development as an oral biotherapeutic.",
+   "summary_ar": "هدفت الدراسة إلى فهم الآلية الجزيئية للتعرف على مستقبل (Receptor) الكفاءة وتحفيز استشعار النصاب (Quorum sensing) في بكتيريا (Streptococcus sanguinis)، فضلاً عن ارتباط ذلك بإنتاج بيروكسيد الهيدروجين (Hydrogen peroxide). من خلال إجراء تحليل علاقة التركيب بالنشاط (SAR) على ببتيد تحفيز الكفاءة (CSP) وتعديله، تم تحديد محفزات قوية ومثبطات تنافسية لعملية استشعار النصاب (Quorum sensing). وأظهرت التحليلات المظهرية أن إنتاج بيروكسيد الهيدروجين (Hydrogen peroxide) يُنظَّم جزئياً عبر منظم الكفاءة (Competence regulon).",
+   "takeaway_ar": "تفتح هذه النتائج الباب لتصميم معدلات مبنية على الببتيد (Peptide-based modulators) لدراسة وتعزيز الأنماط الظاهرية المفيدة لبكتيريا (Streptococcus sanguinis)، مع ضرورة إجراء المزيد من الأبحاث قبل تطبيقها مستقبلاً كعلاج حيوي فموي (Oral biotherapeutic).",
+   "title_ar": "تحليل علاقة التركيب بالنشاط (Structure-activity relationship) لفيرومون استشعار النصاب (Quorum-sensing pheromone) في بكتيريا المكورات العقدية السانغوية (Streptococcus sanguinis) يحدد معدلات قوية لمنظم الكفاءة (Competence regulon)",
+   "doi": "10.1039/d6cb00260a",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230298/"
+  },
+  {
+   "pmid": "43230287",
+   "title": "Accuracy and reliability of artificial intelligence assisted CephX in cephalometric analysis of anteroposterior skeletal relation",
+   "journal": "Journal of orthodontic science",
+   "pub_date": "2026-11",
+   "authors": "Al-Mashhadany SM, Al-Chalabi HMH, Yassir YA",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "CephX showed a high agreement for most of the analyses (Downs, Steiner, Wit's appraisal, and McNamara analyses), except for the facial angle, angle of convexity, and Y-axis angle (Downs analysis), which revealed a significant bias, requiring a future enhancement of the accuracy of cephalometric measurement AI tools.",
+   "summary_ar": "هدفت الدراسة إلى تقييم دقة أداة الذكاء الاصطناعي (CephX) مقارنة ببرنامج (AutoCAD) في تحليل علاقة الهيكل العظمي الأمامي الخلفي باستخدام 50 صورة شعاعية جانبية (lateral cephalograms). أظهرت النتائج توافقاً جيداً إلى ممتاز في معظم القياسات (مثل تحليل شتاينر Steiner وتَقْيِيم وِتس Wit's appraisal وماكنمارا McNamara)، بينما وُجدت فروق ذات دلالة إحصائية وتحيز في بعض زوايا تحليل داونز Downs (مثل زاوية الوجه وزاوية التحدب وزاوية المحور Y).",
+   "takeaway_ar": "يمكن اعتبار برنامج (CephX) طريقة موثوقة لتشخيص العلاقات الهيكلية الأمامية الخلفية باستخدام تحليلات شتاينر ووِتس وماكنمارا، مع ضرورة الحذر وتوخي الدقة المستقبلية عند استخدام بعض قياسات زوايا تحليل داونز.",
+   "title_ar": "دقة وموثوقية برنامج (CephX) المدعوم بالذكاء الاصطناعي في تحليل القياسات الرأسية (cephalometric analysis) للعلاقة الهيكلّية الأمامية الخلفية",
+   "doi": "10.4103/jos.jos_99_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230287/"
+  },
+  {
+   "pmid": "43230285",
+   "title": "Evaluation of patient comfort and adaptation following the use of an acrylic Hyrax maxillary expansion appliance: A questionnaire study",
+   "journal": "Journal of orthodontic science",
+   "pub_date": "2026-11",
+   "authors": "Bozmaoglu C, Dogan E",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Within the limitations of this cross-sectional study, the acrylic Hyrax appliance was associated with temporary treatment-related discomfort, particularly during the early phase of rapid maxillary expansion. These findings highlight the importance of appropriate patient education and support throughout treatment to improve patient comfort and cooperation.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.4103/jos.jos_18_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230285/"
+  },
+  {
+   "pmid": "43230270",
+   "title": "In vitro evaluation of obturation quality and voids using three calcium silicate-based root canal sealers by microcomputed tomography",
+   "journal": "Dental research journal",
+   "pub_date": "2026-11",
+   "authors": "Moazzam M, Moarefpour MM, Jahromi MZ et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "None of the sealers achieved void-free obturation. CC resulted in a lower percentage of unfilled spaces in the apical region than EndoSeal MTA, with no significant differences among sealers in the middle or coronal thirds.",
+   "summary_ar": "قورنت جودة سد قنوات الجذر باستخدام تقنية المخروط المفرد (Single-cone technique) وثلاثة أنواع من مواد السد وهي (Cold Ceramic) و(NeoSealer) و(EndoSeal MTA) على 15 ضاحكة أحادية الجذور مستخرجة ومحضرة بأجهزة التدوير (Rotary files). أظهرت النتائج أن جميع مواد السد لم تفلح في تحقيق سد خالي من الفراغات، حيث سجلت (Cold Ceramic) أقل نسبة من المساحات غير الممتلئة في المنطقة الذروية (Apical region) مقارنة بـ(EndoSeal MTA)، بينما لم توجد فروق ذات دلالة إحصائية بين مواد السد في الثلثين المتوسط والتاجي.",
+   "takeaway_ar": "تشير هذه الدراسة المخبرية إلى أن استخدام مواد سد مختلفة لا يمنع تكوّن الفراغات تماماً، مما يتطلب الحذر عند تعميم النتائج سريرياً نظراً لعدم تقييم الأداء على المدى الطويل.",
+   "title_ar": "التقييم المخبري لجودة الحشو (Obturation quality) والفراغات (Voids) باستخدام ثلاثة أنواع من مواد سد قنوات الجذر (Root canal sealers) القائمة على سيليكات الكالسيوم (Calcium silicate-based) باستخدام التصوير المقطعي الدقيق (Micro-CT)",
+   "doi": "10.4103/drj.drj_131_26",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230270/"
+  },
+  {
+   "pmid": "43230154",
+   "title": "Blood Pressure Changes After Non-Surgical Periodontal Therapy in Stage II-IV Periodontitis Patients Stratified by Hypertension: A 12-Month Retrospective Cohort Study",
+   "journal": "Journal of multidisciplinary healthcare",
+   "pub_date": "2026-12",
+   "authors": "Guan Y, Shi F, Rong C et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "NSPT was associated with sustained blood pressure reductions primarily among patients with baseline hypertension. Greater baseline CAL was modestly associated with greater SBP reduction at 6 months.",
+   "summary_ar": "هدفت هذه الدراسة الأثرية بأثر رجعي إلى تقييم التغيرات في ضغط الدم الانقباضي (Systolic Blood Pressure) والانبساطي (Diastolic Blood Pressure) خلال 12 شهراً بعد العلاج اللثوي غير الجراحي لدى 131 مريضاً تزيد أعمارهم عن 45 عاماً يعانون من التهاب دواعم السن ومصنفين إلى مجموعتين: مصابين بارتفاع ضغط الدم وغير مصابين. أظهرت النتائج انخفاضاً ملحوظاً في ضغط الدم لدى مجموعة المصابين بارتفاع ضغط الدم بعد 6 و12 شهراً من العلاج اللثوي، بينما ظل ضغط الدم مستقراً لدى المجموعة غير المصابة.",
+   "takeaway_ar": "قد يساهم العلاج اللثوي غير الجراحي في خفض ضغط الدم لدى مرضى ارتفاع ضغط الدم، ولكن نظراً لتصميم الدراسة بأثر رجعي فإن هناك حاجة لمزيد من الأدلة لتأكيد هذا الأثر السريري.",
+   "title_ar": "التغيرات في ضغط الدم (Blood Pressure) بعد العلاج اللثوي غير الجراحي (Non-Surgical Periodontal Therapy) لدى مرضى التهاب دواعم السن (Periodontitis) من المراحل (II-IV) مصنفين حسب ارتفاع ضغط الدم: دراسة أثرية بأثر رجعي لمدة 12 شهراً",
+   "doi": "10.2147/JMDH.S639328",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230154/"
+  },
+  {
+   "pmid": "43229385",
+   "title": "Computational Fluid Dynamic Assessment of the Nasal Airways of Children With Cleft Lip and Palate",
+   "journal": "Orthodontics & craniofacial research",
+   "pub_date": "2026-12",
+   "authors": "Takizawa H, Kawai R, Hamada T et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Patients with BCLP and UCLP(L) have lower nasal airway volume and higher minimum pressure, maximum velocity and pharyngeal resistance than control participants. These findings suggest that the airflow of patients with cleft lip and palate is inferior to that of unaffected individuals.",
+   "summary_ar": "دحضرت الدراسة حالة المسالك الهوائية باستخدام ديناميكا الهوائيات الحسابية (CFD) استناداً إلى صور التصوير الطبقي المحوري المخيبي (CBCT) لـ 120 طفلاً، مقسمين إلى مجموعات شفة وشق حنك ثنائي الجانب (BCLP) وأحادي الجانب (UCLP) ومجموعة ضابطة. أظهرت النتائج أن حجم الأنف كان أصغر، بينما كانت المقاومة البلعومية وأقصى سرعة وأقل ضغط أعلى لدى مرضى الشفة المشقوقة مقارنة بالمجموعة الضابطة.",
+   "takeaway_ar": "تشير هذه النتائج إلى أن تدفق الهواء لدى مرضى شفة ومشقة الشفة المشقوقة قد يكون أقل كفاءة، مع ضرورة الحذر في تفسير قوة الأدلة نظراً لطبيعة الدراسة غير المحددة.",
+   "title_ar": "تقييم ديناميكا الهوائيات الحسابية (Computational Fluid Dynamic) للمسالك الهوائية الأنفية لدى الأطفال المصابين بحنك ومشقة الشفة المشقوقة (Cleft Lip and Palate)",
+   "doi": "10.1111/ocr.70216",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43229385/"
+  },
+  {
+   "pmid": "43229144",
+   "title": "Periodontal status is associated with coronary artery disease defined by myocardial perfusion scintigraphy: a cross-sectional study",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Batı F, Kayım YT, Bıçakcı N et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Compromised periodontal health is significantly associated with CAD prevalence; all periodontal indices were markedly elevated in CAD-positive patients and periodontal parameters were independently associated with CAD status in Firth penalized logistic regression. The total-cohort inverse association between periodontal parameters and post-stress ejection fraction was driven by between-group compositional differences and did not reflect an…",
+   "summary_ar": "هدفت هذه الدراسة المقطعية لتحديد ما إذا كانت الحالة اللثوية مرتبطة بوجود مرض الشريان التاجي (CAD) وتقييم عضلة القلب باستخدام تصوير وميض تروية عضلة القلب (MPS). شملت الدراسة 272 مشاركاً بالغاً وتم تقييم مؤشرات اللثة المختلفة لديهم. أظهرت النتائج أن جميع مؤشرات اللثة كانت أعلى بشكل ملحوظ لدى مرضى الشريان التاجي، ووجد ارتباط مستقل بين مؤشرات اللثة ومرض الشريان التاجي بعد ضبط العوامل.",
+   "takeaway_ar": "تُظهر الدراسة ارتباطاً بين سوء الحالة اللثوية ومرض الشريان التاجي (CAD)، ولكن نظراً لتصميم الدراسة المقطعي، فإنها لا تثبت وجود علاقة سببية قطعية وتتطلب الحذر في التفسير السريري.",
+   "title_ar": "الحالة اللثوية مرتبطة بمرض الشريان التاجي (Coronary Artery Disease) المحدد بواسطة تصوير وميض تروية عضلة القلب (Myocardial Perfusion Scintigraphy): دراسة مقطعية",
+   "doi": "10.1186/s12903-026-10100-3",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43229144/"
+  },
+  {
+   "pmid": "43229139",
+   "title": "Modified alveolar ridge split with sticky bone and PRF in the posterior mandible: a CBCT-based retrospective case series",
+   "journal": "BMC oral health",
+   "pub_date": "2026-09",
+   "authors": "Yang Z, Tian Y, Lv L et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Within the limitations of a small retrospective case series without a control group, this modified ARST protocol was associated with clinically useful horizontal ridge widening at 6 months in selected posterior mandibular sites. The findings should be considered exploratory and require confirmation in larger controlled studies accounting for patient-level clustering and including standardized implant success outcomes.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-10007-z",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43229139/"
+  },
+  {
+   "pmid": "43229105",
+   "title": "Micro-computed tomographic, histological, and immunohistochemical evaluation of the effects of phosphodiesterase-4 inhibition on experimental periodontitis in rats",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Gürses ZG, Arpağ OF, Bayraktar HS et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Apremilast reduced inflammatory cell infiltration and osteoclastic activity but did not produce significant improvements in alveolar bone loss or trabecular bone microarchitecture. These findings indicate that Apremilast exerted anti-inflammatory and anti-osteoclastic biological effects under the present experimental conditions; however, these effects did not translate into measurable structural protection of alveolar bone.",
+   "summary_ar": "هدفت هذه الدراسة إلى تقييم تأثير دواء أبريميلاست (Apremilast) على التهاب دواعم السن وفقدان العظم السنخي في نموذج تجريبي لاستحداث التهاب دواعم السن باستخدام الخيوط (Ligature-induced experimental periodontitis) لدى 40 فأراً من ذكور وستار ألبينو (Wistar albino rats). أظهرت النتائج أن مجموعة أبريميلاست قللت من ارتشاح الخلايا الالتهابية والنشاط ناقض العظم (Osteoclastic activity)، لكنها لم تُحدث تحسناً معنوياً في فقدان العظم السنخي أو البنية الدقيقة للعظم السفنجي.",
+   "takeaway_ar": "يُظهر عقار أبريميلاست تأثيرات مضادة للالتهاب ومضادة لارتشاف العظم في نموذج حيواني، إلا أنه لا يوجد حتى الآن دليل كافٍ يثبت حمايته الهيكلية للعظم السنخي في الممارسة السريرية.",
+   "title_ar": "التقييم باستخدام التصوير المقطعي الدقيق (micro-CT)، والنسيج المرضي، والكيمياء المناعية النسيجية لتأثيرات تثبيط إنزيم فوسفوديستراز-4 (Phosphodiesterase-4 inhibition) على التهاب الدعم السنّي (Periodontitis) التجريبي في الفئران",
+   "doi": "10.1186/s12903-026-09989-7",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43229105/"
+  },
+  {
+   "pmid": "43228717",
+   "title": "Emergency Remote, Face-To-Face and Hybrid Instruction in Preclinical Endodontics: A Retrospective Three-Cohort Comparison of Rubric-Assessed Technical Proficiency",
+   "journal": "European journal of dental education : official journal of the Association for Dental Education in Europe",
+   "pub_date": "2026-12",
+   "authors": "Özer B, Orhan EO",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Emergency remote teaching without supervised laboratory practice was associated with lower technical proficiency in incisors and premolars. Technical proficiency under hybrid instruction, in which supervised laboratory practice remained available, was comparable to that under face-to-face teaching.",
+   "summary_ar": "قارنت هذه الدراسة بأثر رجعي البراعة التقنية لـ 276 طالباً في السنة الثالثة في مقرر علاج اللب (Endodontics) ما قبل السريري تحت ثلاث طرائق تدريس: التعليم عن بُعد الطارئ (ERT)، والتعليم وجهاً لوجه (F2F)، والتعليم الهجين (HYB). قيّم مُمتحنان مُعميان (Blinded examiners) نماذج الأسنان لثلاثة معايير باستخدام سلم تقدير (Rubric). أظهرت النتائج انخفاض البراعة التقنية في القواطع والضواحك مع التعليم عن بُعد الطارئ مقارنة بالطريقتين الأخريين، بينما لم تختلف نتائج الأرحاء (Molars) بشكل معتد به إحصائياً بين الطرائق.",
+   "takeaway_ar": "يشير غياب التدريب المخبري المُشرف عليه في التعليم عن بُعد الطارئ إلى انخفاض البراعة التقنية في الأسنان ذات الجذور الأبسط، بينما يحافظ التعليم الهجين مع توفر التدريب المخبري على مستويات مقاربة للتعليم وجهاً لوجه؛ ومع ذلك، يجب توخي الحذر عند تعميم هذه النتائج نظراً لطبيعة الدراسة الاسترجاعية المحدودة على نماذج ما قبل السريرية.",
+   "title_ar": "التعليم عن بُعد الطارئ (Emergency Remote Teaching)، والوجوجي وجهاً لوجه، والهجين في علاج اللب (Endodontics) ما قبل السريري: مقارنة بأثر رجعي لثلاثة أففان للبراعة التقنية المقيمة بسلم تقدير",
+   "doi": "10.1111/eje.70375",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228717/"
+  },
+  {
+   "pmid": "43228098",
+   "title": "Distinct MMP Functions Drive Osteoclast Responses in Root Resorption via PDLF-Macrophage Crosstalk",
+   "journal": "Journal of endodontics",
+   "pub_date": "2026-12",
+   "authors": "Zadeh FA, Ali A, Wang Z et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Integrated in silico, in vitro, and in vivo analyses demonstrate distinct and potentially opposing roles for MMP-2 and -9 in root resorption. The findings suggest that MMP-9 promotes osteoclastogenesis, while showing that MMP-2 restrains it. MMP-9 localization to resorption lacunae supports further investigation of its inhibition as a therapy for external inflammatory root resorption.",
+   "summary_ar": "بحث هذا الدارسة الأدوار المحتملة والمختلفة لكل من إنزيمي MMP-2 و MMP-9 في تكوين الخلايا ناقلة العظم (Osteoclastogenesis) باستخدام نموذج زراعة مخبرية مشتركة ونموذج لجرذان إعادة زرع الأسنان المتأخر. أظهرت النتائج أن تثبيط MMP-9 يقلل بشكل ملحوظ من تكوين الخلايا ناقلة العظم في الظروف الالتهابية والامتصاصية، بينما أدى تثبيط MMP-2 إلى تعزيزه في ظروف معينة، مما يدل على أدوار مختلفة لهذين الإنزيمين.",
+   "takeaway_ar": "تشير النتائج إلى أن إنزيم MMP-9 يعزز تكوين الخلايا ناقلة العظم بينما يقيده إنزيم MMP-2، مما يدعم استكشاف تثبيط MMP-9 كعلاج محتمل لامتصاص الجذور الالتهابي الخارجي، مع ضرورة الحذر نظراً لأن الأدلة مستمدة من نماذج مخبرية وحيوانية.",
+   "title_ar": "وظائف إنزيمات مصفوفة الميتالوبروتينيز (Matrix metalloproteinases - MMPs) المتميزة تحفز استجابات الخلايا ناقلة العظم (Osteoclast) في امتصاص الجذور (Root resorption) عبر التفاعل المتبادل بين الخلايا الليفية للرباط اللثوي (Periodontal ligament fibroblasts - PDLFs) والخلايا البلعمية (Macrophages)",
+   "doi": "10.1016/j.joen.2026.12.007",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43228098/"
+  },
+  {
+   "pmid": "43227537",
+   "title": "Comparison of the shear bond strength of three attachment geometries - horizontal rectangular, vertical rectangular, and ellipsoid - fabricated using three composite materials - EverX Flow™, Tetric N-Ceram Bulk Fill, and Filtek Z350 XT for clear aligner therapy: An in vitro study",
+   "journal": "International orthodontics",
+   "pub_date": "2026-12",
+   "authors": "R P, Srinivasan D, Kannan R",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Composite material and attachment geometry, including their interaction, significantly influenced the SBS of clear aligner attachments. Tetric N-Ceram Bulk Fill combined with the horizontal rectangular geometry exhibited the highest mean SBS under the conditions of this in vitro study. However, SBS represents only one aspect of attachment performance, and these findings should not be interpreted as evidence of superior clinical performance.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1016/j.ortho.2026.101313",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43227537/"
+  },
+  {
+   "pmid": "43227044",
+   "title": "An Ultrasound-Responsive Nanocomposite Hydrogel for Sonodynamic Therapy of Periodontitis",
+   "journal": "ACS applied materials & interfaces",
+   "pub_date": "2026-12",
+   "authors": "Zhou Y, Chen Y, Guo S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "It mitigates local infection while improving osteogenesis‑related outcomes and shifting the periodontal microbiota toward a healthy‑like community as observed in this rat model. This work offers a promising biomaterial strategy for targeted periodontitis intervention.",
+   "summary_ar": "دُرس نظام هيدروجيل ذكي وقابل للحقن يعتمد على الشيتوزان (Chitosan) والديكستران المؤكسد (Oxidized Dextran) والمحمل بجسيمات أكسيد الزنك النانوية (ZnO@ZIF-8) ودواء ثنائي بوتاسيوم غليسيريزينات (Dipotassium Glycyrrhizinate) لعلاج التهاب الدواعم. تم اختبار هذا النظام في نموذج لحيوانات الفئران (Rat model) حيث وُجد أنه يولد أنواعاً تفاعلية من الأكسجين (Reactive Oxygen Species) تحت تأثير الموجات فوق الصوتية للقضاء على البكتيريا وإطلاق الدواء المضاد للالتهاب بشكل محكوم. أظهرت النتائج قدرة النظام على تقليل العدوى المحلية، وتحويل الخلايا البلعمية (Macrophages) إلى النمط المضاد للالتهاب، وتحسين تكوين العظام (Osteogenesis).",
+   "takeaway_ar": "يمثل هذا الهيدروجيل النانوي استراتيجية واعدة لعلاج التهاب الدواعم عبر تأثيرات مضادة للبكتيريا والالتهابات وتحسين صحة العظام، إلا أن النتائج اقتصرت على نماذج الفئران وتحتاج إلى مزيد من الدراسات السريرية لتأكيد فعاليتها.",
+   "title_ar": "هيدروجيل مركب نانوي (Nanocomposite Hydrogel) مستجيب للموجات فوق الصوتية (Ultrasound) لعلاج التهاب الدواعم (Periodontitis) بالاستجابة الديناميكية الصوتية (Sonodynamic Therapy)",
+   "doi": "10.1021/acsami.6c16338",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43227044/"
+  },
+  {
+   "pmid": "43226841",
+   "title": "Dentoalveolar characteristics of orthodontic patients with KIG grades D4 and D5 : A retrospective dental cast study",
+   "journal": "Journal of orofacial orthopedics = Fortschritte der Kieferorthopadie : Organ/official journal Deutsche Gesellschaft fur Kieferorthopadie",
+   "pub_date": "2026-12",
+   "authors": "Lisson JA, Lialiampis S, Hourfar J et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Patients with KIG grades D4 and D5 exhibited dentoalveolar characteristics comparable to Angle's original description of class II/1, but also showed additional dental properties. There were gradual differences in the severity of these properties between the groups. D5 patients tended to have more severe dental malposition.",
+   "summary_ar": "هَدَفَت هذه الدراسة بأثر رجعي لتحليل الخصائص السنخية السنية والإطباقية لـ 225 مريضاً تراوحت أعمارهم حول 11.41 عاماً ومصنفين ضمن درجات (KIG) D4 و D5 بسبب زيادة البروز الإضافي (overjet). أُجري القياس للبارامترات السهمية والعرضية والعمودية ونماذج الأسنان للمقارنة بين المجموعتين. أظهرت النتائج وجود تضيق أمامي وخلفي، وسوء إطباق خلفي ثنائي (bilateral distocclusion)، وعضة عميقة (overbite)، مع ميلان المرضى في الفئة D5 لإظهار انحرافات أشد.",
+   "takeaway_ar": "يُظهر مرضى الفئتين D4 و D5 خصائص مشابهة لسوء الإطباق من الصنف الثاني النوع الأول (Angle's Class II/1) مع تفاوت في شدتها، مما يبرز أهمية الفحص الشامل بغض النظر عن مؤشر التمويل وحده، رغم الحاجة لحذر في التعميم نظراً لطبيعة الدراسة بأثر رجعي.",
+   "title_ar": "الخصائص السنخية السنية (dentoalveolar characteristics) لمرضى تقويم الأسنان (orthodontic patients) من درجات مؤشر (KIG) D4 و D5: دراسة بأثر رجعي لنماذج الأسنان (dental cast)",
+   "doi": "10.1007/s00056-026-00706-1",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43226841/"
+  },
+  {
+   "pmid": "43226709",
+   "title": "Potential population-attributable incidence of cardiovascular disease associated with severe periodontitis at global, regional, and national levels: A modelling study with projections to 2040",
+   "journal": "Oral health & preventive dentistry",
+   "pub_date": "2026-12",
+   "authors": "Dai X, Chen L, Tao Y et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Severe periodontitis was associated with a substantial potential population-attributable burden of CVD and stroke. These findings underscore the potential importance of integrating periodontal health considerations into comprehensive cardiovascular care and strengthening collaboration between dental and cardiovascular care professionals.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.3290/j.ohpd.c_2881",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43226709/"
+  },
+  {
+   "pmid": "43226708",
+   "title": "Stunting and Dental Caries Experience in Children Aged 36-60 Months in a Rural Village of Central Tapanuli, Indonesia: A Cross-Sectional Study",
+   "journal": "Oral health & preventive dentistry",
+   "pub_date": "2026-12",
+   "authors": "Yanti GN, Siregar D, Yanni GN et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Greater stunting severity and older age were independently associated with higher caries experience, although they explained little of its variation. Stunted preschool children carry a largely untreated caries burden; thus, caries prevention and dental referral should be part of community stunting-reduction programmes.",
+   "summary_ar": "هدفت هذه الدراسة المقطعية إلى تقييم العلاقة بين حالة الطول بالنسبة لل العمر (Height-for-age) وتجربة تسوس الأسنان في الأسنان اللبنية (Primary dentition) لدى 174 طفلاً تتراوح أعمارهم بين 36-60 شهراً في منطقة ريفية بإندونيسيا. استُخدم مؤشر التسوس (def-t index) ومعايير منظمة الصحة العالمية لنمو الطفل، وتحليلات الانحدار الخطي المتعدد (Multiple linear regression). أظهرت النتائج أن زيادة حدة التقزم وزيادة العمر ترتبط بشكل مستقل بزيادة تجربة تسوس الأسنان، مع وجود عبء تسوس غير معالج إلى حد كبير.",
+   "takeaway_ar": "تشير هذه النتائج إلى أن الأطفال في سن ما قبل المدرسة المصابين بالتقزم يعانون من عبء تسوس أسنان كبير وغير معالج، مما يبرز الحاجة لدمج الوقاية من التسوس وتحويلات طب الأسنان ضمن برامج الحد من التقزم المجتمعية، مع ضرورة الحذر نظراً لأن عوامل التقزم والعمر فسّرت نسبة قليلة فقط من التباين في التسوس.",
+   "title_ar": "التقزم (Stunting) وتجربة تسوس الأسنان (Dental Caries Experience) لدى الأطفال في الفئة العمرية 36-60 شهراً في قرية ريفية في وسط تابانولي، إندونيسيا: دراسة مقطعية (Cross-Sectional Study)",
+   "doi": "10.3290/j.ohpd.c_2880",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43226708/"
+  },
+  {
+   "pmid": "43226328",
+   "title": "Assessment of gingival and systemic glucose dynamics during a glucose challenge in normoglycaemic individuals",
+   "journal": "Scientific reports",
+   "pub_date": "2026-12",
+   "authors": "Rodrigues AEA, Daly JD, Pelegrine AA et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Normoglycaemic individuals with periodontitis exhibit a distinct dynamic glucose response that is not reflected systemically. These findings provide evidence to support a potential role for local glucose dysregulation in periodontitis in normoglycaemic patients.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1038/s41598-026-81502-0",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43226328/"
+  },
+  {
+   "pmid": "43226086",
+   "title": "Trends and Age Distribution of Cleft-Related Surgical Procedures in Korea, 2014-2025: A Nationwide Study Using Health Insurance Data",
+   "journal": "The Cleft palate-craniofacial journal : official publication of the American Cleft Palate-Craniofacial Association",
+   "pub_date": "2026-12",
+   "authors": "Kim S, Lee MH, Kim J et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Birth cohorts preceding service years by 8-11 years declined less than contemporaneous births.ConclusionsLip and palate use declined, while alveolar use showed no comparable decline and became more concentrated at ages 5-9 years. Planning should assess these components separately and maintain access to surgical and orthodontic care as children grow, using procedure-specific volumes and age distributions alongside overall volume.",
+   "summary_ar": "هدفت هذه الدراسة الزمنية الاسترجاعية (Retrospective time-series study) التي اعتمدت على بيانات التأمين الصحي الوطنية في كوريا للفترة من يناير 2014 إلى ديسمبر 2025، إلى مقارنة الاتجاهات الزمنية لج(Reimbursed lip and palate repair) وإصلاح السنخ (Alveolar repair). أظهرت النتائج انخفاض معدلات استخدام جراحات الشفة والحنك، بينما لم يُظهر إصلاح السنخ انخفاضاً مماثلاً وأصبح أكثر تركيزاً في الفئة العمرية بين 5 و9 سنوات.",
+   "takeaway_ar": "تشير هذه النتائج إلى ضرورة التخطيط لكل إجراء جراحي بشكل منفصل مع الحفاظ على سهولة الوصول إلى الرعاية الجراحية وتقويم الأسنان (Orthodontic care) مع نمو الأطفال، مع ضرورة أخذ حدود الدراسة المتمثلة في الاعتماد على بيانات التأمين الصحية العامة دون السجلات الفردية بعين الاعتبار.",
+   "title_ar": "الاتجاهات والتوزيع العمر العمليات الجراحية المرتبطة بشق الحنك والشفة (Cleft-Related Surgical Procedures) في كوريا، 2014-2025: دراسة على مستوى الدولة باستخدام بيانات التأمين الصحي",
+   "doi": "10.1177/10556656261518329",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43226086/"
+  },
+  {
+   "pmid": "43226016",
+   "title": "Explainable machine learning and non-linear association of serum 25(OH)D with periodontitis in US adults",
+   "journal": "Acta odontologica Scandinavica",
+   "pub_date": "2026-12",
+   "authors": "Gao X, Tong C, Wang Y et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Higher serum 25(OH)D concentrations are independently and non-linearly associated with lower odds of periodontitis in US adults, with descriptive inflection regions near 50 and 75-80 nmol/L surrounded by statistical uncertainty. The accompanying nomogram represents a preliminary risk-stratification model with moderate discrimination that requires external validation and prospective evaluation before clinical implementation.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.2340/aos.v85.47402",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43226016/"
+  },
+  {
+   "pmid": "43224299",
+   "title": "Circadian rhythm disruption aggravates periodontitis by promoting M1 polarization via BMAL1 / IGF-1 signaling axis",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Li C, Yu R, Feng G et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Circadian rhythm disruption was associated with increased M1 macrophage polarization and aggravated periodontitis. The BMAL1/IGF-1 axis may contribute to macrophage-related inflammatory regulation in periodontitis. These findings suggest that targeting the periodontal circadian clock may represent a potential strategy for attenuating periodontal inflammation.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "",
+   "doi": "10.1186/s12903-026-10024-y",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43224299/"
+  }
+ ]
+}
