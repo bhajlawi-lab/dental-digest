@@ -1,0 +1,702 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T14:30+03:00",
+ "ai_summaries": true,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43238825",
+   "title": "Surface Modification of Clear Aligners: A Systematic Review of Antibacterial, Mechanical, and Biocompatibility Outcomes",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-12",
+   "authors": "Bugajska M, Szyszka-Sommerfeld L, Dziarnowska M et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The absence of clinical evidence limits recommendations for routine orthodontic use. Standardized testing and well-designed clinical trials are required to establish long-term effectiveness and safety.",
+   "summary_ar": "هدفت هذه المراجعة المنهجية لتقييم تأثير الطلاءات الوظيفية للأساطح على المصففات الشفافة وبوليمرات (polymers) المصففات في المضاضة للبكتيريا (antibacterial)، وتشكيل الغشاء الحيوى (biofilm)، والخصائص الميكانيكية، والتوافق الحيوي (biocompatibility). اتبعت الدراسة إرشادات (PRISMA 2020) وشملت 22 دراسة تجريبية (معظمها مخبرية in vitro). أظهرت النتائج أن الطلاءات الوظيفية قللت بشكل عام من حيوية الميكروبات والتصاقها وتشكيل الغشاء الحيوي (biofilm)، مع وجود تباين في الخواص الميكانيكية والتوافق الحيوي (biocompatibility) الذي أظهر سمية خلوية (cytotoxicity) مرتبطة بالتركيز ووقت التعرض.",
+   "takeaway_ar": "على الرغم من أن طلاءات أسطح المصففات تقدم خصائص واعدة مضادة للميكروبات، إلا أن غياب الأدلة السريرية واعتماد الأمان والفعالية على التركيبة يحتمان الحذر وعدم التوصية بالاستخدام الروتين بانتظار مزيد من التجارب السريرية.",
+   "title_ar": "تعديل أسطح المصففات الشفافة (Clear Aligners): مراجعة منهجية للنتائج المضادة للبكتيريا (antibacterial)، والميكانيكية، والتوافق الحيوي (biocompatibility)",
+   "doi": "10.3390/jfb17120671",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238825/"
+  },
+  {
+   "pmid": "43238770",
+   "title": "Chitosan-Based Therapeutic Strategies for Oral Disease Management: Mechanisms, Drug Delivery Systems, Dental Applications, and Translational Challenges",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-11",
+   "authors": "Shegu VRT, Yellatur CS, Thummala C",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Variability in material properties, stability, mechanical performance, and characterization limits comparisons across studies. Standardized formulation assessment and well-designed clinical studies are needed to determine its safety, efficacy, and clinical value in patients.",
+   "summary_ar": "استعرضت هذه الدراسة المرجعية خصائص البوليمر الحيوي الكيتوزان (Chitosan) –المشتق من الكيتين (Chitin)– وتطبيقاته في إدارة أمراض الفم، بما في ذلك خصائصه المضادة للميكروبات والالتهابات والأكسدة، ودوره في التئام الأنسجة. ناقشت المراجعة استخدام تركيبات مختلفة مثل الجسيمات النانوية (Nanoparticles) والهلاميات المائية (Hydrogels) لتوصيل الأدوية محلياً في حالات مثل تسوس الأسنان (Dental caries)، التهاب اللثة (Gingivitis)، والتهاب دواعم السن (Periodontitis). وأشارت النتائج إلى تنوع استخداماته في المواد السنية وهندسة الأنسجة، مع الإشارة إلى أن الأداء يتباين بناءً على خصائص المادة.",
+   "takeaway_ar": "يمثل الكيتوزان (Chitosan) مادة واعدة ومتعددة الاستخدامات في العلاجات الفموية وتوصيل الأدوية محلياً، إلا أن الأدلة الحالية تظل بمعظمها مرحلة ما قبل السريرية (Preclinical)، مما يتطلب إجراء دراسات سريرية مصممة جيداً لتحديد قيمته العلاجية وسلامته في المرضى.",
+   "title_ar": "الاستراتيجيات العلاجية القائمة على الكيتوزان (Chitosan) في إدارة أمراض الفم: الآليات، أنظمة توصيل الأدوية، التطبيقات السنية، والتحديات الانتقالية",
+   "doi": "10.3390/jfb17120617",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238770/"
+  },
+  {
+   "pmid": "43238259",
+   "title": "Oral Complications and Dental Management in Solid Organ Transplant Candidates and Recipients: A Systematic Review with Meta-Analysis",
+   "journal": "Clinics and practice",
+   "pub_date": "2026-12",
+   "authors": "Sardellitti L, Mitterhofer AP, Tallarico M et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "However, heterogeneity limits the estimation of population-wide disease prevalence and the assessment of dental intervention effectiveness and safety. Individualized dental management remains clinically relevant, while robust prospective studies are needed to establish evidence-based care strategies and their effects on transplant-related outcomes.",
+   "summary_ar": "هدفت هذه المراجعة المنهجية إلى تلخيص النتائج الصحية الفموية وتقييم الأدلة المتاحة حول الإدارة السنية الوقائية والعلاجية لمرضى زراعة الأعضاء الصلبة (Solid Organ Transplantation). شملت الدراسة 130 تقريراً وثقت مشكلات مثل أمراض دواعم السن (Periodontal disease) وتضخم اللثة الناجم عن الأدوية (Drug-induced gingival overgrowth)، وأظهر التحليل التلوي لسبع مجموعات من مرضى زراعة الكلى (Kidney transplant) أن معدل انتشار تضخم اللثة الناجم عن الأدوية بلغ 26.0%.",
+   "takeaway_ar": "تُظهر النتائج أهمية الإدارة السنية الفردية لمرضى زراعة الأعضاء الصلبة (Solid Organ Transplantation)، مع ضرورة الحذر نظراً لأن الأدلة الحالية تعاني من عدم التجانس وتتطلب دراسات مستقبلية أكثر قوة.",
+   "title_ar": "المضاعفات الفموية والإدارة السنية للمرشحين والمتلقين لزراعة الأعضاء الصلبة (Solid Organ Transplantation): مراجعة منهجية مع تحليل تلوي (Meta-Analysis)",
+   "doi": "10.3390/clinpract16120237",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238259/"
+  },
+  {
+   "pmid": "43237990",
+   "title": "Caries Prevalence and Associated Factors in Teeth Adjacent to Implant-Supported Fixed Prostheses: A Scoping Review",
+   "journal": "Diseases (Basel, Switzerland)",
+   "pub_date": "2026-12",
+   "authors": "Lastra-Prados P, Cortés-Bretón Brinkmann J, Bazal-Bonelli S et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: Caries in AT to ISFDPs was reported in the included studies, but evidence is exploratory, heterogeneous and mainly retrospective, and does not allow conclusions on associated factors or on the clinical significance of these associations. Prospective controlled studies with standardised diagnostic criteria are needed.",
+   "summary_ar": "هدفت هذه المراجعة النطاقية إلى مسح الأدبيات المتعلقة بانتشار تسوس الأسنان في الأسنان المجاورة (Adjacent Teeth) للتعويضات السنية الثابتة المدعومة بالزراعة واستكشاف العوامل المرتبطة به. شملت الدراسة 11 منشوراً (10 دراسات مستقلة، معظمها ذات طبيعة رصدیة (Observational) وتراجعية (Retrospective)). أظهرت النتائج أن انتشار التسوس تراوح بين 8.9% و13.3% على مستوى المرضى، وبين 5% و8.1% على مستوى الأسنان والتعويضات، وكانت الآفات تركزت بشكل رئيسي في الجهة الانسية (Mesial).",
+   "takeaway_ar": "على الرغم من الإبلاغ عن حالات تسوس في الأسنان المجاورة للتعويضات المدعومة بالزراعة، إلا أن الأدلة الحالية استكشافية وغير متجانسة مما يمنع الجزم بالعوامل المرتبطة بها، مما يستدعي إجراء دراسات مستقبلية خاضعة للرقابة (Controlled Studies).",
+   "title_ar": "انتشار تسوس الأسنان والعوامل المرتبطة بها في الأسنان المجاورة للتعويضات السنية الثابتة المدعومة بالزراعة (Implant-Supported Fixed Prostheses): مراجعة نطاقية (Scoping Review)",
+   "doi": "10.3390/diseases14120499",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237990/"
+  },
+  {
+   "pmid": "43237753",
+   "title": "Bone Replacement Grafts in Periodontal Regeneration: Biologically Active Materials or Space-Maintaining Scaffolds? A Critical Narrative Review",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-12",
+   "authors": "Balice G, Serroni M, Frisone A et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Whether the number of residual bony walls modifies the additional clinical attachment gain from grafting remains uncertain. Clinical attachment gain and radiographic defect fill alone cannot establish regeneration of the complete periodontal attachment apparatus.",
+   "summary_ar": "استعرضت هذه المراجعة النقدية الأدبيات المتعلقة باستخدام طُعوم استبدال العظام لعلاج العيوب العظمية داخل الأسنان (Intrabony Defects - IBDs)، مع التركيز على التجارب السريرية العشوائية والدراسات النسيجية البشرية. أظهرت النتائج أن الإجراءات التجديدية تحقق مكاسب في الارتباط السريري (Clinical Attachment Gains) تفوق إزالة التلوث المفتوحة، دون تفوق واضح لنوع طُعم معين، حيث تعمل معظم الطُعوم كسُسُف موصلة للعظام (Osteoconductive Scaffolds) للحفاظ على المساحة، بينما لا تثبت النتائج وحدها تجديد جهاز الارتباط اللثوي الكامل.",
+   "takeaway_ar": "لا توجد طُعوم متفوقة باستمرار، ولذا يجب الحذر لأن مكاسب الارتباط السريري وملء العيوب شعاعياً لا تثبت وحدها حدوث تجديد كامل لجهاز الارتباط اللثوي (Periodontal Attachment Apparatus).",
+   "title_ar": "طُعوم استبدال العظام في تجديد اللثة (Periodontal Regeneration): هل هي مواد نشطة بيولوجياً أم سُسُف للحفاظ على المساحة (Space-Maintaining Scaffolds)؟ مراجعة سردية نقدية",
+   "doi": "10.3390/dj14120844",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237753/"
+  },
+  {
+   "pmid": "43237752",
+   "title": "Patient-Facing Plaque-Disclosing Feedback During Active Fixed Orthodontic Treatment: A GRADE-Guided Systematic Review and Meta-Analysis of Randomized Trials",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-12",
+   "authors": "Abu-Zaid A, Alsaied RF, Alhajeri LH et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Estimates are imprecise and certainty is low or very low. Disclosure may be considered an adjunct to oral-hygiene instruction, but larger trials using consistent outcome measures and follow-up schedules are needed.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "الملاحظات المرئية للّويحة الجرثومية (Plaque-Disclosing) الموجهة للمريض أثناء العلاج التقويمي الثابت النشط: مراجعة منهجية وتحليل تلوي للتجارب العشوائية موجه بنظام (GRADE)",
+   "doi": "10.3390/dj14120843",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237752/"
+  },
+  {
+   "pmid": "43237744",
+   "title": "Cephalometric Changes in Incisor Inclination During Space Closure in Premolar Extraction Cases Treated with Clear Aligners Versus Fixed Appliances: A Systematic Review",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-12",
+   "authors": "Pili C, Ledda M, Ferrillo M et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: In the available studies, clear aligners were associated with greater maxillary incisor retroclination than fixed appliances, without significant differences in linear retraction. These findings are preliminary and require confirmation by well-designed prospective studies.",
+   "summary_ar": "هدفت هذه المراجعة المنهجية إلى تقييم التغيرات القياسية الرأسية في ميل القواطع أثناء إغلاق المسافات باستخدام الأجهزة التقويمية الشفافة مقارنة بالأجهزة الثابتة في حالات قلع الضواحك. شملت الدراسة تحليلاً لأربع دراسات استرجاعية تضم 230 مريضاً. أظهرت النتائج أن الأجهزة الشفافة ارتبطت بانقلاع أكبر في القواطع العلوية (Maxillary Incisor Retroclination) مقارنة بالأجهزة الثابتة، مع وجود خطر تحيز (Risk of Bias) مرتفع وأدلة ذات موثوقية منخفضة للغاية.",
+   "takeaway_ar": "تشير الأدلة الأولية الحالية إلى أن التقويم الشفاف قد يسبب ميلاً أكبر للخلف في القواطع العلوية مقارنة بالأجهزة الثابتة أثناء إغلاق مسافات القلع، إلا أن هذه النتائج تتطلب تأكيداً بمزيد من الدراسات المستقبلية عالية الجودة نظراً لضعف الأدلة المتاحة.",
+   "title_ar": "التغيرات القياسية الرأسية (Cephalometric Changes) في ميل القواطع (Incisor Inclination) أثناء إغلاق المسافات في حالات قلع الضواحك (Premolar Extraction) باستخدام المعالجات التقويمية الشفافة (Clear Aligners) مقارنة بالأجهزة الثابتة (Fixed Appliances): مراجعة منهجية",
+   "doi": "10.3390/dj14120835",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237744/"
+  },
+  {
+   "pmid": "43237733",
+   "title": "Cone-Beam Computed Tomography Assessment of Temporomandibular Joint Morphology: A Structured Narrative Review of Dentofacial, Pathological and Therapeutic Factors",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-12",
+   "authors": "Popa RL, Cândea AC, Stoicescu R et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Direct comparisons were limited by differences in study design, CBCT measurements and patient characteristics. Conclusions: Therefore, the CBCT findings should be interpreted in conjunction with clinical findings, and longitudinal studies employing standardised measurements are needed to differentiate adaptive from pathological remodelling.",
+   "summary_ar": "هدفت هذه المراجعة السردية إلى تجميع نتائج التصوير المقطعي المحوسب مخروطي الحزم (Cone-Beam Computed Tomography - CBCT) المتعلقة بشكل المفصل الصدغي الفكي (Temporomandibular Joint - TMJ). شملت الدراسة تحليلاً لـ 34 دراسة نُشرت بين عامي 2021 و2026. وأظهرت النتائج ارتباط الأنماط الهيكلية للوجه،فقدان الأسنان الخلفية، والإجراءات العلاجية بتغيرات في مورفولوجيا المفصل والتغيرات التنكسية، مع وجود تباين بين الدراسات.",
+   "takeaway_ar": "ينبغي تفسير نتائج التصوير المقطعي المحوسب مخروطي الحزم (CBCT) جنباً إلى جنب مع النتائج السريرية، نظراً لوجود اختلافات بين الدراسات والحاجة لمزيد من الأبحاث طويلة الأمد.",
+   "title_ar": "تقييم التصوير المقطعي المحوسب مخروطي الحزم (Cone-Beam Computed Tomography - CBCT) لشكل المفصل الصدغي الفكي (Temporomandibular Joint - TMJ): مراجعة سردية منظمة للعوامل الوجهية السنية، والمرضية، والعلاجية",
+   "doi": "10.3390/dj14120824",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237733/"
+  },
+  {
+   "pmid": "43237719",
+   "title": "Evidence of Viable Periodontal Pathogens in Extraoral Human Tissues: A Narrative Review",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-12",
+   "authors": "Aoyama N, Takuma R, Fujii T et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: While viable oral bacteria can reach and persist in specific extraoral tissues under certain clinical conditions, existing human evidence across the periodontal taxa examined remains heterogeneous and context-dependent. Applying a two-axis framework that separates analytical viability from oral provenance and disease causality prevents overinterpreting molecular detection as established pathogenic colonization.",
+   "summary_ar": "استهدفت هذه المراجعة السردية تقييم الأدلة الحالية حول وجود مسببات الأمراض اللثوية القابلة للحياة في الأنسجة البشرية خارج الفم (Extraoral Human Tissues). من خلال مراجعة الأدبيات حتى عام 2026، أظهرت النتائج توثيق وجود هذه الكائنات الحية في حالات سريرية محددة مثل التهاب شغاف القلب المعدي الحاد (Acute Infective Endocarditis)، وحالات المشيمة (Placental)، وسرطان القولون والمستقيم (Colorectal Cancer)، مع وجود تباين كبير في تصميم الدراسات والأساليب الميكروبيولوجية.",
+   "takeaway_ar": "رغم أن البكتيريا الفموية القابلة للحياة يمكن أن تصل إلى أنسجة خارج الفم، إلا أن الأدلة البشرية تظل متباينة، ويجب الحذر من تفسير الكشف الجزيئي على أنه استعمار ممرض مؤكد.",
+   "title_ar": "دليل على وجود مسببات الأمراض اللثوية القابلة للحياة في الأنسجة البشرية خارج الفم: مراجعة سردية (Narrative Review)",
+   "doi": "10.3390/dj14120812",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237719/"
+  },
+  {
+   "pmid": "43237713",
+   "title": "Titanium Particles and Local Immune Responses Relevant to Peri-Implantitis: A Systematic Review of Human Tissue and Laboratory Studies",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-12",
+   "authors": "Indilaite G, Sulaiman MA, Sakalauskas G et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: Titanium particles occur in peri-implant tissue and coincide with some inflammatory markers, but the evidence is limited and does not show that they cause peri-implantitis. Studies that quantify particles, measure the delivered dose, and include healthy controls are needed.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "جزيئات التيتانيوم والاستجابات المناعية المحلية ذات الصلة بالتهاب حول غرسات الأسنان: مراجعة منهجية لدراسات الأنسجة البشرية والمخبرية",
+   "doi": "10.3390/dj14120804",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237713/"
+  },
+  {
+   "pmid": "43237707",
+   "title": "Deep Margin Elevation: A Narrative Review with a Case Illustration",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-12",
+   "authors": "Hernandez AI, Zadeh MH, Jurado CA et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: DME can facilitate restoration of selected teeth when isolation, cervical adaptation, finishing, and periodontal compatibility are achievable. The material and design of the definitive restoration require independent justification; procedural feasibility should not be interpreted as long-term validation of a printed posterior restoration.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "رفع الهامش العميقة (Deep Margin Elevation): مراجعة سردية مع توضيح لحالة سريرية",
+   "doi": "10.3390/dj14120798",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237707/"
+  },
+  {
+   "pmid": "43237675",
+   "title": "Orthodontic Screw-Assisted Intermaxillary Fixation for Mandibular Fracture Fragments: A Narrative Review and Technical Rationale for a Proposed Intraoral Method",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-11",
+   "authors": "Boymurodov S, Iminov K, Yusupov S et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Whether it provides adequate fragment stabilization is unknown. Anatomical CBCT and cadaveric studies, biomechanical testing, and prospective clinical studies would be required before any clinical use could be considered.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "التثبيت بين الفكين بمساعدة مسامير التقويم لشظايا كسور الفك السفلي: مراجعة سردية والأساس التقني لطريقة مقترحة داخل الفم",
+   "doi": "10.3390/dj14120766",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237675/"
+  },
+  {
+   "pmid": "43237673",
+   "title": "Medication-Related Osteonecrosis of the Jaw: Potential Systemic Comorbidities and Local Risk Factors-A Systematic Review",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-11",
+   "authors": "Amjad A, Rehman H, Elshiyab S et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Zoledronic acid was the most commonly reported antiresorptive medication, while the mandible and Stage 2 MRONJ were most frequently reported. Further high-quality studies are needed to clarify the relative importance of individual risk factors to better guide prevention and management strategies in at-risk patients.",
+   "summary_ar": "هدفت هذه المراجعة المنهجية إلى تحديد عوامل الخطر المحلية والأمراض الجهازية المصاحبة التي تساهم في تطوير نخر عظام الفك المرتبط بالأدوية (MRONJ). شملت الدراسة تحليل بيانات من 233 دراسة تضم 43,061 مريضاً، حيث أظهرت النتائج أن الحالة تصيب غالباً الإناث كبار السن، وتبيّن أن حمض الزوليدرونيك (Zoledronic acid) وأدوية مضادات ارتشاف العظام (Anti-resorptive therapy) ومرض السرطان وهشاشة العظام (Osteoporosis) كانت الأكثر ارتباطاً بالحالة، إلى جانب إجراءات مثل خلع الأسنان (Tooth extraction).",
+   "takeaway_ar": "تشير هذه النتائج إلى ارتباط نخر عظام الفك (MRONJ) بعوامل خطر محددة مثل استخدام مضادات الارتشاف وخلع الأسنان، مما يتطلب الحذر السريري، مع الحاجة لمزيد من الدراسات عالية الجودة لتحديد الأهمية النسبية لكل عامل خطر بدقة.",
+   "title_ar": "نخر عظام الفك المرتبط بالأدوية (Medication-Related Osteonecrosis of the Jaw - MRONJ): الأمراض الجهازية المصاحبة المحتملة وعوامل الخطر المحلية - مراجعة منهجية",
+   "doi": "10.3390/dj14120764",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237673/"
+  },
+  {
+   "pmid": "43237532",
+   "title": "Peptide-based sensing strategies for protease detection in body fluids: current progress and future directions",
+   "journal": "Analytical methods : advancing methods and applications",
+   "pub_date": "2026-12",
+   "authors": "Balasubramonian Raji V, Harish A, Citartan M et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This review provides a comprehensive summary on the importance of proteases as biomarkers for numerous diseases and their advancements in peptide-based biosensing strategies integrating FRET, nanomaterials, electrochemical sensing and functionalized platforms. In addition, we have addressed the integration of peptide-based protease biosensors in point-of-care (POC)testing and wearable devices and their commercialization.",
+   "summary_ar": "استعرضت هذه الدراسة دور إنزيمات البروتياز كؤوساءم حيوية (Biomarkers) لمختلف الأمراض، والتحديات التي تواجه الطرق التقليدية مثل اختبار الانزيم المرتبط المناعي (ELISA). وناقشت المراجعة استراتيجيات الاستشعار الحيوي (Biosensing) القائمة على الببتيد والتي تدمج نقل طاقة الرنين لفورستر (FRET) والمواد النانوية (Nanomaterials) والمحولات الكهروكيميائية (Electrochemical transducers) لتحسين الكشف في سوائل الجسم والتطبيقات السريرية.",
+   "takeaway_ar": "توفر الحساسات الحيوية المعتمدة على الببتيد إمكانات واعدة لتشخيص الأمراض بسرعة وبتكلفة معقولة، إلا أن الأمر يتطلب مزيداً من التطوير السريري لتحويل هذه التقنيات إلى أجهزة قابلة للاستخدام السريري الفعلي.",
+   "title_ar": "استراتيجيات الاستشعار القائمة على الببتيد (Peptide-based) للكشف عن إنزيمات البروتياز (Proteases) في سوائل الجسم: التقدم الحالي والاتجاهات المستقبلية",
+   "doi": "10.1039/d6ay02272c",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237532/"
+  },
+  {
+   "pmid": "43241199",
+   "title": "Do endodontic sealers influence biofilm formation? An in vitro study using a 10-species polymicrobial model",
+   "journal": "Dental materials : official publication of the Academy of Dental Materials",
+   "pub_date": "2026-12",
+   "authors": "Kapralos V, Koutroulis A, Valen H et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The antimicrobial contribution of these sealers is largely confined to the period around setting and does not extend to mature in vitro biofilm formation. Sealers should be characterized after setting and against multispecies biofilms, because freshly mixed material and planktonic assays may overestimate their antimicrobial performance.",
+   "summary_ar": "هدفت هذه الدراسة المختبرية إلى تقييم تأثير أربعة أنواع من (Root canal sealers) ذات تركيبات كيميائية مختلفة وفي أربع مراحل تصلب مختلفة على تكوين (Biofilm) أولي وناضج مكون من 10 أنواع من البكتيريا. أظهرت النتائج أن مادتي (AH Plus) و(BioRoot RCS) قللتا من أعداد البكتيريا الحية في الأغشية الحيوية الأولية عند استخدامها بحالة الخلط الطازج والتصلب الأولي، بينما لم تُظهر مواد (GuttaFlow) أي تأثير يذكر على تكوين الغشاء الحيوي.",
+   "takeaway_ar": "يقتصر التأثير المضاد للميكروبات لهذه الحشوات غالباً على فترة التصلب ولا يمتد لمكافحة الأغشية الحيوية الناضجة مخبرياً، مما يعني أن الفحوصات المخبرية للمواد الطازجة قد تبالغ في تقدير كفاءتها السريرية.",
+   "title_ar": "هل تؤثر حشوات جذور الأسنان (Endodontic sealers) على تكوين الغشاء الحيوي (Biofilm)؟ دراسة مخبرية باستخدام نموذج متعدد الكائنات الحية",
+   "doi": "10.1016/j.dental.2026.12.019",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43241199/"
+  },
+  {
+   "pmid": "43240928",
+   "title": "The Relationship between Oral Health Status and Lung Age Difference: A Cross-Sectional Study",
+   "journal": "Acta medica Okayama",
+   "pub_date": "2026-12",
+   "authors": "Iwai K, Hiroshimaya T, Azuma T et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In a multivariable logistic regression analysis adjusting for potential confounders, lung age deterioration was independently associated with both poor chewing status (odds ratio [OR] 1.591, 95% confidence interval [CI]: 1.020-2.481) and poor oral hygiene status (OR 2.441, 95%CI: 1.186-5.026). These findings suggest that poor chewing status and poor oral hygiene status are associated with lung age deterioration in Japanese adults.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "العلاقة بين حالة صحة الفم وفرق عمر الرئة: دراسة مقطعية",
+   "doi": "10.18926/AMO/71712",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43240928/"
+  },
+  {
+   "pmid": "43239693",
+   "title": "Cariology in Older Adults: Oral Health as a Foundation for Healthy Aging",
+   "journal": "Journal (Canadian Dental Association)",
+   "pub_date": "2026-12",
+   "authors": "Kopycka-Kedzierawski DT, Arany S, Caprio TV et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Oral diseases share many common risk factors with other chronic noncommunicable diseases, underscoring the need for integrated approaches to prevention and care. This meeting report highlights key challenges, identifies opportunities for improving oral health outcomes among older adults, and calls for greater attention from clinicians, researchers, educators, and policymakers to address these emerging needs.",
+   "summary_ar": "يسلط هذا الملخص لاجتماع علمي الضوء على التحديات المتزايدة لصحة الفم لدى كبار السن، مع التركيز بشكل خاص على تسوس الأسنان (Dental caries) وعواقبه نظراً لاحتفاظ عدد متزايد من كبار السن بأسرانهم الطبيعية لفترات أطول. تشير الوتقيقة إلى ارتباط أمراض الفم بعوامل خطورة مشتركة مع الأمراض المزمنة غير السارية الأخرى، مما يؤكد الحاجة إلى نهج متكامل للوقاية والرعاية وتحسين نتائج صحة الفم.",
+   "takeaway_ar": "نظراً لأن الدراسة عبارة عن تقرير اجتماع وليست بحثاً تجريبياً، فينبغي على الأطباء الانتباه لضرورة دمج العناية بصحة الفم مع الوقاية من الأمراض المزمنة الأخرى لدى كبار السن المحتفظين بأسنانهم الطبيعية.",
+   "title_ar": "علم تسوس الأسنان (Cariology) لدى كبار السن: صحة الفم أساساً للشيخوخة الصحية",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43239693/"
+  },
+  {
+   "pmid": "43238819",
+   "title": "Influence of Implant-Abutment Connection Design and Abutment Material on Load Transfer in Implant-Supported Restorations: A 3D Finite Element Analysis",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-12",
+   "authors": "Lamfon H, Elshazly T, Elsheikh S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: Connection geometry governed load redistribution more strongly than abutment material: the hybrid Morse taper/internal hex connection shifted stress toward the implant-prosthetic complex and away from the peri-implant tissues, while abutment material primarily modulated deformation within the restorative components. These findings characterize the elastic biomechanical response of the investigated systems and do not establish…",
+   "summary_ar": "هدفت هذه الدراسة إلى تقييم التأثير المشترك لتصميم اتصال الغرسة-الدعامة ومادة الدعامة على السلوك البيوميكانيكي باستخدام 24 محاكاة لتحليل العناصر المحدودة (finite element simulations) تحت أحمال إكلينيكية مختلفة. أظهرت النتائج أن تصميم الاتصال كان له تأثير أكبر من مادة الدعامة، حيث قام الاتصال الهجين (hybrid Morse taper/internal hex) بتركيز الإجهادات داخل المكونات التعويضية ونقل إجهادات أقل إلى الأنسجة المحيطة بالغرسة (peri-implant tissues) مقارنة باتصال الأنبوب السداسي الداخلي (internal hex tube-in-tube)، بينما أثرت مواد الدعامة بشكل أساسي على التشوه في المكونات التعويضية.",
+   "takeaway_ar": "يشير تصميم اتصال الغرسة-الدعامة إلى توجيه توزيع الإجهادات بعيداً عن الأنسجة المحيطة بالغرسة، لكن هذه النتائج توضح فقط الاستجابة البيوميكانيكية المرنة ولا تثبت بالضرورة تكافؤ الأداء السريري طويل الأمد أو مقاومة الكسر.",
+   "title_ar": "تأثير تصميم اتصال الغرسة-الدعامة (implant-abutment connection) ومادة الدعامة (abutment material) على نقل الأحمال في التعويضات المدعومة بالغرسات: تحليل العناصر المحدودة ثلاثية الأبعاد (3D finite element analysis)",
+   "doi": "10.3390/jfb17120665",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238819/"
+  },
+  {
+   "pmid": "43238818",
+   "title": "Thread Distribution and Cortical Engagement in Pedicle Screw and Orthodontic Miniscrew Anchorage",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-12",
+   "authors": "Yi W, Wang Z, Wang W et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The three thicknesses indicated the direction of each effect and did not establish transition values. Thus, thread distribution is a choice about load routing, and cortical engagement is the geometric quantity that orders it.",
+   "summary_ar": "دحضرت هذه الدراسة كيف يؤثر تغيير توزيع القلاووظ (Threads) في مسامير العنق (Pedicle Screw) ومسامير التقويم الصغرى (Orthodontic Miniscrew) على الصلابة وننقل الأحمال باستخدام نماذج العناصر المحدودة (Finite-Element Models). أظهرت النتائج أن إعادة توجيه القلاووظ غيرت الصلابة بنسب طفيفة لم تتجاوز 1.4% لمسامير العنق و4.8% لمسامير التقويم، بينما أدت الظروف هشاشة العظام (Osteoporosis) إلى انخفاضات كبيرة بلغت بين 42% و62%، وأظهرت التحليلات أن الارتباط القشري (Cortical Engagement) يحدد مسار الأحمال.",
+   "takeaway_ar": "يعتبر توزيع القلاووظ خياراً لتوجيه الأحمال وليس لزيادة الصلابة، مع ضرورة الحذر نظراً لأن الدراسة اعتمدت على النماذج الحاسوبية ولم تثبت قيم انتقال سريرية قطعية.",
+   "title_ar": "توزيع القلاووظ (Threads) والارتباط القشري في مسامير العنق (Pedicle Screw) ومسامير التقويم الصغرى (Orthodontic Miniscrew Anchorage)",
+   "doi": "10.3390/jfb17120664",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238818/"
+  },
+  {
+   "pmid": "43238813",
+   "title": "Static Fracture Behavior of an Abutment Screw with an Integrated Retrieval Feature in External Hexagon and Internal Connection Implant Systems: An Exploratory In Vitro Characterization",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-12",
+   "authors": "Batista R, Alves N, Vaz M et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The system (connection and screw geometry), not the torque, determined the failure mode. Without a control screw lacking the retrieval chamber, the effect of the feature on strength could not be determined; control-group and fatigue tests are required.",
+   "summary_ar": "هدفت هذه الدراسة الاستكشافية المخبرية إلى تقييم سلوك التحمل للكسر لمسامير دعامة نموذجية تحتوي على واجهة استرجاع سداسية ثانوية. تم استخدام عينات من مسامير Ti-6Al-4V لأنظمة السداسي الخارجي والاتصال الداخلي، حيث رُبطت بالعزم الموصى به أو بعزم مفرط، ثم خضعت لاختبار التحميل حتى الفشل وفق معيار ISO 14801. أظهرت النتائج أن أنظمة السداسي الخارجي تعرضت لكسر مفاجئ، بينما أظهرت أنظمة الاتصال الداخلي تشوهاً لدناً وfailed بكسر مشترك، في حين أن زيادة عزم الربط لم تؤثر بشكل ملحوظ على القوة القصوى.",
+   "takeaway_ar": "يحدد تصميم نظام الغرسة وهندسة المسمار وليس عزم الربط نمط الفشل، وتظل هناك حاجة لاختبارات إضافية للمجموعات الضابطة واختبارات الإكلينيكية لتحديد التأثير الفعلي لميزة الاسترجاع على القوة.",
+   "title_ar": "سلوك الكسر الاستاتيكي لمسمار الدعامة (Abutment Screw) مع ميزة استرجاع مدمجة في أنظمة غرسات الأسنان (Dental Implants) ذات السداسي الخارجي (External Hexagon) والاتصال الداخلي (Internal Connection): توصيف استكشافي مخبري",
+   "doi": "10.3390/jfb17120659",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238813/"
+  },
+  {
+   "pmid": "43238801",
+   "title": "A Thermoresponsive Pullulan-Based Hydrogel for Local α-Mangostin Delivery in Experimental Periodontitis",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-12",
+   "authors": "Gao Y, Zou W, Fan B et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Histological examination at day 42 documented residual epithelial and inflammatory alterations and sparse alveolar trabeculae in the hydrogel-treated section. The formulation gelled below 37 °C and continued to release α-mangostin through 48 h in vitro.",
+   "summary_ar": "دُسِت إمكانية استخدام هيدروجيل مبني على البولولان لتوصيل دواء ألفا-مانغوستين محلياً في دواعم السن، حيث تم تقييم خصائصه الفيزيائية والحرارية، والنشاط المضاد للبكتيريا (Antibacterial activity) مخبرياً، والاستجابات المرتبطة بالالتهاب في خلايا الليف اللاسع اللثوية (Gingival fibroblasts) وأنسجة دواعم السن لدى الفئران. أظهرت النتائج أن المستحضَر تحول إلى هيدروجيل عند درجات حرارة بين 31.0 و33.5 درجة مئوية مع استمرار إطلاق الدواء لمدة 48 ساعة، وإظهار نشاط مضاد للبكتيريا تجاه بكتيريا مثل المكورات العنقودية الذهبية (Staphylococcus aureus) وبورفيروموناس جينجيفاليس (Porphyromonas gingivalis)، بينما لم تصل فروقات تعبير السيتوكينات (Cytokines) إلى دلالة إحصائية بعد تعديل دونيت.",
+   "takeaway_ar": "يقدم هذا الهيدروجيل المستجيب للحرارة نموذجاً واعداً لتوصيل الدواء محلياً، إلا أن الأدلة الحالية تقتصر على الدراسات المخبرية والحيوانية وتتطلب مزيداً من التقييم السريري قبل تطبيقها في الممارسة العملية.",
+   "title_ar": "هيدروجيل (Hydrogel) مبني على البولولان (Pullulan) ومستجيب للحرارة لتوصيل ألفا-مانغوستين (α-Mangostin) محلياً في التهاب دواعم السن (Periodontitis) التجريبي",
+   "doi": "10.3390/jfb17120646",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238801/"
+  },
+  {
+   "pmid": "43238800",
+   "title": "Comparison of Prosthetic Material Combinations Supported by Different Zygomatic and Dental Implant Configurations: A Finite Element Study",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-12",
+   "authors": "Ayaz B, Alkurt M",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "These findings suggest that both implant number and spatial distribution, together with prosthetic material selection, should be considered when planning zygomatic implant-supported full-arch rehabilitations to promote favorable biomechanical load distribution. However, the independent contributions of framework and veneering materials could not be determined.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "مقارنة بين تركيبات المواد التعويضية المدعومة بتكوينات مختلفة من زرعات عظم الوجنة والأسنان: دراسة العناصر المحدودة (Finite Element Study)",
+   "doi": "10.3390/jfb17120647",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238800/"
+  },
+  {
+   "pmid": "43238799",
+   "title": "Fatigue Behavior of a Superelastic NiTi V-Slot Orthodontic Bracket-A Finite Element and In Vitro Fatigue Study",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-12",
+   "authors": "Seidel CL, Stocker T, Mertmann M et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: Six of 21 NiTi V-slot bracket specimens completed 50,000 loading cycles without fracture under the investigated in vitro conditions; fifteen specimens fractured earlier. These findings provide an initial characterization of fatigue behavior under the tested loading conditions but do not establish clinical durability.",
+   "summary_ar": "هدفت الدراسة إلى تقييم العمر الافتراضي والمتانة الميكانيكية لحواضن تقويم الأسنان المصنوعة من سبيكة النيكل وتيتانيوم (NiTi) ذات الفتحة على شكل حرف V باستخدام محاكي المضغ التقويمي (Orthodontic Chewing Simulator - OCS) وتحليل العناصر المحدودة (FEA). أظهرت النتائج أن الإجهادات تركزت على أجنحة الحواضن، حيث انكسرت 15 عينة من أصل 21 قبل الوصول إلى 50,000 دورة، بينما نجحت 6 عينات في إكمال الدورات دون كسور، مع ملاحظة عدم وجود عتبة قوة واضحة تفصل بين الكسر والنجاح.",
+   "takeaway_ar": "تقدم الدراسة توصيفاً أولياً لسلوك الكلل لحواضن (NiTi) تحت ظروف المختبر، لكنها لا تثبت المتانة السريرية الفعلية ولا يمكن اعتمادها كدليل قاطع للاستخدام السريري.",
+   "title_ar": "سلوك الكلل (Fatigue Behavior) لحواضن تقويم الأسنان المصنوعة من سبيكة النيكل وتيتانيوم (Nickel Titanium - NiTi) ذات الفتحة على شكل حرف V: دراسة باستخدام التحليل العنصري المحدود (Finite Element Analysis - FEA) واختبارات الكلل المخبرية",
+   "doi": "10.3390/jfb17120644",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238799/"
+  },
+  {
+   "pmid": "43238778",
+   "title": "Calcium Hydroxide-Loaded Chitosan/Gelatin Nanocarriers: Physicochemical Characterization and In Vitro Antibiofilm Activity Against Fusobacterium Nucleatum",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-11",
+   "authors": "Alghofaily M, Al-Majed A, Almaarik BM et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "CH-loaded CS/GEL NCs produced lower biofilm biomass and a higher proportion of membrane-compromised bacteria in single-species biofilms of F. nucleatum on human radicular dentin than conventional CH paste at Day 14.",
+   "summary_ar": "هدفت الدراسة إلى تقييم النشاط المضاد للبكتيريا والغشاء الحيوي لحاملات نانوية (Nanocarriers) مكونة من الشيتوزان والجيلاتين (Chitosan/Gelatin) والمحملة بهيدروكسيد الكالسيوم (Calcium Hydroxide) ضد بكتيريا (Fusobacterium nucleatum). تم تحضير الحاملات النانوية وتوصيفها فيزيائياً وكيميائياً، وتقييم إطلاق المادة الفعالة ونشاطها المضاد للغشاء الحيوي (Biofilm) باستخدام صبغة الكريستال البنفسجي والمجهر الإلكتروني الماسح (SEM). أظهرت النتائج إطلاقاً مستداماً لهيدروكسيد الكالسيوم وانخفاضاً في كتلة الغشاء الحيوي مع زيادة نسبة البكتيريا ذات الأغشية المتضررة مقارنة بالمعجون التقليدي في اليوم الرابع عشر.",
+   "takeaway_ar": "قد توفر حاملات هيدروكسيد الكالسيوم النانوية إطلاقاً مستداماً وفعالية محسنة ضد الأغشية الحيوية البكتيرية مقارنة بالمعجون التقليدي، إلا أن هذه النتائج مخبرية وتحتاج إلى دراسات إكلينيكية لتأكيد فعاليتها السريرية.",
+   "title_ar": "حاملات النانو من الشيتوزان/الجيلاتين المحملة بهيدروكسيد الكالسيوم (Calcium Hydroxide-Loaded Chitosan/Gelatin Nanocarriers): التوصيف الفيزيائي والكيميائي والنشاط المضاد للغشاء الحيوي المخبري ضد الفوسوباكتيريم نيوكلياتوم (Fusobacterium nucleatum)",
+   "doi": "10.3390/jfb17120624",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238778/"
+  },
+  {
+   "pmid": "43238773",
+   "title": "The Effect of Surface Treatments on the Bond Strength of CAD/CAM Milled PEEK Posts: An In Vitro Study",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-11",
+   "authors": "Çam A, Adıgüzel Ö, Tekin S",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Adhesive failure predominated (64.7%). Among the evaluated protocols, etching with 98% sulfuric acid for one minute yielded the highest short-term push-out bond strength, while overall bonding performance decreased in the apical direction.",
+   "summary_ar": "هدفت هذه الدراسة المخبرية إلى تقييم تأثير تعديل الأسطح على قوة ترابط السحب (push-out bond strength) لأوتار بولي إيثر إيثر كيتون (PEEK) مع عاج الجذر (root dentin) في مستويات مختلفة. شملت العينة 52 ضحكاً سفلياً معالجاً لبياً قُسّمت إلى أربعة مجموعات: مجموعة ضابطة، وسفط الجسيمات الهوائية (airborne-particle abrasion)، وحمض الكبريتيك بنسبة 98%، ومحلول بيرانا. أظهرت النتائج أن المعالجة بحمض الكبريتيك أعطت أعلى قوة ترابط، بينما انخفضت قوة الترابط في الاتجاه القمي مقارنة بالمستوى التاجي.",
+   "takeaway_ar": "قد تحسن المعالجة بحمض الكبريتيك بنسبة 98% قوة الترابط قصيرة الأجل لأوتار بولي إيثر إيثر كيتون (PEEK)، ولكن نظراً لكونها دراسة مخبرية (in vitro)، يجب توخي الحذر عند تطبيق ذلك سريرياً.",
+   "title_ar": "تأثير المعالجات السطحية على قوة الترابط لأوتار بولي إيثر إيثر كيتون (Polyetheretherketone - PEEK) المصنوعة بنظام التصنيع بمساعدة الكمبيوتر (CAD/CAM): دراسة مخبرية",
+   "doi": "10.3390/jfb17120619",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238773/"
+  },
+  {
+   "pmid": "43238769",
+   "title": "Radiographic Assessment of Alveolar Ridge Changes Following the Application of the Novel Bone Substitute Material in Alveolar Ridge Preservation: The Interim Analysis of 10 Patients in a Prospective Clinical Study",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-11",
+   "authors": "Djinic Krasavcevic A, Milicic Lazic M, Cicmil S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The study was registered in a Clinical Trials database (NCT07500961) on 17 March 2026. The results of the present paper are interim results of the previously mentioned registered study.",
+   "summary_ar": "هدفت هذه الدراسة السريرية المستقبلية إلى تقييم السلامة، والتغيرات الشعاعية في أبعاد السنخ، وملء الفجوة العظمية، والالتئام النسيجي بعد استخدام مادة بديلة عظمية جديدة تعتمد على هيدروكسي أباتيت (Hydroxyapatite) ومغطاة ببولي (لاكتيد-كو-جلايكوليد) (ALBO-OS) في 10 مرضى (18 سنخاً). أظهرت النتائج الشعاعية بعد 4 أشهر انخفاضاً ملحوظاً في أبعاد الارتفاع والعرض للسنخ والصفحة العظمية الشدقية (Buccal bone plate)، مع تحقيق متوسط ملء للسنخ بنسبة 86.65%، وغياب الأحداث السلبية المتوسطة أو الشديدة.",
+   "takeaway_ar": "تُظهر مادة (ALBO-OS) قابلية للتطبيق السريري مع تغيرات بُعدية ضمن النطاق المعروف لمواد التطعيم الأخرى وغياب الآثار الجانبية الخطيرة قصيرة الأجل، إلا أن هذه النتائج غير المؤكدة تتطلب الحذر لكون الدراسة غير مسيطرة وبشريحة محدودة.",
+   "title_ar": "التقييم الشعاعي لتغيرات السنخ العظمي (Alveolar ridge) بعد تطبيق مادة بديلة عظمية جديدة في الحفاظ على السنخ (Alveolar ridge preservation): تحليل مؤقت لـ 10 مرضى في دراسة سريرية مستقبلية",
+   "doi": "10.3390/jfb17120615",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238769/"
+  },
+  {
+   "pmid": "43238768",
+   "title": "Assessment of Marginal Fit and 3D Internal Adaptation of Cobalt-Chromium Post-and-Core Restorations Fabricated Using Different Techniques for Endodontically Treated Teeth",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-11",
+   "authors": "Soliman M, Almohaimeed R, Almutairi S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Digital fabrication improved marginal adaptation compared with casting, and 3D printing also provided the closest and most uniform internal adaptation, including the apical third, where milling was least favorable. 3D printing may therefore be preferred when close adaptation along the full post space is required, although the clinical benefit of these differences needs to be confirmed by aging and clinical studies.",
+   "summary_ar": "هدفت هذه الدراسة إلى مقارنة التوافق الحفافي والتكيف الداخلي لتعويضات الوتد واللب المصنوعة من الكوبالت-كروم (Co-Cr) والمصنوعة بطرق الصب (casting) والتفریغ (milling) والطباعة ثلاثية الأبعاد (3D printing). شملت الدراسة 45 تعويضاً مقسمة بالتساوي على المجموعات الثلاث، حيث قيست الدقة الحفافية باستخدام مجهر رقمي والتكيف الداخلي عبر التصوير المقطعي الدقيق (micro-computed tomography). أظهرت النتائج أن مجموعتي التفريغ والطباعة حققتا دقة حفافية أفضل ملحوظة مقارنة بمجموعة الصب، بينما سجلت مجموعة الطباعة ثلاثية الأبعاد أفضل تكيف داخلي.",
+   "takeaway_ar": "تقدم تقنيات التصنيع الرقمي مثل التفريغ والطباعة تحسناً في التوافق الحفافي والداخلي مقارنة بالصب التقليدي، إلا أن الفوائد السريرية طويلة الأمد لا تزال بحاجة لتأكيدها عبر دراسات سريرية.",
+   "title_ar": "تقييم التوافق الحفافي (marginal fit) والتكيف الداخلي ثلاثي الأبعاد لتعويضات الوتد واللب (post-and-core restorations) المصنوعة من الكوبالت-كروم (Cobalt-Chromium) باستخدام تقنيات مختلفة للأنانبيب المعالجة لبياً",
+   "doi": "10.3390/jfb17120614",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238768/"
+  },
+  {
+   "pmid": "43238766",
+   "title": "Effects of Conventional Irrigation, Sequential Irrigation, and Continuous Chelation on Root Dentin Surface Roughness and Microhardness: An In Vitro Study",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-11",
+   "authors": "Arılı Öztürk E, Turan Gökduman C, Büyükgöze-Dindar M",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Overall, irrigation protocols differentially affected dentin surface properties, with no significant differences between continuous NaOCl/HEDP chelation and sequential protocols. These findings are limited to polished, exposed root dentin surfaces under laboratory conditions and should not be directly extrapolated to clinically irrigated root canals.",
+   "summary_ar": "قارنت هذه الدراسة المخبرية تأثير بروتوكولات الإرواء اللبي (Endodontic irrigation) المختلفة على خشونة سطح عاج الجذر وصلابته الدقيقة باستخدام 168 عينة عاجية مأخوذة من 84 ضرساً بشرياً مستخلصة موزعة على سبع مجموعات. أظهرت النتائج اختلافات معنوية بين المجموعات في تغيرات الخشونة والصلادة الدقيقة، حيث أدى استخدام حمض البيرواستيك (Peracetic acid - PAA) إلى أكبر زيادة عددية في الخشونة وأكبر انخفاض في الصلادة الدقيقة مقارنة بمجموعة الشاهد (Control)، بينما لم تُظهر تقنية الاستكيلاف المستمر بـ (HEDP) اختلافات معنوية عن البروتوكولات المتسلسلة.",
+   "takeaway_ar": "تؤثر بروتوكولات الإرواء المختلفة بشكل متباين في خصائص سطح العاج الجذري، ولكن نظراً لأن هذه النتائج تقتصر على أسطح عاجية مصقولة ومكشوفة في ظروف مخبرية، فلا ينبغي تعميمها مباشرة على قنوات الجذر المعالجة سريرياً.",
+   "title_ar": "تأثير الإرواء التقليدي، والإرواء المتسلسل، والاستكيلاف (Chelation) المستمر على خشونة سطح العاج الجذري (Root Dentin) وصلابته الدقيقة (Microhardness): دراسة مخبرية",
+   "doi": "10.3390/jfb17120612",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238766/"
+  },
+  {
+   "pmid": "43238764",
+   "title": "Topological Optimization of Subperiosteal Implants Under Three Fixation Strategies for Repairing a Patient-Specific Maxilla with Periodontitis: A Finite Element Analysis",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-11",
+   "authors": "Chen Q, Zhao S, Li H et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "However, in all three cases, the post-TO implants under the B-P fixation were found to have the lowest volume-averaged stress, 95th percentile stress, and maximum displacement among the three strategies, and comparable maximum stress to the P fixation. This suggests that the B-P fixation strategy can achieve a better mechanical stability, and that TO can be used to optimize implant volume and thus reduce the risk of implant exposure due to its…",
+   "summary_ar": "قامت هذه الدراسة بتقييم الأداء الميكانيكي لزرعات تحت السمحاق المصنوعة من سبائك التيتانيوم (Ti6Al4V) تحت ثلاث استراتيجيات تثبيت (الشدقي-الحنكي، الشدقي، والحنكي)، مع تطبيق التحسين الطوبولوجي (Topological Optimization) لتقليل حجم الزرعة مع الحفاظ على قوتها. استخدمت الدراسة نموذجاً للفك العلوي مستمداً من الأشعة المقطعية (CT) لمريض يعاني من التهاب الأنسجة الداعمة، وطبقت تحليل العناصر المحدودة لتقييم الإجهاد والإزاحة. أظهرت النتائج أن استراتيجية التثبيت الشدقي-الحنكي (Buccal-palatal fixation) حققت أفضل استقرار ميكانيكي وأقل إجهاد وإزاحة بعد التحسين الطوبولوجي.",
+   "takeaway_ar": "تشير هذه النتائج المخبرية إلى أن استراتيجية التثبيت الشدقي-الحنكي مع التحسين الطوبولوجي قد توفر استقراراً ميكانيكياً أفضل وتقلل من خطر انکشاف الزرعة، رغم الحاجة لمزيد من الدراسات السريرية لتأكيد هذه الفوائد.",
+   "title_ar": "التحسين الطوبولوجي لزرعات تحت السمحاق (Subperiosteal implants) تحت ثلاث استراتيجيات تثبيت لإصلاح الفك العلوي المخصص للمريض المصاب بالتهاب الأنسجة الداعمة (Periodontitis): تحليل العناصر المحدودة (Finite Element Analysis)",
+   "doi": "10.3390/jfb17120610",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238764/"
+  },
+  {
+   "pmid": "43238760",
+   "title": "Preserved Regenerative Osseointegration Despite Early Ovariectomy-Induced Trabecular Bone Loss",
+   "journal": "Journal of functional biomaterials",
+   "pub_date": "2026-11",
+   "authors": "Cunha Cervantes LC, Kampleitner C, Dos Santos Sanches N et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: Early OVX-induced trabecular bone loss was not accompanied by reduced regenerative osseointegration around DAE implants. The secondary surface comparison indicated reduced early implant integration with the tested SBF-ODN configuration relative to the DAE surface, without permitting attribution of this effect specifically to ODN.",
+   "summary_ar": "هدفت الدراسة إلى تقييم الالتزام العظمي التجديدي وعمليات الشفاء حول الغرسات السنية ذات الحفر المزدوج بالحمض (DAE) في نموذج لحيوانات الجرذان بعد استئصال المبيض (OVX)، مع مقارنتها بغرسات ذات طلاء سائل الجسم المحاكي-أوداناكاتيب (SBF-ODN). أظهرت النتائج أن الفقدان المبكر لعظم التربيق الناتج عن استئصال المبيض لم يترافق مع ضعف في الالتزام العظمي التجديدي حول غرسات (DAE)، بينما أظهرت الغرسات المطلية بـ (SBF-ODN) تكاملاً مبكراً أقل مقارنة بغرسات (DAE).",
+   "takeaway_ar": "يشير هذا البحث إلى أن فقدان العظم الجهازي لا يعكس بالضرورة ضعفاً في الشفاء والتكامل العظمي المحلي للغرسات، رغم ضرورة توخي الحذر في إسقاط هذه النتائج التجريبية على الممارسة السريرية البشرية.",
+   "title_ar": "الحفاظ على الالتزام العظمي التجديدي (Regenerative Osseointegration) على الرغم من فقدان عظم التربيق (Trabecular Bone Loss) الناجم عن استئصال المبيض (Ovariectomy) المبكر",
+   "doi": "10.3390/jfb17120606",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238760/"
+  }
+ ]
+}
