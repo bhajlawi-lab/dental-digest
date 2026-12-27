@@ -1,0 +1,455 @@
+{
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T14:05+03:00",
+ "ai_summaries": true,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43243287",
+   "title": "Evaluating Medicaid policy on silver diamine fluoride use to improve paediatric oral health: a protocol for a retrospective mixed-methods cohort study",
+   "journal": "BMJ open",
+   "pub_date": "2026-12",
+   "authors": "Swoboda CM, Nikahd M, Hyer JM et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Qualitative interviews will be completed with dentists, deidentified and stored on secure drives at the host university.Research reported in this publication was supported by the National Institute of Dental & Craniofacial Research of the National Institutes of Health under Award Number R01DE034379. This study has ethics approval through The Ohio State University Institutional Review Board (IRB ID: STUDY20251133 for secondary data and…",
+   "summary_ar": "تناولت الدراسة وضع بروتوكول لتقييم تأثير سياسات تعويض (Medicaid) لفلوريد ديامين الفضة (Silver diamine fluoride - SDF) على استخدام العلاج، ونتائج صحة الفم، واستخدام أطباء الأسنان له. ستعتمد المنهجية على تحليل بيانات (Medicaid) بأثر رجعي للفترة بين 2016 و2024 للأطفال من عمر 0 إلى 18 عاماً باستخدام تحليل الاختلاف في الاختلافات (differences-in-differences) ومطابقة درجات الميل، إلى جانب إجراء مقابلات نوعية مع أطباء الأسنان لتحديد العوامل المُسَهِّلة والمعيقة للاستخدام. نظراً لكون هذه الدراسة بروتوكولاً بحثياً، فلا توجد نتائج سريرية نهائية مسجلة حتى الآن.",
+   "takeaway_ar": "يقدم هذا البروتوكول إطاراً مستقبلياً لفهم أثر سياسات التغطية التأمينية على استخدام فلوريد ديامين الفضة (Silver diamine fluoride - SDF)، وينبغي انتظار النتائج الفعلية للدراسة قبل تغيير الممارسات السريرية.",
+   "title_ar": "تقييم سياسة برنامج (Medicaid) بشأن استخدام فلوريد ديامين الفضة (Silver diamine fluoride - SDF) لتحسين صحة الفم للأطفال: بروتوكول لدراسة أترابية بأهمية طرق مختلطة بأثر رجعي",
+   "doi": "10.1136/bmjopen-2026-121842",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243287/"
+  },
+  {
+   "pmid": "43243229",
+   "title": "Modulatory Effects of 808 and 915 nm Diode Lasers on the Inflammatory and Bone Remodeling-Related Genes of Human Periodontal Ligament Mesenchymal Stem Cells under Lipopolysaccharide-Induced Stress",
+   "journal": "Photodiagnosis and photodynamic therapy",
+   "pub_date": "2026-12",
+   "authors": "Teymoorzadeh H, Nadafpour N, Hakimiha N et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Under the present experimental conditions, PBM modulated the response of LPS-challenged PDLSCs in a parameter-dependent manner by affecting cellular metabolic activity and bone remodeling-associated transcript levels, without a detectable difference in DCF fluorescence at the assessed time point.",
+   "summary_ar": "هدفت هذه الدراسة المخبرية إلى تقييم التأثيرات المناعية وتعبير جينات إعادة تشكيل العظام للعلاج الضوئي الحيوي (PBM) باستخدام ليزر الديود بطولي موجة 808 و915 نانومتر على خلايا اللثة الجذعية الوسيطة البشرية (PDLSCs) المُحفزة بعديد السكاريد الشحمي (LPS). أُعرضت الخلايا لـ LPS ثُم عُرّضت لجلسات ليزر بطاقات مختلفة، وقِيست النشاطات الحيوية والتعبير الجيني. أظهرت النتائج أن العلاج الضوئي الحيوي حسّن النشاط الاستقلابي الخلوي وعدّل التعبير عن علامات الالتهاب مثل عامل نخر الورم ألفا (TNF-α) وجينات إعادة تشكيل العظام (RANKL وOPG) بطريقة تعتمد على المعلمات المستخدمة.",
+   "takeaway_ar": "يُظهر العلاج الضوئي الحيوي قدرة مخبرية على تعديل الاستجابة الالتهابية وإعادة تشكيل العظام في خلايا اللثة الجذعية (PDLSCs) بطريقة تعتمد على المعلمات، إلا أن هذه النتائج مخبرية بحتة وتحتاج إلى دراسات سريرية لتأكيد جدواها الإكلينيكية.",
+   "title_ar": "التأثيرات المعدلة لليزر الديود (Diode Lasers) بطولي موجة 808 و915 نانومتر على الجينات المرتبطة بالالتهاب وإعادة تشكيل العظام (Bone Remodeling) في خلايا اللثة الجذعية الوسيطة (PDLSCs) البشرية تحت إجهاد محفز بعديد السكاريد الشحمي (LPS)",
+   "doi": "10.1016/j.pdpdt.2026.105773",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243229/"
+  },
+  {
+   "pmid": "43243196",
+   "title": "Apical Periodontitis Burden in Rheumatoid Arthritis Across Alveolar Bone Loss and Serological Phenotypes: A Cross-sectional Study with Osteoarthritis Controls",
+   "journal": "Journal of endodontics",
+   "pub_date": "2026-12",
+   "authors": "Zhang J, Xie Q, Jin Y et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "RA was associated with greater tooth-level AP burden, with the RA-OA contrast most pronounced in low ABL and most apparent in seropositive, particularly RF-positive phenotypes. Clinical assessment of AP burden may benefit from considering ABL, serostatus, and inflammatory markers, pending prospective confirmation.",
+   "summary_ar": "قامت هذه الدراسة المقطعية بتقييم عبء التهاب الذروة السنية (AP) لدى 61 مريضاً مصاباً بالتهاب المفاصل الروماتويدي (RA) مقارنة بـ 62 من ضوابط التهاب المفاصل العظمي (OA). أظهرت النتائج أن انتشار التهاب الذروة السنية على مستوى المرضى لم يختلف بشكل كبير بين المجموعتين، لكن عدد الأسنان المصابة بالتهاب الذروة السنية (APT) كان أعلى في مجموعة التهاب المفاصل الروماتويدي، لا سيما لدى المرضى الذين يعانون من انخفاض فقدان العظم السنخي (ABL) وفي الأنماط الإيجابية المصلية خصوصاً العامل الروماتويدي (RF).",
+   "takeaway_ar": "قد يرتبط التهاب المفاصل الروماتويدي بزيادة عبء التهاب الذروة السنية على مستوى الأسنان، وخصوصاً لدى الحالات الإيجابية المصلية، مما يبرز أهمية مراعاة الحالة المصلية وفقدان العظم السنخي، في انتظار التأكيد المستقبلي.",
+   "title_ar": "عبء التهاب الذروة السنية (Apical Periodontitis) في التهاب المفاصل الروماتويدي (Rheumatoid Arthritis) عبر فقدان العظم السنخي (Alveolar Bone Loss) والأنماط الظاهرية المصليّة: دراسة مقطعية مع ضوابط التهاب المفاصل العظمي (Osteoarthritis)",
+   "doi": "10.1016/j.joen.2026.12.008",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243196/"
+  },
+  {
+   "pmid": "43243084",
+   "title": "Surgical Uprighting, Compared With Autotransplantation, Is Associated With Higher Survival of Eruption-Disturbed Mandibular Molars: A Retrospective Cohort Study",
+   "journal": "Journal of oral and maxillofacial surgery : official journal of the American Association of Oral and Maxillofacial Surgeons",
+   "pub_date": "2026-12",
+   "authors": "Nolte D, Dembinski P, Huth KC et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Surgical uprighting had an estimated 10-year survival of 98.5% and was associated with higher survival than autotransplantation; because treatment was selected intraoperatively (confounding by indication), autotransplantation is best viewed as a salvage option. Survival was similar in secondarily retained (ankylosed) and mechanically retained molars.",
+   "summary_ar": "هدفت هذه الدراسة الأترابية بأثر رجعي إلى مقارنة معدل بقاء الأسنان والنجاح السريري بين التقويم الجراحي والزرع الذاتي لعلاج اضطرابات بزوغ الأرحاء السفلية. شملت الدراسة 87 مريضاً (103 أرحاء) تمت متابعتهم لمدة متوسطها 72 شهراً. أظهرت النتائج أن التقويم الجراحي حقق معدل بقاء أعلى (98.6%) مقارنة بالزرع الذاتي (81.3%)، بالإضافة إلى تفوقه في نسبة النجاح السريري المركب.",
+   "takeaway_ar": "يُظهر التقويم الجراحي معدلات بقاء استثنائية لأرحاء الفك السفلي المضطربة في البزوغ مقارنة بالزرع الذاتي، مع ضرورة الأخذ في الاعتبار تحيز اختيار العلاج أثناء العمل الجراحي (confounding by indication) والذي يجعل الزرع الذاتي خياراً بديلاً.",
+   "title_ar": "التقويم الجراحي (Surgical Uprighting) مقارنة بالزرع الذاتي (Autotransplantation) يرتبط بمعدل بقاء أعلى للأرحاء السفلية المضطربة في البزوغ (Eruption-Disturbed Mandibular Molars): دراسة أترابية بأثر رجعي (Retrospective Cohort Study)",
+   "doi": "10.1016/j.joms.2026.12.001",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243084/"
+  },
+  {
+   "pmid": "43243081",
+   "title": "Clinical and Radiographic Evaluation of Local Application of Melatonin on Postoperative Outcomes After Surgical Removal of Impacted Mandibular Third Molar: A Randomized Controlled Study",
+   "journal": "Journal of oral and maxillofacial surgery : official journal of the American Association of Oral and Maxillofacial Surgeons",
+   "pub_date": "2026-12",
+   "authors": "Al Jammal MZ, Eid MH, Younis AA",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Intrasocket melatonin was associated with lower day-3 pain after adjustment. No statistically significant differences were identified in other adjusted comparisons, facial edema, or relative bone-density changes. Larger trials are warranted to confirm these preliminary findings.",
+   "summary_ar": "دُرست تأثيرات التطبيق الموضعي للميلاتونين في السنخ على تقليل الألم والتورم ووظيفة الفك بعد جراحة الأسنان. شملت الدراسة العشوائية المفتوحة 20 مريضاً تم تقسيمهم إلى مجموعة تلقت الميلاتونين ومجموعة ضابطة بدون علاج إضافي. أظهرت النتائج انخفاضاً ملحوظاً في الألم في اليوم الثالث لدى مجموعة الميلاتونين، بينما لم تُسجل فروق ذات دلالة إحصائية في التورم أو كثافة العظام النسبية.",
+   "takeaway_ar": "قد يساعد التطبيق الموضعي للميلاتونين في تقليل الألم على المدى القصير بعد جراحة الضرس الثالث، ولكن هناك حاجة لدراسات أوسع لتأكيد هذه النتائج الأولية.",
+   "title_ar": "التقييم السريري والشعاعي للتطبيق الموضعي لمادة الميلاتونين (Melatonin) على النتائج بعد الجراحة لإزالة السضرس الثالث السفلي المنطمر (Impacted mandibular third molar): دراسة عشوائية محكومة",
+   "doi": "10.1016/j.joms.2026.12.004",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243081/"
+  },
+  {
+   "pmid": "43242802",
+   "title": "Effects of cannabidiol on human periodontal ligament and gingival fibroblast cells",
+   "journal": "Archives of oral biology",
+   "pub_date": "2026-12",
+   "authors": "Vivatbutsiri P, Kornsuthisopon C, Photichailert S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "CBD differentially modulates cell responses. CBD did not enhance cell proliferation or migration and only modestly upregulated early osteogenic markers. Further studies, particularly under inflammatory conditions and in vivo, are required to clarify the underlying mechanisms and determine its clinical relevance.",
+   "summary_ar": "هدفت هذه الدراسة إلى التحقيق في تأثيرات الكانابيديول (CBD) على خلايا الرباط السنوي (PDL) وخلايا الأرومة الليفية اللثوية (GF)، مع التركيز على تكاثر الخلايا، والتمايز العظمي (Osteogenic differentiation)، والتعبير الجيني المرتبط بالالتهاب. عولجت الخلايا بتركيزات مختلفة من الكانابيديول (CBD)، وأُجريت فحوصات لحيويتها، وهجرتها، والتعبير الجيني، والترسب المعدني، إضافة إلى التسلسل النسخي (Transcriptome). أظهرت النتائج أن الكانابيديول (CBD) لم يحفز تكاثر الخلايا أو هجرتها، وأدى إلى زيادة طفيفة فقط في علامات التمايز العظمي المبكر في خلايا الرباط السنوي (PDL) دون زيادة مقابلة في الترسب المعدني.",
+   "takeaway_ar": "لا يظهر الكانابيديول (CBD) حالياً أدلة قوية على تعزيز التكاثر الخلوي أو تكوين العظام، وهناك حاجة لمزيد من الدراسات السريرية وتحت الظروف الالتهابية لتحديد أي أهمية سريرية محتملة.",
+   "title_ar": "تأثيرات الكانابيديول (Cannabidiol - CBD) على خلايا الرباط السنوي (Periodontal ligament - PDL) وخلايا الأرومة الليفية اللثوية (Gingival fibroblast - GF)",
+   "doi": "10.1016/j.archoralbio.2026.106837",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242802/"
+  },
+  {
+   "pmid": "43237683",
+   "title": "Agreement Between Automated Cephalometric Analysis and Expert-Performed Manual Digital Tracing: A Comparative Study",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-11",
+   "authors": "Mihăilescu R, Cocoș DI, Suciu I et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "However, agreement was parameter-dependent, with substantial individual-level disagreement for selected measurements, particularly NL/ML. These findings support clinician verification of diagnostically relevant measurements and caution against assuming interchangeability solely on the basis of high ICC values.",
+   "summary_ar": "هدفت هذه الدراسة الاسترجاعية إلى تقييم التوافق بين التحليل القياسي الرأسي التلقائي عبر برنامج (AudaxCEPH) والتخطيط الرقمي اليدوي الذي أجراه أخصائي تقويم أسنان (Orthodontics) لـ 97 صورة شع جانبية. أظهرت النتائج توافقاً عالياً في التصنيف الهيكل الساجي (Sagittal skeletal classification) ومعامل ارتباط ممتاز في العديد من القياسات، إلى جانب تقليل ملحوظ في وقت التحليل، في حين لوحظ اختلاف ملحوظ بين الطريقتين في بعض القياسات الفردية مثل (NL/ML).",
+   "takeaway_ar": "يوفر التحليل التلقائي ببرنامج (AudaxCEPH) توفيراً كبيراً في الوقت ودقة عامة عالية، لكنه يتطلب التحقق السريري من القياسات الفردية نظراً لوجود اختلافات محتملة في بعضها.",
+   "title_ar": "التوافق بين التحليل القياسي الرأسي (Cephalometric Analysis) التلقائي والتخطيط الرقمي اليدوي بواسطة الخبير: دراسة مقارنة",
+   "doi": "10.3390/dj14120774",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237683/"
+  },
+  {
+   "pmid": "43237677",
+   "title": "Effect of Hydration Methods on Epithelial Integrity of Gingival Tissues: A Pilot Histological Study",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-11",
+   "authors": "Tsai CL, Kakar E, Chen CF et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: Saline-based hydration effectively preserves epithelial integrity up to 30 min, suggesting a clinically relevant window for optimal graft manipulation and transplantation. Extended hydration results in progressive degradation regardless of hydration method, highlighting the importance of timely tissue processing and transfer.",
+   "summary_ar": "هدفت هذه الدراسة إلى تقييم تأثير طرق ومدة الترطيب على سلامة النسيج الظهاري للأنشجة الطرية المأخوذة خلال جراحة دواعم السن (Periodontal Surgery). شملت الدراسة 80 عينة نسيجية قُسِّمت إلى مجموعة بدون وسط (NM)، ومجموعة مغمورة بمحلول ملحي (SSG)، ومجموعة موضوعة بين شاش مرطب بمحلول ملحي (MGG)، وتم تقييمها نسيجياً بعد فترات زمنية مختلفة. أظهرت النتائج أن الحفظ بالمحلول الملحي يحافظ بشكل ملحوظ على سلامة الظهارة حتى 30 دقيقة مقارنة بالمجموعة الضابطة، بينما يحدث تدهور ظهاري واسع بعد 60 دقيقة في جميع المجموعات بغض النظر عن طريقة الترطيب.",
+   "takeaway_ar": "يوفر الترطيب بمحلول ملحي نافذة زمنية تصل إلى 30 دقيقة للحفاظ على سلامة الطعم (Graft)، مما يؤكد أهمية سرعة معالجة الأنسجة نظراً لحدوث تدهور تدريجي بعدها، مع ضرورة أخذ محدودية هذه الدراسة الاستطلاعية بعين الاعتبار.",
+   "title_ar": "تأثير طرق الترطيب على سلامة الظهارة (Epithelial Integrity) لأنسجة اللثة (Gingival Tissues): دراسة نسيجية (Histological Study) استطلاعية",
+   "doi": "10.3390/dj14120768",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237677/"
+  },
+  {
+   "pmid": "43237676",
+   "title": "Gas-Chromatographic Halitosis Phenotypes in E-Cigarette, Heated Tobacco, and Cigarette Users: A Cross-Sectional Study",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-11",
+   "authors": "Bita RG, Pantor M, Benchea M et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: All nicotine products were associated with objective halitosis, with differences in clinical and volatile sulfur compound profiles. Salivary and periodontal assessment may improve clinical evaluation; prospective studies and external validation of the prediction model in independent cohorts are needed.",
+   "summary_ar": "هدفت هذه الدراسة المقطعية التي شملت 252 بالغاً إلى مقارنة رائحة الفم الكريهة الموضوعية ومستويات المركبات الكبريتية المتطايرة (Volatile Sulfur Compounds) بين مستخدمي السجائر الإلكترونية، ومنتجات التبغ الساخن، والسجائر التقليدية، والأشخاص غير المستخدمين. أُجريت التقييمات باستخدام الفحص الحسي، والكروماتوغرافيا الغازية (Gas Chromatography)، ومعدل تدفق اللعاب (Salivary Flow)، وفحص اللثة (Periodontal Examination). أظهرت النتائج أن جميع منتجات النيكوتين ارتبطت بزيادة معدلات رائحة الفم الكريهة مقارنة بغير المستخدمين، مع وجود اختلافات في الملفات الكيميائية الحيوية والسريرية لكل منتج.",
+   "takeaway_ar": "ترتبط كافة منتجات النيكوتين بزيادة رائحة الفم الكريهة ذات الخصائص المختلفة، مما يبرز أهمية تقييم اللعاب واللثة في العيادة، مع الحاجة إلى دراسات مستقبلية لتأكيد هذه النتائج.",
+   "title_ar": "أنماط رائحة الفم الكريهة (Halitosis) المقاسة بالكروماتوغرافيا الغازية لدى مستخدمي السجائر الإلكترونية (E-Cigarettes)، ومنتجات التبغ الساخن (Heated Tobacco Products)، والسجائر التقليدية (Cigarettes): دراسة مقطعية",
+   "doi": "10.3390/dj14120767",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237676/"
+  },
+  {
+   "pmid": "43237469",
+   "title": "Association of Smokeless Tobacco (Maras Powder) and Cigarette Use With Pulpal Electrical Thresholds and Evoked Pain: A Matched Cross-Sectional Study",
+   "journal": "Journal of oral rehabilitation",
+   "pub_date": "2026-12",
+   "authors": "Başkan B, Uzunkaya M, Öztürk HK et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "general",
+     "label": "عام"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "MP use was associated with site-dependent differences in pulpal EPT thresholds in clinically healthy teeth. Away from the placement site, MP users had lower thresholds than smokers and controls; within MP users, contact-tooth thresholds were higher than non-contact thresholds. Differences in evoked pain were less consistent. MP exposure may need tooth-level characterisation; this pattern's diagnostic relevance requires testing in diseased teeth.",
+   "summary_ar": "هدفت هذه الدراسة المقطعية التي شملت 75 رجلاً إلى مقارنة عتبات الحساسية اللبية الكهربائية والألم المستثار بين مستخدمي مسحوق الماراس (MP) والمدخنين وغير المستخدمين. أُجري اختبار اللب الكهربائي (Electric pulp test - EPT) وتقييمات الألم باستخدام مقياس التناظر البصري (Visual analogue scale - VAS) في الأسنان ذات الصلة. أظهرت النتائج أن مستخدمي مسحوق الماراس لديهم عتبات أقل في الأسنان البعيدة مقارنة بالمدخنين والمجموعات الضابطة، بينما كانت العتبات أعلى في الأسنان القريبة من موقع الاستخدام.",
+   "takeaway_ar": "يرتبط استخدام التبغ غير المدخن (Maras powder) باختلافات في عتبات الحساسية اللبية الكهربائية تعتمد على موقع الاستخدام في الأسنان السليمة سريرياً، مما يتطلب تقييم الأسنان على مستوى السن الواحد بينما تبقى الأهمية التشخيصية بحاجة للاختبار في الأسنان المريضة.",
+   "title_ar": "ارتباط استخدام التبغ غير المدخن (مسحوق ماراس - Maras powder) والسجائر بعتبات اللب الكهربائية والألم المستثار: دراسة مقطعية متطابقة",
+   "doi": "10.1111/joor.70419",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237469/"
+  },
+  {
+   "pmid": "43237341",
+   "title": "Neutrophil phenotypic heterogeneity in peri-implant crevicular fluid across healthy implants, mucositis, and peri-implantitis",
+   "journal": "Journal of periodontology",
+   "pub_date": "2026-12",
+   "authors": "Chuquimez-Ventura CV, Montuori ACM, Pantigozo-Morán FL et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This study provides the first phenotypic identification of neutrophil subtypes in PICF. The predominance of CD11b+CD16+ in the peri-implantitis group supports their role in chronic inflammation, while higher levels of CD62L+CD16+ neutrophils in the healthy group suggests a regulatory function contributing to homeostasis, indicating distinct immune profiles across peri-implant conditions.",
+   "summary_ar": "هدفت هذه الدراسة المستعرضة إلى توصيف ومقارنة الملامح الظاهرية للعدلات في السائل اللثوي حول الغرسات عبر حالات الصحة، والتهاب الغشاء المخاطي، والتهاب حول الغرسات لـ 50 عينة تم تحليلها. أظهرت النتائج ارتفاعاً ملحوظاً في نسبة العدلات الحية وCD11b+CD16+ في مجموعة التهاب حول الغرسات مقارنة بالمجموعات الأخرى، بينما كانت العدلات من نوع CD62L+CD16+ أكثر شيوعاً في الحالة الصحية.",
+   "takeaway_ar": "تشير هذه النتائج إلى وجود ملفات مناعية متميزة للعدلات مرتبطة بحالات الغرسات المختلفة، حيث تدعم سيادة العدلات المفعلة دورها في الالتهاب المزمن، مع ضرورة الحذر في تفسير الأدلة لكون الدراسة استعرضية.",
+   "title_ar": "التنوع الظاهري للعدلات (Neutrophils) في السائل اللثوي حول الغرسات (Peri-implant crevicular fluid) في حالات الصحة، التهاب الغشاء المخاطي (Mucositis)، والتهاب حول الغرسات (Peri-implantitis)",
+   "doi": "10.1002/jper.70238",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237341/"
+  },
+  {
+   "pmid": "43237139",
+   "title": "As-received surface morphology and local elemental characteristics of metallic and ceramic orthodontic bracket slots",
+   "journal": "Acta of bioengineering and biomechanics",
+   "pub_date": "2026-12",
+   "authors": "Słomion M, Koczorowski W, Mazurkiewicz A",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The comparative analysis distinguished characteristic surface and elemental features across the five bracket products. These product-level differences and localized compositional heterogeneities provide a useful reference for subsequent tribological, corrosion, and biofilm investigations of bracket-archwire systems.",
+   "summary_ar": "هَدَفَت الدراسة إلى مقارنة أسطح مجارى تقويم الأسنان الجديدة من خمسة منتجات معدنية وخزفية لتحديد الاختلافات في مورفولوجيا السطح (surface morphology) والخصائص العنصرية. استُخدم المجهر الإلكتروني الماسح (scanning electron microscopy) ومطيافية الأشعة السينية تشتت الطاقة (energy-dispersive X-ray spectroscopy) لفحص خمسة منتجات شملت الفولاذ المقاوم للصدأ (stainless steel)، والتيتانيوم (titanium)، والألومينا متعددة البلورات وأحادية البلورات (polycrystalline and monocrystalline alumina). أظهرت النتائج تبايناً واضحاً في التشطيبات السطحية والتوزيع العنصري بين المنتجات المختلفة، حيث كانت أسطح الألومينا أحادية البلورات الأكثر تجانساً.",
+   "takeaway_ar": "تُظهر هذه الدراسة وجود فروق سطحية وتركيبية بين أنواع حواضن التقويم المختلفة عند الاستلام، مما يوفر مرجعاً مفيداً للدراسات المستقبلية حول التآكل وتراكم البكتيريا، رغم الحاجة لأبحاث سريرية إضافية لتحديد تأثير ذلك إكلينيكياً.",
+   "title_ar": "مورفولوجيا السطح عند الاستلام والخصائص العنصرية المحلية لمجارى تقويم الأسنان (orthodontic bracket slots) المعدنية والخزفية",
+   "doi": "10.37190/abb/2026/0001",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237139/"
+  },
+  {
+   "pmid": "43239386",
+   "title": "Favorable Radiographic Outcomes with Histological Evidence of Residual Graft: HA/PLGA in Periodontal Defect Treatment and Alveolar Ridge Preservation-A Case Report",
+   "journal": "Reports (MDPI)",
+   "pub_date": "2026-12",
+   "authors": "Milicic Lazic M, Djinic Krasavcevic A, Danilovic V et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "No fibrous encapsulation of the graft particles, inflammatory cell infiltration, or foreign-body reaction was detected in the examined sample. Conclusions: Based on the short-term clinical and radiographic observations of the single case, ALBO-OS was well tolerated when used for alveolar ridge preservation and periodontal defect filling, though causal or comparative conclusions cannot be drawn without controlled clinical trials.",
+   "summary_ar": "بحث هذا التقرير حالة مريض يبلغ من العمر 56 عاماً خضع لجراحة تجديد دواعم السن (Periodontal Regenerative Surgery) واستخراج سن مع الحفاظ على العظم السنخي (Alveolar Ridge Preservation) باستخدام بديل عظمي (ALBO-OS) مع غشاء كولاجين (Collagen Membrane). أظهرت النتائج الشعاعية والنسجية بعد ستة أشهر تحسناً في عمق العيب ونقلاً كافياً لأبعاد العظم لتركيب الغرسات، مع ملاحظة وجود جزيئات طعم متبقية دون تفاعل التهابي.",
+   "takeaway_ar": "يشير هذا التقرير إلى أن استخدام (ALBO-OS) كان جيد التحمل في الحفاظ على العظم السنخي وعلاج العيوب حول السنية، إلا أنه لا يمكن الجزم بوجود أدلة سببية أو مقارنة لعدم وجود تجارب سريرية محكومة.",
+   "title_ar": "النتائج الشعاعية الملائمة مع الأدلة النسيجية على وجود طعم متبقٍ: استخدام (HA/PLGA) في علاج العيوب حول السنية (Periodontal Defect) والحفاظ على العظم السنخي (Alveolar Ridge Preservation) - تقرير حالة",
+   "doi": "10.3390/reports9040442",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43239386/"
+  },
+  {
+   "pmid": "43239370",
+   "title": "Isolated Hypoglossal Nerve Palsy Associated with a Probable Upper Cervical Spinal Epidural Abscess and Streptococcus Intermedius Bacteremia",
+   "journal": "Reports (MDPI)",
+   "pub_date": "2026-12",
+   "authors": "Akamatsu Y, Kakehi E, Yasuda R et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "S. intermedius bacteremia warrants investigation for potential infectious sources, including odontogenic infections, and deep-seated infectious foci.",
+   "summary_ar": "تناول تقرير حالة مريضة تبلغ من العمر 71 عاماً عانت من صداع مستمر وتطور لاحقاً إلى ألم في الرأس والرقبة مع عسر تلظّظ وعسر البلع، وتم تشخيصها بشلل العصب تحت اللسان المعزول نتيجة خراج محتمل فوق الجافية في الفقرات العلوية للرقبة وتجرثم الدم. أظهر تصوير الرنين المغناطيسي (MRI) للعنق آفة فوق الجافية في المستوى (C1-C2)، وتلقت المريضة مضادات حيوية وريدية أدت إلى تحسن سريري ملحوظ واختفاء الأعراض خلال فترة المتابعة.",
+   "takeaway_ar": "يشير هذا التقرير إلى ضرورة الاشتباه بوجود خراج فوق الجافية العنقي العلوي عند مرضى شلل العصب تحت اللسان المعزول المصحوب بألم الرقبة والالتهاب الجهازي، مع الأخذ بعين الاعتبار أن الأدلة مستمدة من تقرير حالة فردية.",
+   "title_ar": "شلل العصب تحت اللسان (Hypoglossal Nerve Palsy) المعزول المرتبط باحتمال وجود خراج فوق الجافية في العمود الفقري العنقي العلوي (Upper Cervical Spinal Epidural Abscess) وتجرثم الدم بالمكورات السبحية الوسيطة (Streptococcus Intermedius Bacteremia): تقرير حالة",
+   "doi": "10.3390/reports9040426",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43239370/"
+  },
+  {
+   "pmid": "43237756",
+   "title": "Preprosthetic Bimaxillary Surgery and Simultaneous Bone Reconstruction of a Severely Atrophic Maxilla: A Case Report",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-12",
+   "authors": "Soulès G, Galvez P, Riehl F et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Nine months after placement, all eight implants were in function, and the patient was satisfied. Conclusions: In this single case, the approach was technically feasible without extraoral harvesting, corrected the skeletal discrepancy and enabled a provisional fixed prosthesis emerging from natural gingiva (FP1), with a favorable short-term outcome.",
+   "summary_ar": "تمت دراسة تقرير حالة لمريضة تبلغ من العمر 44 عاماً تعاني من ضمور شديد في الفك العلوي واهتمام بإعادة التأهيل. شمل التدخل الجراحي إجراء عملية (Le Fort I osteotomy) مع تطعيم عظمي، و(bilateral sagittal split osteotomy)، وحصد العظم الفكي، أعقبها بعد أربعة أشهر وضع ثمانية غرسات (Implants). أظهرت النتائج نجاح الإجراء تقنياً مع تحقيق التحسن الهيكلي والوظيفي واستقرار الغرسات بعد تسعة أشهر ودون عدوى.",
+   "takeaway_ar": "قد تكون هذه التقنية المجمعة في مرحلة جراحية واحدة مجدية لتصحيح التناقضات الهيكلية وإعادة التأهيل بـغرسات (Implants) دون حاجة لحصد عظم من خارج الفم، ولكن نظراً لكونها تقرير حالة (Case Report)، فإن الأدلة محدودة وتتطلب حذراً في التعميم السريري.",
+   "title_ar": "جراحة الفكين (Bimaxillary Surgery) قبل التعويضات وإعادة بناء العظم (Bone Reconstruction) للفك العلوي (Maxilla) المضمحل بشدة: تقرير حالة",
+   "doi": "10.3390/dj14120847",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237756/"
+  },
+  {
+   "pmid": "43237746",
+   "title": "Simultaneous Implant Placement and Guided Bone Regeneration Using Carbonate Apatite and Autogenous Bone for a Large Buccal Defect: A Case Report with More than 7 Years of Follow-Up",
+   "journal": "Dentistry journal",
+   "pub_date": "2026-12",
+   "authors": "Tanaka H, Ohtani M, Kawasaki Y et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Conclusions: The implant-supported prosthesis remained functional more than 7 years after simultaneous implant placement and augmentation using CO3Ap despite an episode of titanium mesh exposure. However, this single case does not establish the independent efficacy of CO3Ap, an optimal mixing ratio, or the extent of graft replacement by bone.",
+   "summary_ar": "استعرضت هذه الدراسة تقرير حالة لمريض يبلغ من العمر 60 عاماً خضع لعملية وضع فوري للغرسة السنية (Dental Implant) مع إجراء تجديد عظمي باستخدام حبيبات أباتيت الكربونات (Carbonate Apatite) والعظم الذاتي بنسبة 3:7، مدعومة بشبكة تيتانيوم (Titanium Mesh) وغشاء قابل للامتصاص (Resorbable Membrane) لعلاج عيب كبير في الجانب الشدقي. على الرغم من حدوث انكشاف جزئي لشبكة التيتانيوم التي تم إزالتها في الجراحة الثانية، إلا أن التاج الخزفي (Zirconia Crown) ظل وظيفياً وسليماً دون مضاعفات إضافية لمدة تجاوزت 7 سنوات من وضع الغرسة.",
+   "takeaway_ar": "يُظهر هذا التقرير نجاحاً وظيفياً طويل الأمد لاستخدام أباتيت الكربونات مع العظم الذاتي في تجديد العظام، ولكنه يبقى تقرير حالة فردية لا يثبت الفعالية المستقلة للمادة أو النسب المثلى للخلط.",
+   "title_ar": "الوضع الفوري للغرسة وزراعة العظام الموجهة (Guided Bone Regeneration) باستخدام أباتيت الكربونات (Carbonate Apatite) والعظم الذاتي (Autogenous Bone) لعيوب شديدة في الجانب الشدقي (Buccal Defect): تقرير حالة مع متابعة لأكثر من 7 سنوات",
+   "doi": "10.3390/dj14120837",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237746/"
+  },
+  {
+   "pmid": "43236556",
+   "title": "Surgical Management of Eruption Disturbances in Maxillary Central Incisors: A Report of Two Adolescent Cases Involving Odontogenic Obstructions",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Saloui S, Elhouari B, Elkhalfi Z et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "While spontaneous eruption may occur after the removal of the obstruction, orthodontic traction is often necessary to achieve optimal alignment. In the absence of standardized clinical protocols, further high-quality studies are needed to guide the management of these complex cases.",
+   "summary_ar": "تناولت هذه الدراسة التحديات السريرية والاستراتيجيات العلاجية المتعلقة بتدبير القواطع المركزية الفكية المنحشرة (Impacted) لدى المراهقين نتيجة عوائق سنية المنشأ مثل الأورام الأسنانية (Odontomas) أو الأسنان الزائدة (Supernumerary teeth). استعرض البحث حالتين سريرיות لتسليط الضوء على أهمية التشخيص المبكر والتعاون بين جراحي الفم وأخصائيي تقويم الأسنان (Orthodontists). خلص التقرير إلى أن إزالة العائق قد يتبعها بزوغ تلقائي، إلا أن السحب التقويمي (Orthodontic traction) غالباً ما يكون ضرورياً لتحقيق الاصطفاف الأمثل.",
+   "takeaway_ar": "يؤكد هذا التقرير على أهمية التدخل المبكر والتعاون متعدد التخصصات لإدارة الأسنان المنحشرة، مع ضرورة الحذر نظراً لافتقار الحالة إلى بروتوكولات قياسية والحاجة لدراسات إضافية.",
+   "title_ar": "التدبير الجراحي لاضطرابات البزوغ في القواطع المركزية الفكية (Maxillary Central Incisors): تقرير حالتين لمراهقين تتضمنان عوائق سنية المنشأ (Odontogenic Obstructions)",
+   "doi": "10.7759/cureus.120121",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43236556/"
+  },
+  {
+   "pmid": "43236545",
+   "title": "Cone-Beam Computed Tomography (CBCT)-Assisted Non-surgical Endodontic Management of a Fused Maxillary Anterior Tooth With a Supernumerary Tooth: A Report of Two Cases",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Nangia D, Dinkar S, Anthrayose P et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The use of cone-beam computed tomography (CBCT) preoperatively and dental operating microscope intraoperatively proved essential in assessing the complex, non-standard internal anatomy, ensuring precise diagnosis and predictable treatment outcomes. Knowledge about the evaluation and management of such tooth anomalies is essential for any clinician for appropriate diagnosis and effective management.",
+   "summary_ar": "يصف هذا التقرير حالتين سريريتين لتدبير اندماج تشوهي بين سن علوي أمامي دائم وسن زائد (Supernumerary tooth). تم استخدام التصوير الطبقي المحور المخروطي للأشعة (CBCT) ومجهر جراحة الأسنان (Dental operating microscope) لتقييم التشريح الداخلي المعقد بدقة وتحقيق نجاح علاجي. نظراً لكونها دراسة تقرير حالتين، فإن الأدلة المستمدة منها محدودة ولا يمكن تعميمها على نطاق واسع.",
+   "takeaway_ar": "يُظهر استخدام التصوير الطبقي المحور المخروطي للأشعة (CBCT) ومجهر الأسنان فائدة كبيرة في التشخيص وعلاج تشوهات اندماج الأسنان المعقدة، مع ضرورة الحذر نظراً لكون الدراسة مقتصرة على تقرير حالتين.",
+   "title_ar": "التدبير العلاجي اللبي (Endodontic) غير الجراحی بمساعدة التصوير الطبقي المحور المخروطي للأشعة (Cone-Beam Computed Tomography - CBCT) لسن علوي أمامي ملتحم مع سن زائد: تقرير حالتين",
+   "doi": "10.7759/cureus.120119",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43236545/"
+  },
+  {
+   "pmid": "43235392",
+   "title": "Biomechanical analysis of mandibular second molar with varying distal alveolar bone defects: a finite element study with two illustrative clinical cases",
+   "journal": "BMC oral health",
+   "pub_date": "2026-10",
+   "authors": "Si Y, Li Z, Ren Q et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Following the extraction of the third molar, it is recommended to promptly undertake selective occlusal adjustment where clinically indicated or bone augmentation based on the clinical examination and severity of alveolar bone loss centered at the distal region of the second molar. After this, enhancing the occlusal relationship through appropriate orthodontic management can be beneficial.",
+   "summary_ar": "هدفت الدراسة إلى تحليل الأداء الميكانيكي الحيوي للضرس السفلي الثاني تحت قوى إطباقية مختلفة في وجود مستويات متفاوته من عيوب العظم السنخي البعيدي. تم إنشاء نماذج ثلاثية الأبعاد بالعناصر المحدودة لتقييم خمسة مستويات من العيوب، وأظهرت النتائج أن إزاحة السن زادت تدريجياً مع زيادة عيوب العظم، بينما أدى التعرض الكامل للجذر إلى تصاعد كبير في إجهاد العاج (Dentin stress).",
+   "takeaway_ar": "تشير النتائج إلى أهمية التعديل الإطباقي الانتقائي أو ترقيع العظم (Bone augmentation) عند حدوث فقدان شديد في العظم السنخي البعيدي بعد قلع ضرس العقل، مع ضرورة توخي الحذر لكون الدراسة تعتمد على نماذج هندسية حاسوبية.",
+   "title_ar": "التحليل الميكانيكي الحيوي (Biomechanical analysis) للضرس السفلي الثاني مع عيوب العظم السنخي (Alveolar bone defects) البعيدة المتفاوتة: دراسة العناصر المحدودة (Finite element study) مع حالتين سريريتين توضيحيتين",
+   "doi": "10.1186/s12903-026-10003-3",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235392/"
+  }
+ ]
+}
