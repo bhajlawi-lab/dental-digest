@@ -1,0 +1,167 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T15:56+03:00",
+ "ai_summaries": true,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43244305",
+   "title": "Inflammasome Checkpoints in Endodontic Disease: A Translational Evidence-Mapping Review and Conceptual Framework for Stage-Specific Host-Response Modulation",
+   "journal": "International endodontic journal",
+   "pub_date": "2026-12",
+   "authors": "Fernández-Grisales R, Hatipoğlu FP, Botero TM et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Inflammasome checkpoints provide a hypothesis-generating framework for investigating whether biological timing may influence opportunities for host-response modulation in endodontic disease. The proposed checkpoint-disease-stage associations are conceptual extrapolations, not validated clinical thresholds or established biological transitions. Future endodontic studies should test these associations using stage-specific biomarkers and direct…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "نقاط تفتيش الجسيمات الالتهابية (Inflammasome Checkpoints) في أمراض اللب: مراجعة لتخطيط الأدلة الانتقالية وإطار عمل مفاهيمي لتعديل استجابة المضيف الخاصة بالمرحلة",
+   "doi": "10.1111/iej.70340",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43244305/"
+  },
+  {
+   "pmid": "43244299",
+   "title": "The Effectiveness of CBCT in Assessing the Outcome of Primary Root Canal Treatment and Retreatment: A Systematic Review and Meta-Analysis",
+   "journal": "International endodontic journal",
+   "pub_date": "2026-12",
+   "authors": "Brochado Martins JF, Taha N, Dagassan D et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "CBCT classified fewer teeth as healed or successful than PR, particularly under strict criteria. However, whether all such findings represent clinically relevant persistent disease remains uncertain.",
+   "summary_ar": "هدفت هذه المراجعة المنهجية والتحليل التلوي إلى قياس الاختلافات بين التصوير المقطعي المحوسب مخروطي الحزم (CBCT) والصور الشعاعية ذروية السن (PR) في تصنيف شفاء ذروة السن ونجاح العلاج من خلال تحليل 10 دراسات. أظهرت النتائج أن جهاز (CBCT) يصنف أعداداً أقل من الأسنان على أنها ناجحة أو شفيت مقارنة بـ (PR)، خاصة عند تطبيق معايير صارمة، مع وجود أدلة ذات يقين منخفض.",
+   "takeaway_ar": "يُظهر (CBCT) معدلات نجاح وشفاء أقل مقارنة بـ (PR) في علاج جذور الأسنان (Root Canal Treatment)، ولكن يبقى من غير المؤكد ما إذا كانت هذه النتائج تمثل بالضرورة مرضاً مستمراً ذا صلة سريرية.",
+   "title_ar": "فعالية التصوير المقطعي المحوسب مخروطي الحزم (CBCT) في تقييم نتائج علاج قناة الجذر الأساسي وإعادة المعالجة: مراجعة منهجية وتحليل تلوي",
+   "doi": "10.1111/iej.70336",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43244299/"
+  },
+  {
+   "pmid": "43244488",
+   "title": "Is Orofacial Myofunctional Imbalance Associated With Facial Aging? Evidence From Functional and Morphological Assessment",
+   "journal": "Journal of oral rehabilitation",
+   "pub_date": "2026-12",
+   "authors": "Rossi G, Velardo C, Sellitto G et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Orofacial myofunctional imbalance was significantly associated with signs of facial aging in healthy adults. However, the cross-sectional design does not allow causal or temporal inferences. Longitudinal studies are needed to clarify the direction and clinical implications of this relationship.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "هل يرتبط الخلل الوظيفي العضلي الوجهي (Orofacial Myofunctional Imbalance) شيخوخة الوجه؟ أدلة من التقييم الوظيفي والمورفولوجي",
+   "doi": "10.1111/joor.70421",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43244488/"
+  },
+  {
+   "pmid": "43244487",
+   "title": "Association Between Sleep Quality and Oral and Periodontal Health in Patients Suffering From Chronic Diseases",
+   "journal": "Journal of oral rehabilitation",
+   "pub_date": "2026-12",
+   "authors": "Carra MC, Mansour N, Toko-Kamga L et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Poor subjective sleep quality was associated with several self-reported oral and periodontal outcomes, particularly gingival recession and food impaction, in patients with chronic diseases.",
+   "summary_ar": "هدفت هذه الدراسة المستعرضة (Cross-sectional analysis) لتقييم العلاقة بين جودة النوم الذاتية ونتائج صحة الفم واللثة لدى 10,759 بالغاً من الأفراد المصابين بأمراض مزمنة. أظهرت النتائج أن جودة النوم الضعيفة مرتبطة بزيادة احتمالية فقدان الأسنان، وانحسار اللثة (Gingival recession)، وانحشار الطعام (Food impaction).",
+   "takeaway_ar": "تشير هذه النتائج إلى ارتباط جودة النوم الضعيفة بمشاكل صحة الفم واللثة لدى مرضى الأمراض المزمنة، مع ضرورة الحذر نظراً لاعتماد الدراسة على بيانات مقدّمة ذاتياً.",
+   "title_ar": "الارتباط بين جودة النوم والصحة الفموية واللثوية (Periodontal) لدى المرضى الذين يعانون من أمراض مزمنة (Chronic Diseases)",
+   "doi": "10.1111/joor.70418",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43244487/"
+  },
+  {
+   "pmid": "43244365",
+   "title": "Generative AI in Orthodontic Scholarship: A Scoping Review of Emerging Evidence and Editorial Policy Context",
+   "journal": "European journal of dental education : official journal of the Association for Dental Education in Europe",
+   "pub_date": "2026-12",
+   "authors": "Marya A, Nalabothu P, Akyalcin S et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This review identified a limited and heterogeneous evidence base on AI-assisted academic writing and related applications in orthodontics and dentistry. Writing- and citation-focused studies reported concerns regarding reference accuracy and AI-detection performance, while broader educational studies provided adjacent evidence. General publisher-style AI disclosure policies were identified, but orthodontic-specific operational guidance…",
+   "summary_ar": "استهدفت هذه المراجعة النطاقية تجميع الأدلة الحالية حول الكتابة الأكاديمية بمساعدة الذكاء الاصطناعي في تقويم الأسنان (Orthodontics)، وتحديد مخاوف النزاهة الأخلاقية. اعتمدت المراجعة على منهجية (JBI) وشملت ستة مصادر فقط من أصل 1972 سجلاً تمت مراجعتها. أظهرت النتائج مخاوف عدة أبرزها توليد مراجع وهمية أو غير دقيقة (حيث بلغت نسبة المراجع الصحيحة 15.76% فقط في إحدى الدراسات)، وسوء تمثيل المؤلفين، فضلاً عن غياب توجيهات تشغيلية خاصة بتقويم الأسنان في سياسات المجلات حتى سبتمبر 2025.",
+   "takeaway_ar": "تشير الأدلة المحدودة إلى وجود مخاطر جوهرية تتعلق بدقة المراجع والموثوقية عند استخدام الذكاء الاصطناعي التوليدي في الكتابة الأكاديمية لتقويم الأسنان (Orthodontics)، مما يتطلب حذراً شديداً ومراجعة بشرية دقيقة للمحتوى نظراً لضعف الأدلة المتاحة حالياً.",
+   "title_ar": "الذكاء الاصطناعي التوليدي (Generative Artificial Intelligence) في الأبحاث التقويمية: مراجعة نطاقية (Scoping Review) للأدلة الناشئة وسياق السياسات التحريرية",
+   "doi": "10.1111/eje.70373",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43244365/"
+  },
+  {
+   "pmid": "43244306",
+   "title": "Differential Effects of Cigarette Smoke and Two Heated Tobacco Aerosols on Gingival and Periodontal Fibroblasts",
+   "journal": "Journal of applied toxicology : JAT",
+   "pub_date": "2026-12",
+   "authors": "Silva R, Grenho L, Páscoa R et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "HTP aerosols are not biologically inert and induce product- and cell-type-dependent functional alterations in periodontal fibroblasts, although less pronounced than those caused by cigarette smoke. These findings support the importance of evaluating individual device-stick combinations when assessing periodontal risks associated with emerging heated tobacco technologies.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "الآثار التفاضلية لدخان السجائر ورذاذ نوعين من تبغ التسخين على خلايا اللثة والألياف حول السنية (Periodontal Fibroblasts)",
+   "doi": "10.1002/jat.70551",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43244306/"
+  },
+  {
+   "pmid": "43243915",
+   "title": "Inhibitory effect of nano-based root canal irrigant with different ratios on four different endodontic pathogens with cell viability analysis",
+   "journal": "Dental materials journal",
+   "pub_date": "2026-12",
+   "authors": "Alobaidy SS, Sharki AM, Alansari SAS et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The biocompatibility of 1% CuONP at 1:2, 1:32, and 1:64 dilutions was significantly higher than 5.25% NaOCl (p<0.05). The 1% CuONP solution is a stable mixture that shows pathogen-specific antimicrobial effects and minimal toxicity.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "التأثير المثبط لمحلول غرس قنوات الجذر النانوي بنسب مختلفة على أربعة مسببات للأمراض اللبية مع تحليل حيوية الخلايا",
+   "doi": "10.4012/dmj.2026-241",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243915/"
+  }
+ ]
+}
