@@ -1,0 +1,706 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T15:18+03:00",
+ "ai_summaries": true,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43247630",
+   "title": "Digital workflow in In-House Clear Aligner therapy: clinical applications and evidence gaps-a scoping review",
+   "journal": "Frontiers in dental medicine",
+   "pub_date": "2026-12",
+   "authors": "Kamboj S, M N K, K V A",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In-house digital workflows for clear aligner therapy are feasible and can achieve clinically acceptable short-term outcomes. However, evidence remains heterogeneous and largely experimental. Standardized workflow reporting, well-powered multicentre randomized trials, long-term follow-up, and rigorous material safety assessments are needed to establish clinical reliability and broader applicability.",
+   "summary_ar": "هدفت هذه المراجعة النطاقية إلى مسح الأدلة المتاحة حول سير العمل الرقمي، وبروتوكولات التصنيع، والتطبيقات السريرية لعلاج تقويم الأسنان الشفاف داخل العيادة (In-House Clear Aligner therapy). شملت الدراسة تحليلاً لـ 24 دراسة استوت معايير الاختيار من أصل 346 سجلاً أُجري البحث عنها في قواعد البيانات الإلكترونية. أظهرت النتائج أن التقويمات المصنوعة بالحرارة (Thermoformed aligners) والمطبوعة مباشرة (Directly printed aligners) حققت دقة قصيرة الأجل متقاربة في سوء الإطباق (Malocclusion) البسيط إلى المعتدل، مع وجود تباين في التحكم بعزم الدوران (Torque control) والحركات المعقدة والحاجة لبروتوكولات أمان حيوي.",
+   "takeaway_ar": "يُعد سير العمل الرقمي الداخلي لعلاج التقويم الشفاف قابلاً للتطبيق ويحقق نتائج سريرية مقبولة على المدى القصير، لكن الأدلة تظل متجانسة وخاضعة للتجربة مما يتطلب حذرًا في الاستنتاج السريري بانتظار تجارب أوسع.",
+   "title_ar": "سير العمل الرقمي في علاج تقويم الأسنان الشفاف داخل العيادة (In-House Clear Aligner therapy): التطبيقات السريرية وفجوات الأدلة - مراجعة نطاقية (Scoping Review)",
+   "doi": "10.3389/fdmed.2026.1898026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43247630/"
+  },
+  {
+   "pmid": "43246989",
+   "title": "Comparative evaluation of clinical and microbiological outcomes of ozone therapy and antimicrobial photodynamic therapy as adjuncts to non-surgical periodontal therapy: a systematic review",
+   "journal": "Frontiers in oral health",
+   "pub_date": "2026-12",
+   "authors": "Habba DA, Ahmed OE, Alblowi JA et al.",
+   "study_type": "مراجعة منهجية",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Despite limited direct comparative studies and the methodological heterogeneity, this review suggests that ozone and aPDT therapies may serve as effective adjuncts to NSPT, providing favorable improvements in clinical and microbiological outcomes. Therefore, the selection of adjunctive therapy depends on patient-related factors, equipment availability, operator experience, and cost. Further randomized clinical trials that directly compare these…",
+   "summary_ar": "هدفت هذه المراجعة المنهجية لتقييم ومقارنة النتائج السريرية والميكروبيولوجية لعلاج الأوزون و(aPDT) كعوامل مساعدة لـ (NSPT) في علاج التهاب الدعم السني (periodontitis). شملت الدراسة 35 تجربة عشوائية محكومة (RCTs)، وأظهرت النتائج أن كلا العلاجين قد حسنا المؤشرات السريرية مثل عمق الجيب السبري (probing pocket depth - PPD) ومستوى الارتباط السريري (clinical attachment level - CAL)، فضلاً عن تقليل مسببات الأمراض اللثوية، رغم وجود تباين في النتائج وتحديات منهجية.",
+   "takeaway_ar": "قد يمثل كل من علاج الأوزون و(aPDT) إضافات فعالة لـ (NSPT) لتحسين النتائج السريرية والميكروبيولوجية، إلا أن اختيار أحدهما يعتمد على عوامل المريض والتكلفة والخبرة نظراً لقلة الدراسات المقارنة المباشرة.",
+   "title_ar": "التقييم المقارن للنتائج السريرية والميكروبيولوجية لعلاج الأوزون (ozone therapy) والعلاج الضوئي الديناميكي المضاد للميكروبات (antimicrobial photodynamic therapy - aPDT) كعوامل مساعدة للعلاج اللثوي غير الجراحي (non-surgical periodontal therapy - NSPT): مراجعة منهجية",
+   "doi": "10.3389/froh.2026.2016826",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43246989/"
+  },
+  {
+   "pmid": "43249575",
+   "title": "Ectopic intestinal colonization of oral pathobionts in hepatocellular carcinoma: virulence-driven barrier breach, metabolic-epigenetic reprogramming, and immunotherapy resistance",
+   "journal": "Frontiers in cellular and infection microbiology",
+   "pub_date": "2026-12",
+   "authors": "Liu S, Chen J, Wei L",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Third, we examine candidate hepatic host-microbe interactions, assessing how microbial effectors and hypothesized checkpoint mimicry (Fap2-TIGIT, established outside HCC) could promote M2-like tumor-associated macrophages, myeloid-derived suppressor cells, neutrophil extracellular traps, and CD8+ T cell exhaustion, noting that human HCC causality remains unproven. Finally, we evaluate observational fecal and salivary signatures, a proposed…",
+   "summary_ar": "بحثت هذه المراجعة العلمية الأدلة المتاحة حول ظاهرة \"أَوْرَلَة\" ميكروبات الأمعاء (oralization of the gut microbiota) وتوطن الممرضات الفموية في الأمعاء لدى مرضى سرطان الكبد الخلوي (HCC)، مع ربط ذلك بإعادة تشكيل البيئة المناعية للورم ومقاومة مثبطات نقاط التحول المناعي (immune checkpoint inhibitors). اعتمدت الدراسة على تجميع الأدلة الكبدية الحالية مع فرضيات النماذج خارج الكبد لاستكشاف آليات اختراق حاجز الأمعاء، والتغيرات الأيضية، والتداخلات بين المضيف والمكروبات. وأشارت النتائج إلى أن الأدلة البشرية المباشرة للسببية في سرطان الكبد لا تزال محدودة وتتطلب تجارب مستقبلية.",
+   "takeaway_ar": "على الرغم من الارتباط المحتمل بين ممرضات الفم (oral pathobionts) ومقاومة العلاج المناعي (immunotherapy) في سرطان الكبد الخلوي (HCC)، إلا أن الأدلة السببية البشرية لا تزال محدودة، مما يتطلب الحذر السريري بانتظار نتائج التجارب المستقبلية.",
+   "title_ar": "استعمار الأمعاء المنحرف بممرضات الفم (oral pathobionts) في سرطان الكبد الخلوي (hepatocellular carcinoma): اختراق الحاجز المدفوع بالضراوة، وإعادة البرمجة الأيضية-الإبجينومية، ومقاومة العلاج المناعي (immunotherapy)",
+   "doi": "10.3389/fcimb.2026.2057664",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43249575/"
+  },
+  {
+   "pmid": "43249074",
+   "title": "Intravenous and Transcutaneous Laser Blood Irradiation for Diabetes Mellitus: A Systematic Review of Clinical Outcomes",
+   "journal": "Journal of lasers in medical sciences",
+   "pub_date": "2026-10",
+   "authors": "Rahnamay Farnood P, Fatemi A, Danesh Pazhooh R et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Evidence for diabetes-related complications is insufficient. Well-designed, adequately powered RCTs with standardized protocols and clinically relevant outcomes are needed.",
+   "summary_ar": "قيّمت هذه المراجعة المنهجية تأثير تشعيع الدم بالليزر (Intravenous laser blood irradiation - ILIB) وعبر الجلد كعلاج مكمل لمرض السكري (Diabetes Mellitus) ومضاعفاته. شملت الدراسة 9 أبحاث تضم 256 مشاركاً، وتم اعتماد التخليق السردي نظراً لتفاوت التصاميم والبيانات. أظهرت بعض الدراسات انخفاضاً محتملاً في مؤشرات نسبة السكر في الدم (Glycemic control)، بينما لم توجد فروق ذات دلالة في دراسات أخرى، وكانت الأدلة المتعلقة بالمضاعفات غير كافية.",
+   "takeaway_ar": "لا تزال الأدلة الحالية حول فعالية الليزر محدودة ومتفاوتة، مما يتطلب الحذر وعدم المبالغة في الفوائد السريرية حتى تُجرى تجارب سريرية معيارية ومدروسة.",
+   "title_ar": "تشعيع الدم بالليزر الوريدي وعبر الجلد لمرض السكري (Diabetes Mellitus): مراجعة منهجية للنتائج السريرية",
+   "doi": "10.34172/jlms.52053",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43249074/"
+  },
+  {
+   "pmid": "43248832",
+   "title": "Antibacterial Effectiveness of the 445 nm Diode Laser in the Root Canal System: a Systematic Review",
+   "journal": "Journal of oral & maxillofacial research",
+   "pub_date": "2026-09",
+   "authors": "Morkevičiūtė V, Stigienė I, Mačiulskienė-Visockienė V",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The 445 nm diode laser shows measurable antibacterial activity within the root canal system. However, its effectiveness depends on irradiation parameters and dentine thickness. As a standalone method, it is less effective than conventional irrigants, but when combined with 2.5 to 3% sodium hypochlorite, a significantly greater antibacterial effect is achieved. More clinical studies are needed to determine its long term clinical relevance.",
+   "summary_ar": "هدفت هذه المراجعة المنهجية إلى تقييم الفعالية المضادة للبكتيريا لليزر الديود بطول موجي 445 نانومتر داخل القناة الجذرية. شملت الدراسة تحليل خمسة أبحاث (أربعة مخبرية ودراسة سريرية واحدة) لتقييم تأثير الليزر على مسببات الأمراض اللبية (Endodontic pathogens). أظهرت النتائج أن ليزر الديود يمتلك نشاطاً مضاداً للبكتيريا، حيث تراوح تقليل البكتيريا في الدراسات المخبرية بين 6.9% و97.6%، بينما حققت الدراسة السريرية انخفاضاً بنسبة 58.2% عند استخدامه منفصداً، وبنسبة 92.7% عند دمجه مع هيبوكلوريت الصوديوم (Sodium hypochlorite).",
+   "takeaway_ar": "يُظهر ليزر الديود بطول موجي 445 نانومتر فعالية مضادة للبكتيريا، ولكنه أقل كفاءة من المحاليل المروية التقليدية بمفرده؛ لذا يُعد استخدامه كداعم مع هيبوكلوريت الصوديوم أكثر فاعلية، مع الحاجة لمزيد من الدراسات السريرية لتحديد أهميته على المدى الطويل.",
+   "title_ar": "الفعالية المضادة للبكتيريا لليزر الديود بطول موجي 445 نانومتر (445 nm diode laser) في نظام القناة الجذرية (Root Canal System): مراجعة منهجية (Systematic Review)",
+   "doi": "10.5037/jomr.2026.17301",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248832/"
+  },
+  {
+   "pmid": "43248793",
+   "title": "Accuracy of Free-Hand Versus Various Computer-Assisted Techniques in Dental Implant Surgery: a Systematic Review",
+   "journal": "Journal of oral & maxillofacial research",
+   "pub_date": "2026-09",
+   "authors": "Fayad R, Maminskas J, Sakavičius D et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Computer-assisted techniques demonstrated higher accuracy when compared to free-hand placement in terms of angular, apical, and platform deviations, with the greatest improvement observed in the angular deviation. The largest deviation reductions were observed in the robotic computer-assisted implant surgery groups.",
+   "summary_ar": "هدف البحث إلى مقارنة دقة وضع غرسات الأسنان (Dental Implants) بين العمل الحر والتقنيات المختلفة للجراحة الموجهة بالحاسوب (Computer-Assisted Implant Surgery - CAIS) التي شملت الروبوتية (rCAIS) والثابتة (sCAIS) والديناميكية (dCAIS). شملت المراجعة 12 مقالة بإجمالي 586 غرسة. أظهرت النتائج أن تقنيات الجراحة الموجهة بالحاسوب حققت انحرافات زراعية وقمية ومنصة أقل باستمرار مقارنة بالعمل الحر، مع تفوق التقنيات الروبوتية في تقليل الانحرافات.",
+   "takeaway_ar": "تقدم التقنيات الموجهة بالحاسوب دقة أعلى مقارنة بالعمل الحر (Free-Hand) وخاصة في تقليل الانحراف الزاوية، ورغم تفوق التقنيات الروبوتية، يجب تفسير هذه النتائج بحذر في الممارسة السريرية نظراً لاختلاف درجات التباين بين الدراسات.",
+   "title_ar": "دقة تقنيات الجراحة الموجهة بالحاسوب مقابل العمل الحر (Free-Hand) في جراحة زراعة الأسنان (Dental Implant Surgery): مراجعة منهجية (Systematic Review)",
+   "doi": "10.5037/jomr.2026.17302",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248793/"
+  },
+  {
+   "pmid": "43248582",
+   "title": "Role of Artificial Intelligence in Improving Treatment Planning Success in Pediatric Dentistry: A Systematic Review",
+   "journal": "Cureus",
+   "pub_date": "2026-11",
+   "authors": "Alzahrani LZA, Fahad Alzahrani A, Ali Altarouti W et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Methodological limitations, heterogeneous validation approaches, and insufficient external clinical evaluation currently restrict its routine clinical applicability. Larger, multicenter prospective studies using uniform reference standards and clinically meaningful outcomes are required to establish the effectiveness of AI-assisted pediatric dental treatment planning.",
+   "summary_ar": "هدفت هذه المراجعة المنهجية لتقييم تطبيقات وأداء وجودة أدوات الذكاء الاصطناعي (Artificial Intelligence) المستخدمة في دعم تخطيط العلاج في طب أسنان الأطفال (Pediatric Dentistry)، وشملت التحليل النوعي لـ 16 دراسة من أصل 4235 سجلاً تم فحصها عبر قواعد بيانات متعددة. أظهرت النتائج تبايناً في الأداء عبر المهام المختلفة؛ حيث حققت بعض النماذج دقة عالية في الكشف عن تسوس الأسنان (Dental Caries) وتحديد الأسنان، بينما سجلت دراسات أخرى مخاطر عالية لتحيز (Bias) أو منهجية محدودة دون وجود أدلة كافية على تحسين النتائج السريرية الفعلية.",
+   "takeaway_ar": "يُظهر الذكاء الاصطناعي (Artificial Intelligence) إمكانات واعدة في مهام التشخيص وتحليل الصور بطب أسنان الأطفال (Pediatric Dentistry)، لكن الأدلة الحالية تقتصر على الأداء التقني، مما يتطلب إجراء دراسات مستقبلية أوسع قبل اعتماده في الممارسة السريرية الروتينية.",
+   "title_ar": "دور الذكاء الاصطناعي (Artificial Intelligence) في تحسين نجاح تخطيط العلاج في طب أسنان الأطفال (Pediatric Dentistry): مراجعة منهجية (Systematic Review)",
+   "doi": "10.7759/cureus.120259",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248582/"
+  },
+  {
+   "pmid": "43248248",
+   "title": "Mechanical conditioning of oral group 3 innate lymphoid cells: direct sensing, tissue relay, and testable mechanisms",
+   "journal": "Frontiers in dental medicine",
+   "pub_date": "2026-12",
+   "authors": "Zhou X, Li Z, Zhao F",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "An evidence hierarchy and discriminating experiments specify what would support or weaken each proposed mechanism. By mapping the evidence hierarchy and specifying experiments that discriminate direct sensing from tissue-mediated relay, this review provides a practical framework for cell attribution and experimental design; mechanical thresholds, biomarkers, and PIEZO1-directed interventions remain contingent on further mechanistic and clinical…",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "التهيئة الميكانيكية خلايا اللمفاوية الفطرية من المجموعة 3 الفموية (oral group 3 innate lymphoid cells): الاستشعار المباشر، وتتابع الأنسجة، والآليات القابلة للاختبار",
+   "doi": "10.3389/fdmed.2026.2003933",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248248/"
+  },
+  {
+   "pmid": "43248032",
+   "title": "Epigenetic encoding of inflammatory memory: reversible regulation of osteogenic-immune function in dental pulp and periodontal ligament stem cells",
+   "journal": "Frontiers in cell and developmental biology",
+   "pub_date": "2026-12",
+   "authors": "Xu H, Li X, Lv L et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "On this basis we examine reversibility-pharmacological inhibition of DNA methyltransferases, enhancer of zeste homologue 2 and histone deacetylases, re-education through cytokine, matrix and oxygen cues, locus-specific CRISPR epigenome editing, and partial reprogramming-and propose a three-domain framework with a composite index for quantifying how completely a memory state has been reversed. We close with the delivery, timing and…",
+   "summary_ar": "استعرضت هذه المراجعة ظاهرة \"الذاكرة الالتهابية\" في الخلايا الجذعية لبّ الأسنان والخلايا الجذعية لرباط السن، وكيف تترك المؤثرات الالتهابية المؤقتة بصمات فوق جينية (epigenetic) تؤدي إلى تراجع القدرة على تكوين العظم والسن (osteogenic and odontogenic potential) بالتزامن مع تعزيز المظهر الإفرازي والمناعي المؤيد للالتهاب. وناقشت الدراسة آليات هذه الظاهرة على مستوى الحمض النووي والهستونات، إضافة إلى استعراض طرق محتملة لعكسها وتحديات تطبيقها سريرياً نظراً لكون البيانات المباشرة على هذه الخلايا لا تزال محدودة.",
+   "takeaway_ar": "على الرغم من أن فهم آليات الذاكرة الالتهابية فوق الجينية يفتح أفقاً جديداً لتحسين تجديد الأنسجة الفموية عن طريق إعادة البرمجة، إلا أن الأدلة الحالية ما زالت تحتاج لمزيد من الدراسات المباشرة قبل أن تتحول إلى استراتيجية علاجية سريرية.",
+   "title_ar": "التشفير فوق الجيني للذاكرة الالتهابية (Epigenetic memory): التنظيم القابل للإنعكاس لوظيفة المناعة وتكون العظم في الخلايا الجذعية لبّ الأسنان (Dental pulp stem cells - DPSCs) ورباط السن (Periodontal ligament stem cells - PDLSCs)",
+   "doi": "10.3389/fcell.2026.2055885",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248032/"
+  },
+  {
+   "pmid": "43247618",
+   "title": "Periodontal and peri-implant tissue status in individuals using selective serotonin reuptake inhibitors",
+   "journal": "Frontiers in oral health",
+   "pub_date": "2026-12",
+   "authors": "Javed F, Romanos GE",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "SSRI exposure may be associated with increased implant failure, but causality and increased periodontal or peri-implant disease risk have not been established. Clinical interpretation should remain specific to the outcome assessed.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "حالة أنسجة دواعم السن والأنسجة المحيطة بالزرعات (peri-implant tissue) لدى الأفراد الذين يستخدمون مثبطات استرداد السيروتونين الانتقائية (selective serotonin reuptake inhibitors)",
+   "doi": "10.3389/froh.2026.1981736",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43247618/"
+  },
+  {
+   "pmid": "43247115",
+   "title": "Artificial intelligence-supported oral hygiene self-management: evidence on behavior change and implications for nursing and public health practice",
+   "journal": "Frontiers in public health",
+   "pub_date": "2026-12",
+   "authors": "Chang W, Liu F, Cao C et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Contested issues include autonomous versus blended delivery, the validity of device-recorded behavior, false reassurance from image classifiers lacking prospective home-use validation, and the risk of widening inequalities. Nurse- and primary care-supported blended delivery is a promising hypothesis that should be tested in longer, theory-informed and equity-sensitive trials, with AI tools complementing rather than displacing proven population…",
+   "summary_ar": "استهدفت هذه المراجعة تقييم ما إذا كانت الأدوات المدعومة بالذكاء الاصطناعي (AI) تغير سلوك نظافة الفم، والآليات الكامنة وراء ذلك، والآثار المترتبة على الممارسة. أظهرت التجارب التي قارنت حزم الذكاء الاصطناعي بالرعاية المعتادة (وخاصة في حالات التهاب دواعم السن (Periodontitis)) انخفاضاً قصير الأجل في اللويحات الأسنان (Plaque)، رغم أن التحسينات السلوكية اعتمدت غالباً على تقارير ذاتية وكانت جودة الأدلة محدودة بسبب صغر حجم العينات وضعف المتابعة طويلة الأجل.",
+   "takeaway_ar": "تشير الأدوات الرقمية إلى فوائد محتملة قصيرة الأجل في التحكم باللويحات (Plaque)، لكن توخي الحذر مطلوب نظراً لضعف الأدلة طويلة الأجل واعتمادها على دراسات محدودة، مما يتطلب دمجها بحذر كمكمل للرعاية التقليدية.",
+   "title_ar": "الإدارة الذاتية لصحة الفم المدعومة بالذكاء الاصطناعي (Artificial Intelligence): الأدلة حول تغيير السلوك والآثار المترتبة على الممارسة التمريضية والصحة العامة",
+   "doi": "10.3389/fpubh.2026.2053408",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43247115/"
+  },
+  {
+   "pmid": "43246797",
+   "title": "ATP-adenosine metabolism in periodontitis: balancing pathogen control and tissue protection across cellular compartments",
+   "journal": "Frontiers in immunology",
+   "pub_date": "2026-12",
+   "authors": "Sui C, Ma F, Cai Y",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The practical goal is to protect periodontal tissue without weakening control of the microbial community. Both outcomes must be measured before a candidate intervention is advanced.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "أیض أدينوسين ثلاثي الفوسفات-أدينوسين (ATP-adenosine metabolism) في التهاب دواعم السن: موازنة السيطرة على مسببات الأمراض وحماية الأنسجة عبر الحجيرات الخلوية",
+   "doi": "10.3389/fimmu.2026.2016208",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43246797/"
+  },
+  {
+   "pmid": "43246294",
+   "title": "The interaction between chronic kidney disease and periodontal disease: a narrative review of mechanisms, clinical associations, and therapeutic implications",
+   "journal": "Frontiers in immunology",
+   "pub_date": "2026-12",
+   "authors": "Tian HM, Long YQ, Yang LY et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "These findings highlight the need for interdisciplinary collaboration between nephrologists and periodontists to better understand this relationship. Integrating oral health evaluation into comprehensive CKD care may serve as a potential supportive approach to optimize management and quality of life in affected patients.",
+   "summary_ar": "استعرضت هذه الدراسة المراجعة الأدلة الحالية حول الارتباط الوبائي والآليات المرضية المشتركة، مثل الالتهاب الجهازى (Systemic inflammation) والإجهاد التأكسدي (Oxidative stress)، بين مرض الكلى المزمن ومرض دواعم السن. استندت الدراسة إلى الأدلة الرصدية والدراسات الأولية الصغيرة لمناقشة التأثير المتبادل للحالتين، ودور العلاج غير الجراحي لدواعم السن (Non-surgical periodontal therapy) في تقليل العبء الالتهابي وتحسين بعض المؤشرات الكلوية.",
+   "takeaway_ar": "يشير تكامل تقييم صحة الفم مع رعاية مرض الكلى المزمن إلى فوائد محتملة، إلا أن الأدلة القائمة مستمدة من دراسات أولية صغيرة مما يستدعي تعاوناً متعدد التخصصات بحذر.",
+   "title_ar": "التفاعل بين مرض الكلى المزمن (Chronic kidney disease) ومرض دواعم السن (Periodontal disease): مراجعة سردية للآليات والارتباطات السريرية والتضمينات العلاجية",
+   "doi": "10.3389/fimmu.2026.1969554",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43246294/"
+  },
+  {
+   "pmid": "43244857",
+   "title": "Dental Pulp Stem Cell Identity as a Neurovascular Niche-Dependent State: Implications for Regenerative Endodontics",
+   "journal": "International endodontic journal",
+   "pub_date": "2026-12",
+   "authors": "Takaoka S, Uchida F, Inui T et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The proposed neurovascular niche framework integrates vascular, neural, immune and inflammatory influences and provides a basis for reconsidering pulpitis, vital pulp therapy and regenerative endodontics in terms of preserving or reconstructing a functional pulp microenvironment. Although coordinated neurovascular control of DPSC state transitions has not been established in mature human pulp, this hypothesis-generating model identifies…",
+   "summary_ar": "هدفت هذه المراجعة السردية إلى تقييم نموذج البيئة الوعائية العصبية ودوره في تنظيم حالة الخلايا الجذعية للّب السني (DPSCs) وتأثير ذلك على التهاب اللب (Pulpitis) والعلاج الحافظ للّب الحي (Vital Pulp Therapy). اعتمدت الدراسة على توليف الأدلة التشريحية والنسخية والوظيفية المسترجعة من قواعد بيانات PubMed و Scopus. أظهرت النتائج وجود تباين نسخى بين خلايا اللب السني، مما يدعم نموذجاً تتداخل فيه الإشارات العصبية والوعائية والالتهابية، بينما تبقى الأدلة السببية المباشرة محدودة في اللب البشري الناضج.",
+   "takeaway_ar": "يشير هذا الإطار النظري إلى أهمية إعادة بناء البيئة الدقيقة للّب السني بدلاً من الاكتفاء بتجديد الأنسجة، مع ضرورة الحذر نظراً لعدم وجود أدلة سببية قاطعة في اللب البشري الناضج.",
+   "title_ar": "هوية الخلايا الجذعية للّب السني (Dental Pulp Stem Cells) كحالة تعتمد على البيئة الوعائية العصبية (Neurovascular Niche): الآثار المترتبة على معالجة اللب التجديدية (Regenerative Endodontics)",
+   "doi": "10.1111/iej.70337",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43244857/"
+  },
+  {
+   "pmid": "43250160",
+   "title": "Evaluation of fracture resistance in root canal-treated teeth after different applications of bioceramic-based root canal sealer",
+   "journal": "American journal of dentistry",
+   "pub_date": "2026-12",
+   "authors": "Akar S, Kiziltaş Gül A, Kaval ME et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This study demonstrated that AH Plus Bioceramic root canal sealer/bioceramic-coated gutta-percha combination may exhibit a favorable interaction, despite the absence of significant differences. Clinically, the use of bioceramic-based sealers in conjunction with bioceramic-coated gutta-percha may reduce the risk of root fracture and enhance the long-term survival of endodontically treated teeth.",
+   "summary_ar": "هدفت الدراسة إلى تقييم تأثير التطبيقات المختلفة لمادة غلق قنوات الجذر القائمة على السيراميك الحيوي (bioceramic-based root canal sealer) على مقاومة الكسر للأسنان المعالجة لبياً (endodontically treated teeth). شملت الدراسة 64 ضحكاً سفلياً (mandibular premolars) قُسِّمت إلى أربع مجموعات بناءً على نوع المادة وغوتا بيرشا (gutta-percha). أظهرت النتائج عدم وجود فروق ذات دلالة إحصائية بين المجموعات في مقاومة الكسر، رغم تسجيل المجموعة المستخدمة لسيراميك آي إتش بلاس الحيوي مع غوتا بيرشا مطلية بالسيراميك الحيوي أعلى متوسط.",
+   "takeaway_ar": "قد يُظهر استخدام مادة الغلق القائمة على السيراميك الحيوي (bioceramic-based sealer) مع الغوتا بيرشا المطلية بالسيراميك الحيوي تفاعلاً إيجابياً محتملاً لتقليل مخاطر الكسر، على الرغم من عدم وجود فروق إحصائية جوهرية بين المجموعات.",
+   "title_ar": "تقييم مقاومة الكسر (fracture resistance) في الأسنان المعالجة عصبياً (root canal-treated teeth) بعد تطبيق طرق مختلفة من المادة الحاملة لقنوات الجذر القائمة على السيراميك الحيوي (bioceramic-based root canal sealer)",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43250160/"
+  },
+  {
+   "pmid": "43250159",
+   "title": "Laboratory diagnosis of dental cracks using different diagnostic methods",
+   "journal": "American journal of dentistry",
+   "pub_date": "2026-12",
+   "authors": "Elsayed YS, Vera González V, Ismail DS et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Combining a sensitive method (surgical microscope) with a highly specific one (DIAGNOcam) may optimize early crack diagnosis. Dye application enhances detection of deeper cracks.",
+   "summary_ar": "هدفت الدراسة إلى تقييم الفعالية التشخيصية المخبرية لخمس طرق غير مُؤيّنة (non-ionizing) شملت الفحص البصري، والإضاءة العابرة بالألياف البصرية (FOTI)، وجهاز (DIAGNOcam)، والمسح الضوئي داخل الفم (iTero)، والمجهر الجراحي (Surgical microscope) مع وبدون صبغة الميثلين الأزرق (Methylene blue dye)، وذلك على 56 ضرساً وقاطعة بشرية مستخرجة ومقارنتها بالشرائح النسيجية. أظهر المجهر الجراحي مع الصبغة أعلى أداء تشخيصي نسبي بحساسية تصل إلى 0.61 ودقة تصل إلى 0.66، بينما أظهر جهاز (DIAGNOcam) أعلى نوعية (specificity) مع حساسية ضعيفة، وقد ساهم استخدام الصبغة في تحسين الكشف عن التصدعات.",
+   "takeaway_ar": "قد يُحسّن الجمع بين طريقة حساسة كالمجهر الجراحي (Surgical microscope) وأخرى عالية النوعية مثل (DIAGNOcam) من التشخيص المبكر للتصدعات (Dental cracks)، مع ضرورة الحذر نظراً لأن هذه النتائج مخبرية ودقة الكشف تأثرت بعمق التصدع.",
+   "title_ar": "التشخيص المخبري لتصدعات الأسنان (Dental cracks) باستخدام طرق تشخيصية مختلفة",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43250159/"
+  },
+  {
+   "pmid": "43250155",
+   "title": "Evaluation of bioactive glass-containing toothpastes for dentin tubule occlusion and hypersensitivity management: A laboratory study",
+   "journal": "American journal of dentistry",
+   "pub_date": "2026-12",
+   "authors": "Çetin PR, Alkan E, Tağtekin D et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The use of bioactive glass-based toothpastes may be an effective strategy under these conditions for managing dentin hypersensitivity, offering durable dentin tubule occlusion and resistance against acidic challenges.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "تقييم معاجين الأسنان المحتوية على الزجاج الحيوي (bioactive glass) لسد الأنابيب العاجية وإدارة فرط الحساسية: دراسة مخبرية",
+   "doi": "",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43250155/"
+  },
+  {
+   "pmid": "43249621",
+   "title": "Fractal analysis of mandibular trabecular bone according to anterior open bite severity and skeletal malocclusion pattern",
+   "journal": "Frontiers in medicine",
+   "pub_date": "2026-12",
+   "authors": "Demirel A, Oğuz F, Oğuz HG",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "No statistically significant differences in panoramic image-derived fractal dimension values were detected among the anterior open bite severity groups; however, a potential association cannot be excluded. A potential difference in mandibular angle fractal dimension between skeletal Class I and Class II individuals was observed, warranting further investigation.",
+   "summary_ar": "هدفت هذه الدراسة إلى تقييم بنية العظم الاسفنجي للفك السفلي باستخدام التحليل الكسري على الصور الشعاعية بانوراما (Panoramic radiographs) لدى 80 مشاركاً، لبحث العلاقة بين شدة العضة المفتوحة وقيمة البعد الكسري (Fractal dimension) والمقارنة بين مرضى الصنف الأول والصنف الثاني الهيكلي. أظهرت النتائج عدم وجود فروق ذات دلالة إحصائية في قيم البعد الكسري بين مجموعات شدة العضة المفتوحة في أي من مناطق الاهتمام، مع ملاحظة فرق استكشافي محتمل في زاوية الفك السفلي بين الصنفين الأول والثاني الهيكلي قبل التعديل الإحصائي النهائي.",
+   "takeaway_ar": "تشير النتائج إلى عدم وجود ارتباط قوي وثابت بين شدة العضة المفتوحة وقيم البعد الكسري لعظم الفك السفلي في الصور الشعاعية بانوراما، مما يتطلب الحذر في الاعتماد السريري المطلق على هذه التقنية لتقييم الشدة، مع ضرورة إجراء أبحاث إضافية.",
+   "title_ar": "تحليل النمط الكسري (Fractal analysis) لعظم الفك السفلي الاسفنجي (Mandibular trabecular bone) وفقاً لشدة العضة المفتوحة الأمامية (Anterior open bite) ونمط سوء الإطباق الهيكلي (Skeletal malocclusion)",
+   "doi": "10.3389/fmed.2026.2034834",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43249621/"
+  },
+  {
+   "pmid": "43249613",
+   "title": "Acquired equivalence learning in periodontitis: an exploratory case-control study",
+   "journal": "Frontiers in human neuroscience",
+   "pub_date": "2026-12",
+   "authors": "Braunitzer G, Dudovits B, Nagy A et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The observed pattern differed from the selective transfer/generalization deficit reported in established hippocampal atrophy: reduced acquisition and recall efficiency were the main expressions, while no statistically significant generalization difference was detected. These exploratory findings do not establish specific neural mechanisms and require further investigation.",
+   "summary_ar": "بحث هذه الدراسة الاستكشافية (Exploratory study) التغيرات المرتبطة بالتهاب الدعم السني في الأداء على اختبار التكافؤ المكتسب لراتغرز (Rutgers Acquired Equivalence Test - RAET)، وشملت العينة 27 بالغاً يعانون من التهاب الدعم السني و32 شاهداً سليماً. أظهرت النتائج أن مشاركي مجموعة التهاب الدعم السني احتاجوا إلى عدد أكبر من محبار الاستحواذ وأظهروا معدلات خطأ أعلى في الاستحواذ والاسرجاع، بينما لم تُكتشف فروق ذات دلالة إحصائية في معدل خطأ التعميم.",
+   "takeaway_ar": "تشير النتائج إلى احتمال وجود تغيرات معرفية في التعلم الترابطي لدى مرضى التهاب الدعم السني تتمثل في كفاءة الاستحواذ والاسترجاع، إلا أن هذه الدراسة الاستكشافية لا تثبت آليات عصبية محددة وتحتاج لمزيد من التحقيق.",
+   "title_ar": "تعلم التكافؤ المكتسب (Acquired equivalence learning) في التهاب الدعم السني (Periodontitis): دراسة استكشافية للحالات والشواهد",
+   "doi": "10.3389/fnhum.2026.1953722",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43249613/"
+  },
+  {
+   "pmid": "43249596",
+   "title": "Salivary metabolomic profiling reveals candidate metabolic alterations associated with Alzheimer's disease: a case-control study",
+   "journal": "Frontiers in aging neuroscience",
+   "pub_date": "2026-12",
+   "authors": "Hamdi A, Lazzarino G, Gharbi A et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The cross-sectional design and possible confounding by treatment, nutrition, salivary flow, and oral or systemic conditions prevent causal or disease-specific interpretations. These findings support further investigation of saliva as a non-invasive biofluid for exploring AD-associated metabolic disturbances.",
+   "summary_ar": "استهدفت الدراسة استكشاف فروق تركيز الأيضات (Metabolites) في اللعاب بين مرضى ألزهايمر ومجموعة الشاهد، مستخدمة التحليل اللوني السائل عالي الأداء (High-performance liquid chromatography) لعينة ضمّت 39 مشاركاً مصاباً بالمرض و42 من غير المصابين. أظهرت النتائج اختلاف تركيزات بعض الأحماض الأمينية مثل الجلايسين (Glycine) والسيترولين (Citrulline) واللايسين (Lysine) بين المجموعات بعد التصحيح الإحصائي، مع ارتباط عكسي لبعضها بدرجات الإدراك.",
+   "takeaway_ar": "تشير النتائج إلى وجود ارتباط بين تراكيز بعض الأحماض الأمينية في اللعاب وحالة ألزهايمر، إلا أن التصميم المقطعي ووجود عوامل مربكة يحتمان إجراء المزيد من الأبحاث قبل اعتبارها أدوات تشخيصية سريرية.",
+   "title_ar": "كشف التغيرات الأيضية في اللعاب (Saliva) المرتبطة بمرض ألزهايمر (Alzheimer's disease): دراسة حالة وشاهد",
+   "doi": "10.3389/fnagi.2026.1874275",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43249596/"
+  },
+  {
+   "pmid": "43249300",
+   "title": "Effectiveness of different mineral trioxide aggregate removal techniques and their impact on radicular dentin microhardness following failed regenerative endodontic treatment: An in vitro CBCT study",
+   "journal": "Journal of oral biology and craniofacial research",
+   "pub_date": "2026-12",
+   "authors": "Hussein MA, Jehad RH",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "digital",
+     "label": "رقمي وذكاء اصطناعي"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Citric acid combined with ultrasonic instrumentation demonstrated the greatest MTA removal effectiveness, followed by glycolic acid. However, chemical-solution groups exhibited lower post-removal dentin microhardness than the control.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "فعالية تقنيات إزالة الركام ثلاثي الأكسيد المعدني (mineral trioxide aggregate) المختلفة وتأثيرها على الصلادة الدقيقة لعاج الجذور بعد فشل العلاج اللبي التجديدي: دراسة مخبرية باستخدام التصوير الطبقي المحوري المخروطي (CBCT)",
+   "doi": "10.1016/j.jobcr.2026.101596",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43249300/"
+  },
+  {
+   "pmid": "43248842",
+   "title": "Layer Distribution Assessment of Bone Density Using Peak and Accumulated Drilling Torque Value",
+   "journal": "Journal of oral & maxillofacial research",
+   "pub_date": "2026-09",
+   "authors": "Kobatake R, Doi K, Morimoto Y et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Peak drilling torque reflected maximum local mechanical resistance but could not distinguish internal bone density distributions. Accumulated drilling torque provided additional information on density distribution throughout the osteotomy. Combined evaluation of both torque values may therefore provide a more comprehensive assessment of bone conditions at implant sites than peak drilling torque alone.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "تقييم توزيع طبقات كثافة العظام باستخدام قيمة عزم الحفر القصوى والمراكمة",
+   "doi": "10.5037/jomr.2026.17304",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248842/"
+  },
+  {
+   "pmid": "43248833",
+   "title": "Single-tooth Rehabilitation of the Atrophic Posterior Maxilla following Osteotome-Mediated Sinus Floor Elevation. A European Multicentre Retrospective Chart Review",
+   "journal": "Journal of oral & maxillofacial research",
+   "pub_date": "2026-09",
+   "authors": "Boffano P, Bajkin BV, Michcik A et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Osteotome-mediated sinus floor elevation is a highly predictable method for single-tooth rehabilitation of the atrophic posterior maxilla. However, meticulous preoperative assessment of patient-related parameters, anatomical factors, or surgical risk factors is mandatory to improve the long-term implant outcome.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "التعويض السنوي للسن المفرد في الفك العلوي الخلفي الضامر بعد رفع قاع الجيب الفكي بوساطة أداة العظم (Osteotome-Mediated Sinus Floor Elevation). مراجعة سريرية متعددة المراكز في أوروبا بأثر رجعي",
+   "doi": "10.5037/jomr.2026.17303",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248833/"
+  },
+  {
+   "pmid": "43248598",
+   "title": "Orthosurgical Correction of Severe Mandibular Retrognathism and Vertical Maxillary Excess in an Adult Female Patient: A Case Report",
+   "journal": "Case reports in dentistry",
+   "pub_date": "2026-12",
+   "authors": "Oualalou Y, Elguennouni B, Zaoui F et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Posttreatment evaluations showed a more harmonious skeletal sagittal relationship, reduced vertical dimension, and improved chin projection. The patient achieved spontaneous lip seal at rest, significant improvement in her gummy smile, and a more proportionate profile contour.",
+   "summary_ar": "استعرضت هذه الدراسة تقرير حالة لمريضة تبلغ من العمر 27 عاماً تعاني من سوء اطباق من الفئة الثانية (Class II malocclusion) وتراجع حاد في الفك السفلي مع زيادة عمودية في الفك العلوي. تضمنت خطة العلاج مقاربة تقويمية جراحية مشتركة بدأت بالتقويم التمهيدي قبل إجراء جراحة قطع العظم (Osteotomy) لكل من الفكين العلوي والسفلي، تلتها مرحلة تقويمية نهائية. أظهرت النتائج تحسناً كبيراً في التناسق الهيكلي، ومظهر الوجه، والابتسامة اللثوية (Gummy smile).",
+   "takeaway_ar": "تشير هذه الحالة إلى أن المقاربة التقويمية الجراحية المشتركة يمكن أن تحسن التناسق الهيكلي والجمالي لدى البالغين الذين يعانون من تشوهات وجهية شديدة، مع ضرورة الحذر في تعميم هذه النتائج نظراً لكونها تقرير حالة فردي.",
+   "title_ar": "التصحيح التقويمي الجراحي (Orthosurgical) لتراجع الفك السفلي الشديد (Mandibular Retrognathism) وزيادة الفك العلوي العمودية (Vertical Maxillary Excess) لدى مريضة بالغة: تقرير حالة",
+   "doi": "10.1155/crid/4403538",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248598/"
+  },
+  {
+   "pmid": "43248563",
+   "title": "Comparative in Vitro Evaluation of Osteoblast Responses to Titanium and Zirconia Dental Implants",
+   "journal": "Journal of dental research, dental clinics, dental prospects",
+   "pub_date": "2026-09",
+   "authors": "Mirotti G, Cutini PH, Sandoval MJ et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Under the experimental conditions of this in vitro study, zirconia implants promoted more favorable osteoblast responses than titanium-based implants. These findings suggest that zirconia surfaces may better support early cellular events involved in osseointegration.",
+   "summary_ar": "قامت هذه الدراسة المخبرية بمقارنة تأثير ثلاثة أنواع من غرسات الأسنان، وهي تيتانيوم من الدرجة الرابعة (Ti) وسبيكة تيتانيوم-زركونيا (Ti/Zr) والزركونيا (ZrO₂)، على استجابة الخلايا البانية للعظم. أظهرت النتائج أن غرسات الزركونيا عززت التصاق الخلايا بشكل أكبر ودعمت مؤشرات التمايز بشكل مشابه لمجموعات التحكم، بينما أدت غرسات التيتانيوم والسبيكة إلى تقليل علامات التمايز المدروسة.",
+   "takeaway_ar": "تشير هذه الدراسة المخبرية إلى أن أسطح الزركونيا قد تدعم الأحداث الخلوية المبكرة المرتبطة بالالتحام العظمي (osseointegration) بشكل أفضل مقارنة بالتيتانيوم، بانتظار تأكيد ذلك عبر التجارب السريرية.",
+   "title_ar": "التقييم المقارن المخبري لاستجابات الخلايا البانية للعظم (osteoblasts) لغرسات الأسنان المصنوعة من التيتانيوم (titanium) والزركونيا (zirconia)",
+   "doi": "10.34172/joddd.44275",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248563/"
+  },
+  {
+   "pmid": "43248538",
+   "title": "Preheating Bulk-Fill Composite Resins: Effects on Microtensile Bond Strength to Dentin in High C-Factor Cavities",
+   "journal": "Journal of dental research, dental clinics, dental prospects",
+   "pub_date": "2026-09",
+   "authors": "Naserneysari F, Dibazar S, Bahari M et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Preheating the x-tra fil bulk-fill composite to 60°C significantly enhanced microtensile dentin bond strength in deep Class I cavities. Further studies are required to confirm the clinical relevance.",
+   "summary_ar": "هدفت هذه الدراسة المختبرية لتقييم تأثير تسخين الراتنج المركب على قوة الالتصاق الدقيّق بالشد (microtensile bond strength) بعاج الأسنان في تجويفات الصنف الأول (Class I cavities) العميقة. شملت العينة 36 ضرساً بشرياً قُسّمت عشوائياً لمجموعتين لترميزها بمادة (x-tra fil) بدرجة حرارة الغرفة (23°سيليزية) أو مسخنة (60°سيليزية). أظهرت النتائج أن مجموعة الراتنج المركب المسخن حققت قوة ارتباط بالشد أعلى بشكل ملحوظ مقارنة بمجموعة حرارة الغرفة.",
+   "takeaway_ar": "قد يعزز تسخين الراتنج المركب من نوع (x-tra fil) إلى 60°سيليزية من قوة الالتصاق بالعاج في التجويفات العميقة، مع الحاجة لمزيد من الدراسات لتأكيد الأهمية السريرية.",
+   "title_ar": "تسخين الراتنجات المركبة للبدء الكتلي (Bulk-Fill Composite Resins): التأثير على قوة الالتصاق الدقيقة بالشد (Microtensile Bond Strength) بالعاج في التجويفات ذات عامل سي (C-Factor) المرتفع",
+   "doi": "10.34172/joddd.44891",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248538/"
+  },
+  {
+   "pmid": "43248461",
+   "title": "Salivary Cultivable Bacterial and Fungal Loads in Relation to Active Coronal Caries and Full-Mouth Mean Clinical Attachment Loss: A Culture-Based Cross-Sectional Study",
+   "journal": "Clinical, cosmetic and investigational dentistry",
+   "pub_date": "2026-12",
+   "authors": "Mousa HA, Sabah Naji S, Mahmood AA et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Salivary mutans streptococci were associated with active coronal caries, whereas black-pigmented anaerobes and Candida were associated with greater full-mouth mean CAL.",
+   "summary_ar": "هدفت هذه الدراسة المقطعية التي شملت 320 بالغاً إلى تقييم ارتباط أجموعات مكروبية لعابية بتسوس التاج النشط وفقدان الارتباط السريري (Clinical Attachment Loss أو CAL). تم تقييم التسوس باستخدام معايير (ICDAS)، وقِيس (CAL)، بينما جرى استزراع اللعاب لتحديد أعداد العقدية المسؤولة عن التسوس (Mutans streptococci)، والعصيات اللبنية (Aciduric lactobacilli)، واللاهوائيات ذات الصبغة السوداء (Black-pigmented anaerobes)، وفطريات المبيضات (Candida spp.). أظهرت النتائج أن (Mutans streptococci) ارتبطت بزيادة احتمالية تسوس التاج النشط، بينما ارتبطت اللاهوائيات ذات الصبغة السوداء وفطريات (Candida) بزيادة متوسط فقدان الارتباط السريري (CAL).",
+   "takeaway_ar": "تشير هذه النتائج إلى ارتباط أنواع معينة من المكروبات اللعابية بتسوس التاج النشط وفقدان الارتباط السريري، مع ضرورة توخي الحذر نظراً لطبيعة الدراسة المقطعية التي لا تقيم العلاقة السببية بشكل قطعي.",
+   "title_ar": "الأحمال البكتيرية والفطرية القابلة للاستزراع في اللعاب وعلاقتها بتسوس التاج النشط (Active Coronal Caries) ومتوسط فقدان الارتباط السريري لكامل الفم (Full-Mouth Mean Clinical Attachment Loss): دراسة مقطعية تعتمد على الاستزراع",
+   "doi": "10.2147/CCIDE.S660580",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248461/"
+  },
+  {
+   "pmid": "43248149",
+   "title": "Longitudinal growth trajectories and orthodontic treatment outcomes in children and adolescents",
+   "journal": "Frontiers in pediatrics",
+   "pub_date": "2026-12",
+   "authors": "Jiang H, Dong Z, Li T",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "The longitudinal growth phenotype, combined with height and obesity, identified orthodontic risk. The high-adiposity and slow-height-gain groups showed multiple adverse outcomes, whereas early pubertal growth reflected a faster but costlier treatment course.",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "مسارات النمو الطولية ونتائج العلاج التقويمي لدى الأطفال والمراهقين",
+   "doi": "10.3389/fped.2026.1948128",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43248149/"
+  },
+  {
+   "pmid": "43247799",
+   "title": "Impact of sagittal insertion angle and fixation-pin proximity on the accuracy of computer-guided maxillary implant placement: an in vitro study",
+   "journal": "Frontiers in dental medicine",
+   "pub_date": "2026-12",
+   "authors": "Lv H, Yang G, He A et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "In this maxillary edentulous in-vitro model, high-angulation sites showed greater angular and linear deviations than lower-angulation sites. Reducing the pin-to-implant distance from 15 mm to 7 mm significantly improved guided implant placement accuracy at the high-angulation site.",
+   "summary_ar": "هدفت هذه الدراسة المخبرية لتحديد تأثير زاوية الإدخال السهمية والمسافة بين مسمار التثبيت والغرِسة على دقة وضع الغرسات (implant placement) باستخدام الجراحة الموجهة بالحاسوب (sCAIS) على 30 نموذجاً مطبوعاً ثلاثي الأبعاد لفكين علويين فاقدين للأسنان. أظهرت النتائج أن المواقع ذات الزوايا الأكثر انحداراً (مثل الضواحك بزاوية 35 درجة) سجلت انحرافات زاوية وخطية أكبر مقارنة بالمواقع ذات الزوايا الأقل، في حين أدى تقليل المسافة بين مسمار التثبيت والغرِسة من 15 مم إلى 7 مم إلى تحسين دقة وضع الغرسات بشكل ملحوظ.",
+   "takeaway_ar": "تشير هذه النتائج المخبرية إلى أن تقليل مسافة مسمار التثبيت وزيادة الانتباه للمواقع ذات الزوايا الحادة قد يحسن من دقة الجراحة الموجهة، ورغم ذلك تبقى هناك حاجة لدراسات سريرية تأكيدية لتأكيد هذه الملاحظات.",
+   "title_ar": "تأثير زاوية الإدخال السهمية (sagittal insertion angle) وقرب مسمار التثبيت (fixation-pin proximity) على دقة وضع غرسات الفك العلوي الموجهة بالحاسوب: دراسة مخبرية",
+   "doi": "10.3389/fdmed.2026.1956605",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43247799/"
+  },
+  {
+   "pmid": "43247783",
+   "title": "Effect of composite layering techniques on bond strength and dimensional accuracy of clear aligner attachments: an in vitro study",
+   "journal": "Frontiers in dental medicine",
+   "pub_date": "2026-12",
+   "authors": "Shetty S, Moosa N, Umar D",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    },
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Under the conditions of this in vitro study, the flowable base combined with a packable overlay demonstrated higher bond strength and greater dimensional fidelity than the other evaluated combinations. Further clinical studies are required to confirm these findings under intraoral conditions.",
+   "summary_ar": "هدفت هذه الدراسة المخبرية إلى تقييم ومقارنة قوة الإلصاق القصي (shear bond strength) والدقة الأبعادية لمرفقات التقويم الشفاف المُصنعة باستخدام تراكيب مختلفة من الراتنج المركب السائل (flowable composite) والقابل للرص (packable composite). شملت الدراسة 80 سناً مخلوعة قُسمت إلى أربع مجموعات بناءً على تقنية الطبقات، واستُخدمت مسحات رقمية لاختبار الدقة وآلة اختبار شاملة (universal testing machine) لقياس قوة الإلصاق. أظهرت النتائج وجود فروق ذات دلالة إحصائية، حيث حققت مجموعة الطبقة الأساسية السائل مع طبقة علوية قابلة للرص أعلى قوة إلصاق وأقل انحراف أبعادي، بينما أظهرت المجموعات الأخرى قيماً أدنى مع تجاوز جميع المجموعات للحدود المقبولة سريرياً.",
+   "takeaway_ar": "تشير هذه النتائج المخبرية إلى أن استخدام الراتنج المركب السائل كقاعدة مع طبقة قابلة للرص قد يحسن قوة الإلصاق ودقة الأبعاد للمرفقات، ولكن تبقى هناك حاجة لدراسات سريرية لتأكيد هذه النتائج في بيئة الفم.",
+   "title_ar": "تأثير تقنيات طبقات الراتنج المركب (composite resin) على قوة الابطال (bond strength) والدقة الأبعاد (dimensional accuracy) لمرفقات التقويم الشفاف (clear aligner attachments): دراسة مخبرية (in vitro study)",
+   "doi": "10.3389/fdmed.2026.1975594",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43247783/"
+  }
+ ]
+}
