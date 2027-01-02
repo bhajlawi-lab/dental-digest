@@ -1,0 +1,355 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T14:17+03:00",
+ "ai_summaries": true,
+ "demo": false,
+ "items": [
+  {
+   "pmid": "43266339",
+   "title": "Adipokine immunometabolism at the interface of obesity and periodontal/peri-implant bone loss",
+   "journal": "Frontiers in immunology",
+   "pub_date": "2026-12",
+   "authors": "Lin Y, Lu Y, Dai S et al.",
+   "study_type": "مراجعة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Clinically, adipokines remain investigational as standalone biomarkers or therapeutic targets; future studies should evaluate their incremental clinical value within standardized, multivariable frameworks that integrate metabolic status, local inflammatory and tissue-degradation markers, and conventional clinical measures. This perspective may improve mechanistic understanding of periodontal and peri-implant disease and guide future research on…",
+   "summary_ar": "بحثthis المقال (مراجعة) دور تنظيم مناعة الأديپوكين الأيضية في التهاب دواعم السن (Periodontitis) والتهاب حول الزرعات (Peri-implantitis) المرتبط بالسمنة. ركزت المراجعة على تأثيرات الأديپوكينات على تنشيط الخلايا البلعمية (Macrophages)، وتكوين خلايا هدم العظام (Osteoclastogenesis)، وتجديد العظام، إضافة إلى دور النخاع العظمي السنحي والميكروبات. أشارت الأدلة إلى أن الأديپوكينات قد تشكل واجهة مناعية وأيضية بين التهابات السمنة وتدمير العظام، مع تباين تأثيراتها وافتقار الأدلة البشرية لدورها السببي.",
+   "takeaway_ar": "تظل الأديپوكينات قيد البحث كمؤشرات حيوية وليست جاهزة للاستخدام السريري المستقل، وتتطلب الأبحاث المستقبلية تقييم قيمتها ضمن أطر متعددة المتغيرات.",
+   "title_ar": "مناعة الأديپوكين (Adipokine) الأيضية عند تقاطع السمنة وفقدان العظام حول الأسنان والزرعات",
+   "doi": "10.3389/fimmu.2026.1968977",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266339/"
+  },
+  {
+   "pmid": "43266159",
+   "title": "Cell-type-restricted transcriptional responses to a polynucleotide-hyaluronan hydrogel in models relevant to oral and periodontal regeneration",
+   "journal": "Frontiers in bioengineering and biotechnology",
+   "pub_date": "2026-12",
+   "authors": "Panahipour L, Gelmetti B, Salek M et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Positive controls for the fibroblast and HSC2 experiments were generated concurrently in the same experimental series and showed the expected transcriptional responses. Together, the data do not establish a donor-consistent immune transcriptional signature and support only limited, context-dependent direct cellular effects under the tested conditions.",
+   "summary_ar": "قيّمت هذه الدراسة التأثيرات الخلوية المباشرة لهلام عديد النوكليوتيد-هيالورونان (polynucleotide-hyaluronan hydrogel) باستخدام نماذج خلايا مناعية وخلايا هيكلية فموية وخلايا ناقلة للعظم (osteoclasts). أُجري تحليل التسلسل النسخي (RNA sequencing) على الخلايا وحيدة النواة من الدم المحيطي (PBMCs) والخلايا الليفية اللثوية الأولية (primary gingival fibroblasts) وخلايا الظهارة الفموية (oral epithelial cells)، بالإضافة إلى اختبار تكون العظم. أظهرت النتائج تبايناً بين المتبرعين وعدم وجود تأثيرات جوهرية أو استجابات نسخية ثابتة ومؤكدة للهلام تحت الظروف المختبرية المختبرة.",
+   "takeaway_ar": "لا توفر هذه الدراسة أدلة قوية على تأثيرات خلوية مباشرة وثابتة لهلام عديد النوكليوتيد-هيالورونان عبر النماذج المختبرية المختلفة، مما يحد من إمكانية تعميم الاستنتاجات السريرية المباشرة حتى الآن.",
+   "title_ar": "الاستجابات النسخية المقيدة بنوع الخلية لهلام عديد النوكليوتيد-هيالورونان (polynucleotide-hyaluronan hydrogel) في نماذج ذات صلة بال تجديد الفموي واللثوي (oral and periodontal regeneration)",
+   "doi": "10.3389/fbioe.2026.2020225",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266159/"
+  },
+  {
+   "pmid": "43265737",
+   "title": "Advances in Biomedical Piezocatalysis: Fundamental Mechanisms and Multifunctional Therapeutic Applications",
+   "journal": "ACS applied materials & interfaces",
+   "pub_date": "2027-01",
+   "authors": "Li J, Sun Q, Yu Y et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Compared with material- or application-focused reviews, this review links polarization and interfacial redox processes to physiological responses, clarifying how ROS generation and electrical stimulation should be tailored to different therapeutic goals. Finally, it discusses key challenges in quantitative evaluation, physiologically relevant stimulation, long-term biosafety, in vivo characterization, and clinical application, offering insights…",
+   "summary_ar": "استعرضت هذه المراجعة التطورات الحديثة في التحفيز الكهروحيوي الضغطي لتحويل التحفيز الميكانيكي إلى مجالات كهرضغطية وتفاعلات أكسدة واختزال تنظيم البيئات البيولوجية الدقيقة. ناقشت الدراسة أطر الآليات الأساسية مثل نظرية نطاق الطاقة (Energy band theory) ونظرية شحن الفرز، وربطت عمليات الاستقطاب بالاستجابات الفسيولوجية في علاج الأورام، التئام الجروح، وتجديد العظام (Bone regeneration). كما سلطت الضوء على التحديات المستقبلية المتعلقة بالسلامة الحيوية والتقييم الكمي والتطبيق السريري.",
+   "takeaway_ar": "يقدم التحفيز الكهروحيوي الضغطي نهجاً علاجياً ذاتي الطاقة لتنظيم البيئات الحيوية وتجديد الأنسجة، إلا أن ترجمة هذه النتائج للممارسة السريرية لا تزال تتطلب مزيداً من تقييمات السلامة الحيوية والخصائص في الجسم الحي (In vivo).",
+   "title_ar": "التقدم في التحفيز الكهروحيوي الضغطي (Biomedical Piezocatalysis): الآليات الأساسية والتطبيقات العلاجية متعددة الوظائف",
+   "doi": "10.1021/acsami.6c14728",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265737/"
+  },
+  {
+   "pmid": "43264374",
+   "title": "Achieving Complete Root Coverage and Stable Gingival Phenotype: A Long-Term Case Report of Staged Gingival Augmentation",
+   "journal": "Clinical case reports",
+   "pub_date": "2026-12",
+   "authors": "Reddy SSP, Francis DL, Giri AK",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "A tunneled connective tissue graft placed 6 months later can then cover the roots. With regular maintenance, this result remained stable for 10 years in our patient.",
+   "summary_ar": "تناولت الدراسة حالة انحسر لثوي (gingival recession) في القواطع السفلية مع غياب الأنسجة المتقرنة (keratinized tissue) ودهليز ضحل. تم استخدام طعم لثوي حر (free gingival graft) أولاً لخلق لثة ملتصقة، يليه طعم نسيجي ضام نفقي (tunneled connective tissue graft) بعد 6 أشهر لتغطية الجذور. أظهرت النتائج استقراراً طويلاً للأنسجة لمدة 10 سنوات مع الصيانة المنتظمة.",
+   "takeaway_ar": "قد يوفر النهج على مرحلتين استقراراً طويل الأجل لتغطية الجذور في الحالات المعقدة، ولكن نظراً لكونه تقرير حالة فردية، يجب تفسير هذه النتائج بحذر في الممارسة السريرية.",
+   "title_ar": "تحقيق تغطية جذر كاملة ونمط لثوي (gingival phenotype) مستقر: تقرير حالة طويل الأجل لتطعيم لثوي على مرحلتين",
+   "doi": "10.1002/ccr3.74234",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264374/"
+  },
+  {
+   "pmid": "43264294",
+   "title": "Why do older adults attend the dentist? A retrospective chart review of care-seeking behaviour, oral findings, treatments provided, and medical complexity in a private university dental clinic",
+   "journal": "Frontiers in dental medicine",
+   "pub_date": "2026-12",
+   "authors": "Khanapur G, Gikas A, Judge R et al.",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This medically complex geriatric cohort primarily seeks preventive and maintenance-oriented dental care rather than emergency treatment. Findings suggest the potential value of geriatric-focused preventive strategies, structured recall systems, simple and durable restorative options, and interprofessional collaboration with medical services within private university dental environments.",
+   "summary_ar": "دُرست سلوكيات طلب الرعاية، والنتائج الفموية، والعلاجات المقدمة لدى كبار السن (Older adults) في عيادة أسنان جامعية خاصة في استراليا من خلال مراجعة استرجاعية للسجلات (Retrospective chart review) لـ 78 مريضاً مسناً. أظهرت النتائج أن معظم المرضى يعانون من حالات جهازية مزمنة (Systemic conditions)، وأن زياراتهم تركزت على الفحوصات الدورية والوقاية أو مشاكل الحشوات الفاشلة، مع وجود تراجع بين العلاجات المخطط لها والمقدمة وخصوصاً في التدخلات التعويضية والجراحية.",
+   "takeaway_ar": "تشير هذه النتائج إلى أن كبار السن ذوي التعقيد الطبي يسعون غالباً للرعاية الوقائية، مما يستدعي استراتيجيات وقائية موجهة وانضباطاً في المواعيد، مع ضرورة أخذ حدود الدراسة الاسترجاعية بعين الاعتبار.",
+   "title_ar": "لماذا يتردد كبار السن على طبيب الأسنان؟ مراجعة استرجاعية للسجلات حول سلوك طلب الرعاية، النتائج الفموية، العلاجات المقدمة، والتعقيد الطبي في عيادة أسنان جامعية خاصة",
+   "doi": "10.3389/fdmed.2026.1992981",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264294/"
+  },
+  {
+   "pmid": "43266244",
+   "title": "Peripheral Ossifying Fibroma Mimicking Pyogenic Granuloma in the Anterior Mandible: A Case Report",
+   "journal": "Cureus",
+   "pub_date": "2026-12",
+   "authors": "Gowda Venkatesha RR, Rajaram Mohan K, Manohar S et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Histopathological examination showed hyperplastic parakeratinized epithelium overlying fibrous connective tissue containing numerous cementum-like masses within connective tissue stroma, confirming POF. This case highlights that histopathological confirmation is essential to distinguish POF from similar reactive gingival lesions and to guide treatment and follow-up.",
+   "summary_ar": "عُرضت حالة مريضة تبلغ من العمر 38 عاماً تعاني من تورم بطيء النمو في لثة الفك السفلي الأمامي نتيجة تهيج مزمن. أُجري الفحص السريري والتصوير الإشعاعي مع وضع تشخيص مبدئي للورم الحبيبي القيحي، ثم أُجري الاستئصال الجذري والفحص الهistopathological (الهيستوباثولوجي) الذي أكد الإصابة بورم العظم الليفي المحيطي (Peripheral Ossifying Fibroma). أظهرت النتائج أهمية الفحص النسيجي لتأكيد التشخيص بدقة بين الآفات اللثوية المتشابهة.",
+   "takeaway_ar": "نظراً لأن ورم العظم الليفي المحيطي (Peripheral Ossifying Fibroma) يشبه إكلينيكياً آفات لثوية أخرى كـ الورم الحبيبي القيحي (Pyogenic Granuloma)، فإن التأكيد النسجي يعد ضرورياً لتوجيه العلاج، مع أخذ الحذر نظراً لأن الأدلة مستمدة من تقرير حالة فردية.",
+   "title_ar": "ورم العظم الليفي المحيطي (Peripheral Ossifying Fibroma) يقلد الورم الحبيبي القيحي (Pyogenic Granuloma) في الفك السفلي الأمامي: تقرير حالة",
+   "doi": "10.7759/cureus.120595",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43266244/"
+  },
+  {
+   "pmid": "43265287",
+   "title": "Digital Restorative Workflow for Single-Tooth Implant Rehabilitation Following Glycemic Optimization in a Patient With Type 2 Diabetes Mellitus: A Case Report",
+   "journal": "Cureus",
+   "pub_date": "2026-12",
+   "authors": "Cilano Chavez L, Acevedo Balcazar D, Falcon Llanes E et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "implants",
+     "label": "الزراعة"
+    },
+    {
+     "id": "resto",
+     "label": "ترميمية ومواد"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This case illustrates how glycemic reassessment informed the timing of elective implant placement and how digital scanning supported fabrication of the definitive crown. The available follow-up limits conclusions about long-term peri-implant health and prosthetic durability.",
+   "summary_ar": "يصف تقرير الحالة هذا إعادة تأهيل زرعة سنّية مفردة باستخدام سير عمل تعويضي رقمي لمريضة تبلغ من العمر 64 عاماً كانت تعاني من ضعف ضبط السكري (HbA1c بنسبة 9.0%)، حيث تم تأجيل الزرع حتى انخفض السكر التراكمي إلى 7.0% بعد تعديل النظام الغذائي والميدفورمن (Metformin). أُجريت الجراحة بوضعية جيدة ومستوى سكر قبل العملية بلغ 139 مغ/دل، وتم استخدام المسح داخل الفم (Intraoral scan) وطبعة رقمية لصنع تاج خزفي نهائي مثبت ببرغي أظهر رضا المريضة عند متابعة مدتها ثلاثة أشهر.",
+   "takeaway_ar": "يشير هذا التقرير إلى أهمية ضبط مستوى السكر في الدم لتحديد توقيت زراعة الأسنان الاختيارية وفائدة التقنيات الرقمية في التعويضات، مع وجود حدود للدراسة تتمثل في قصر فترة المتابعة التي لا تكفي للجزم بصحة الانسجام حول الزرعة على المدى الطويل.",
+   "title_ar": "سير العمل التعويضي الرقمي (Digital Restorative Workflow) لإعادة تأهيل زرعة سنّية مفردة بعد ضبط مستوى السكر في الدم لدى مريضة تعاني من داء السكري من النوع الثاني (Type 2 Diabetes Mellitus - T2DM): تقرير حالة",
+   "doi": "10.7759/cureus.120589",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43265287/"
+  },
+  {
+   "pmid": "43263891",
+   "title": "Cyst decompression for large peri-radicular lesions: A case report",
+   "journal": "JPMA. The Journal of the Pakistan Medical Association",
+   "pub_date": "2026-11",
+   "authors": "Umer F, Motiwala MA, Habib S et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Decompression procedures for large peri-radicular lesions is a low cost and conservative approach as opposed to conventional treatment. However, further research is required in this aspect as no standardized protocol exists for decompression procedures.",
+   "summary_ar": "تناولت الدراسة إدارة الآفات حول الجذرية الكبيرة باستخدام استراتيجيات إزالة الضغط (Decompression) إلى جانب معالجة القنوات الجذرية غير الجراحية (NSRCT). شمل التقرير حالتين أظهرتا بعد متابعة لمدة عام انخفاضاً ملحوظاً في حجم الآفة وشفاء العظم حول الذروة (Periapical bone healing) على الصور الشعاعية. تُعد هذه التقنية مقاربة محافظة ومنخفضة التكلفة، لكنها تتطلب مزيداً من البحث لعدم وجود بروتوكول قياسي لها.",
+   "takeaway_ar": "تُعد إزالة الضغط خياراً محافظاً وفعالاً للآفات حول الجذرية الكبيرة، ولكن يجب تفسير النتائج بحذر نظراً لكونها تقرير حالة ولعدم توفر بروتوكولات قياسية معيارية.",
+   "title_ar": "إزالة الضغط عن الكيس (Cyst decompression) للآفات حول الجذرية (Peri-radicular lesions) الكبيرة: تقرير حالة",
+   "doi": "10.47391/JPMA.22783",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263891/"
+  },
+  {
+   "pmid": "43263888",
+   "title": "Sequential treatment of a severe Class Ⅱ Division 1 malocclusion in a child: A case report",
+   "journal": "JPMA. The Journal of the Pakistan Medical Association",
+   "pub_date": "2026-11",
+   "authors": "Chen J, Kuang Y, Deng Y et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Ultimately, both occlusion and facial profile were significantly improved. Twelve-month post-treatment records showed stable results and good facial harmony.",
+   "summary_ar": "يصف تقرير الحالة هذا التدخل التقويمي المتسلسل لمريض طفل يعاني من سوء إطباق شديد وتراجع الفك السفلي (retrognathic mandible) منذ عمر السادسة وحتى الرابعة عشرة. تم استخدام درع دهليزي (vestibular shield) في مرحلة الأسنان اللبنية، تلاه جهاز لساني ثابت وتقنية (2×4)، ثم علاج تقويمي ثابت بدون قلع باستخدام المسامير الدقيقة (mini screws) في مرحلة الأسنان الدائمة. أدى هذا النهج إلى تحسن ملحوظ في الإطباق والجانب الجمالي للوجه مع استقرار النتائج بعد اثني عشر شهراً.",
+   "takeaway_ar": "يقترح هذا التقرير أن العلاج المبكر والمتسلسل بدون قلع قد يساهم في تحسين نمو الفك وتلافي سوء الإطباق الشديد، ولكن نظراً لكونه تقرير حالة، فإن الأدلة محدودة وتتطلب بحوثاً أوسع.",
+   "title_ar": "العلاج المتسلسل لسوء الوجه من الفئة الثانية القسم الأول (Class II Division 1 malocclusion) الشديدة لدى طفل: تقرير حالة",
+   "doi": "10.47391/JPMA.30613",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43263888/"
+  },
+  {
+   "pmid": "43259439",
+   "title": "Odontogenic cutaneous sinus tract with clinically occult contralateral periapical disease in a Maltese dog: a case report",
+   "journal": "Journal of veterinary science",
+   "pub_date": "2026-10",
+   "authors": "Jang M, Lee Y, Park S et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "CT identified a clinically occult contralateral periapical lesion in a dog with CSTDO that prompted a concurrent extraction. This case highlights the value of a comprehensive CT evaluation in dogs with CSTDO because clinically occult lesions may alter treatment planning.",
+   "summary_ar": "يصف هذا التقرير حالة كلب عمره تسع سنوات يعاني من مسار جيبي جلدي سنّي المنشأ (odontogenic cutaneous sinus tract) في الفك السفلي الأيمن ولم يستجب للمضادات الحيوية. أظهر الفحص بالتصوير المقطعي المحوسب (computed tomography) وجود عيب عظمي مرتبط بالسن المصاب، إضافة إلى اكتشاف آفة ذروية سنية (periapical lesion) خفية سريرياً في الجهة المقابلة. وقد أدى خلع الأسنان المعنية بناءً على نتائج التصوير المقطعي إلى شفاء المسار الجيبي دون نكس بعد عام.",
+   "takeaway_ar": "يُظهر هذا التقرير أهمية إجراء تقييم شامل بالتصوير المقطعي المحوسب (computed tomography) في حالات المسار الجيبي الجلدي سنّي المنشأ (odontogenic cutaneous sinus tract) لكشف الآفات الخفية وتوجيه خطة العلاج، مع الأخذ في الاعتبار أن الأدلة مستمدة من تقرير حالة فردية.",
+   "title_ar": "مسار جيبي جلدي سنّي المنشأ (odontogenic cutaneous sinus tract) مع مرض ذروي سني (periapical disease) خفي سريرياً في الجهة المقابلة في كلب من سلالة مالطي: تقرير حالة",
+   "doi": "10.4142/jvs.26118",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43259439/"
+  },
+  {
+   "pmid": "43257406",
+   "title": "Minimally Invasive Surgically Assisted Rapid Palatal Expansion Using a Limited Vestibular Tunnel Approach: A Case Report",
+   "journal": "Journal of visualized experiments : JoVE",
+   "pub_date": "2026-12",
+   "authors": "Heriasti MD, Ananda N, Nugraha AP et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Because calibrated anterior and posterior dental and skeletal measurements were unavailable, this finding was not interpreted as 8.5 mm of skeletal expansion or evidence of a parallel skeletal expansion pattern. The case demonstrates the feasibility of an illustrated limited-access workflow in a selected adult patient, while quantitative expansion outcomes and long-term stability remain to be established.",
+   "summary_ar": "دُرست حالة مريضة تبلغ من العمر 26 عاماً تعاني من نقص عرض الفك العلوي (Maxillary transverse deficiency) وسوء توضع هيكلي من الفئة الثالثة (Skeletal Class III malocclusion)، حيث خضعت لعملية التوسيع السريع للحنك بمساعدة الجراحة (SARPE) باستخدام تقنية نفق الدهليز المحدود (Limited vestibular tunnel approach) وجهاز مدعوم بالأبنان (Tooth-borne expander). أظهرت المتابعة بعد شهر ظهور فرجة بين القواطع (Interincisal diastema) بمقدار 8.5 ملم، مع الإشارة إلى أن القياسات الكمية الدقيقة للتوسيع الهيكل لم تُقاس.",
+   "takeaway_ar": "يُظهر هذا التقرير جدوى نهج الجراحة طفيفة التوغل (Minimally invasive) لتوسيع الفك العلوي في حالات البالغين المختارة، مع ضرورة الحذر نظراً لعدم توفر قياسات هيكلية كمية طويلة الأجل لتقييم الثبات.",
+   "title_ar": "التوسيع السريع للحنك بمساعدة الجراحة طفيفة التوغل باستخدام مدخل الدهليز المحدود (Limited Vestibular Tunnel Approach): تقرير حالة",
+   "doi": "10.3791/76155",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257406/"
+  },
+  {
+   "pmid": "43256163",
+   "title": "Case Report: Preservation of pulp sensibility in a maxillary central incisor with severe periodontal bone loss extending to the apical foramen following periodontal regenerative therapy: a 12-month follow-up",
+   "journal": "Frontiers in dental medicine",
+   "pub_date": "2026-12",
+   "authors": "Li M, Yang K, Chen H et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "endo",
+     "label": "العصب"
+    },
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "This outcome emphasizes the importance of accurate pulpal diagnosis in severe periodontitis for treatment planning and suggests a need to reevaluate the self-repair capacity of the pulp. The discussion also addresses relevant clinical issues in periodontitis management encountered in this case.",
+   "summary_ar": "دُرست حالة سن أمامي يعاني من فقدان عظمي سنخي يمتد حتى الذروة نتيجة التهاب دواعم السن (Periodontitis) الشديد. استخدم تقرير الحالة تقييماً دقيقاً للتشخيص اللبي دون إجراء معالجة لبية (Endodontic treatment)، مع تطبيق علاج تجديدي حول السن. أظهرت النتائج على مدار عام واحد الحفاظ على حساسية اللب واستقرار الحالة السريرية.",
+   "takeaway_ar": "يشير هذا التقرير إلى ضرورة التشخيص اللبي الدقيق في حالات التهاب دواعم السن الشديد لتقييم قدرة اللب على الشفاء الذاتي، ولكن نظراً لكونها دراسة حالة فردية، يجب الحذر وعدم تعميم النتائج على جميع الإصابات المماثلة.",
+   "title_ar": "تقرير حالة: الحفاظ على حساسية اللب (Pulp sensibility) في قاطع علوي مركزي ذي فقدان عظمي حول السن (Periodontal bone loss) شديد يمتد إلى الثقبة الذروية (Apical foramen) بعد العلاج التجديدي حول السن: متابعة لمدة 12 شهراً",
+   "doi": "10.3389/fdmed.2026.1955860",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43256163/"
+  },
+  {
+   "pmid": "43255101",
+   "title": "Pediatric oral lichen planus of the tongue: a case report and literature review",
+   "journal": "Journal of the Korean Association of Oral and Maxillofacial Surgeons",
+   "pub_date": "2026-12",
+   "authors": "Alarcón A, Valverde R, Arancibia B et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "pedo",
+     "label": "أطفال"
+    },
+    {
+     "id": "medicine",
+     "label": "طب وأمراض الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "Treatment with clobetasol propionate 0.05% resulted in near-complete resolution of erosive areas and substantial symptomatic relief, with the residual reticular component remaining asymptomatic and clinically stable throughout 3 years of follow-up. This case underscores that disease progression beyond the contact zone and failure to remit after appliance removal are critical discriminators redirecting diagnosis toward true OLP, warranting biopsy…",
+   "summary_ar": "دُرست حالة نادرة جداً لحزاز فموي مسطح (Oral lichen planus) لدى طفلة تبلغ من العمر 15 عاماً ظهرت أثناء العلاج التقويمي الثابت (Fixed orthodontic therapy)، وتم تشخيصها عبر خزعة شقية (Incisional biopsy) بعد استمرار الآفات بالانتشار رغم إزالة الجهاز التقويمي. أظهر الفحص النسيجي السمات النمطية، وقد أدى العلاج بمرهم كلوبيتازول بروبيونات (Clobetasol propionate) بنسبة 0.05% إلى تحسن سريري كبير مع استقرار الحالة طوال فترة متابعة استمرت 3 سنوات.",
+   "takeaway_ar": "يُظهر هذا التقرير أن استمرار انتشار الآفات خارج منطقة التلامس وعدم تراجعها بعد إزالة الأجهزة التقويميّة يرجّح تشخيص الحزاز الفموي المسطح (Oral lichen planus) الحقيقي بدلاً من تفاعلات التلامس الحزازية (Oral lichenoid contact reactions)، مع ضرورة توخي الحذر السريري نظراً لطبيعة المرض واحتمالية تحوله الخبيثة مع محدودية الأدلة المستمدة من تقارير الحالات الفردية.",
+   "title_ar": "حزاز فموي مسطح (Oral lichen planus) في لسحة طفل: تقرير حالة ومراجعة للأدبيات",
+   "doi": "10.5125/jkaoms.2026.52.6.371",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255101/"
+  },
+  {
+   "pmid": "43255100",
+   "title": "Sequential management of severe bimaxillary transverse hypoplasia associated with Class III malocclusion: surgically assisted rapid palatal expansion, mandibular midline distraction osteogenesis with mixed anchorage, and bimaxillary orthognathic surgery",
+   "journal": "Journal of the Korean Association of Oral and Maxillofacial Surgeons",
+   "pub_date": "2026-12",
+   "authors": "Vico BB, Fernández RG, Ghahramanzadeh YR et al.",
+   "study_type": "تقرير حالة",
+   "specs": [
+    {
+     "id": "ortho",
+     "label": "التقويم"
+    },
+    {
+     "id": "surgery",
+     "label": "جراحة الفم"
+    }
+   ],
+   "has_abstract": true,
+   "conclusion": "A 4 mm gingival recession at tooth 41 was recorded. This protocol allowed predictable 3D skeletal correction, representing a viable strategy for adults requiring broad bimaxillary expansion before orthognathic surgery.",
+   "summary_ar": "تناولت هذه الدراسة تقرير حالة لمريضة بالغة تبلغ من العمر 31 عاماً تعاني من نقص تنسج الفكين المستعرض (Bimaxillary transverse hypoplasia) الشديد وسوء الإصطفاق من الفئة الثالثة (Class III malocclusion). خضعت المريضة لتوسع سريع للحنك بمساعدة الجراحة (Surgically assisted rapid palatal expansion) وتشتت تكوين العظام في الخط المتوسط للفك السفلي (Mandibular midline distraction osteogenesis) بالتزامن معاً، يليهما تقويم أسنان وجراحة الفكين التقويمية (Orthognathic surgery) المخطط لها افتراضياً بأبعاد ثلاثية (3D). أظهرت النتائج زيادة ملحوظة في عرض الفكين العلوي والسفلي، وتحسناً في العضة الأفقية (Overjet) وعلاقة الأنياب لتصبح من الفئة الأولى (Class I)، مع تسجيل انحشار لثوي (Gingival recession) بمقدار 4 ملم في السن 41.",
+   "takeaway_ar": "يمثل هذا البروتوكول الاستراتيجي خياراً قابلاً للتطبيق لتحقيق تصحيح هيكلي ثلاثي الأبعاد لدى البالغين الذين يحتاجون إلى توسع واسع للفكين قبل جراحة الفكين التقويمية (Orthognathic surgery)، مع ضرورة الانتباه لاحتمالية حدوث انحشار لثوي (Gingival recession) نظراً لكون الدراسة تقرير حالة فردية.",
+   "title_ar": "العلاج المتسلسل لنقص تنسج الفكين المستعرض (Bimaxillary transverse hypoplasia) الشديد المرتبط بسوء الإصطفاق من الفئة الثالثة (Class III malocclusion): التوسع السريع للحنك بمساعدة الجراحة (Surgically assisted rapid palatal expansion)، وتشتت تكوين العظام في الخط المتوسط للفك السفلي (Mandibular midline distraction osteogenesis)، وجراحة الفكين التقويمية (Orthognathic surgery)",
+   "doi": "10.5125/jkaoms.2026.52.6.360",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255100/"
+  },
+  {
+   "pmid": "43255002",
+   "title": "Periodontics in General Dentistry Residencies: The Case for a Defined Structure",
+   "journal": "Journal of dental education",
+   "pub_date": "2026-12",
+   "authors": "Weatherington B",
+   "study_type": "",
+   "specs": [
+    {
+     "id": "perio",
+     "label": "اللثة"
+    }
+   ],
+   "has_abstract": false,
+   "conclusion": "",
+   "summary_ar": "",
+   "takeaway_ar": "",
+   "title_ar": "طب الأسنان اللثوي (Periodontics) في برامج إقامة طب الأسنان العام: حالة الحاجة إلى هيكل محدد",
+   "doi": "10.1002/jdd.70491",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255002/"
+  }
+ ]
+}
